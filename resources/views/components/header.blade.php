@@ -36,7 +36,7 @@
             </a>
 
             <!-- Desktop Navigation Menu -->
-            <nav class="hidden xl:flex items-center gap-6">
+            <nav class="hidden xl:flex items-center gap-4 2xl:gap-6">
                 <!-- Services with dropdown -->
                 <div class="relative group py-2">
                     <a href="{{ route('services') }}" class="font-label-lg text-label-lg flex items-center gap-1 transition-colors {{ $active === 'services' ? 'text-primary font-bold' : 'text-on-surface-variant hover:text-on-surface' }}">
@@ -178,8 +178,8 @@
 
             <!-- Action Cluster -->
             <div class="flex items-center gap-space-md shrink-0">
-                <a href="#consultation" data-open-modal="consultation" class="hidden md:inline-flex items-center justify-center px-space-lg py-2.5 rounded-lg bg-primary-container text-on-primary-container font-label-lg text-label-lg hover:bg-primary hover:text-on-primary shadow-[0_0_20px_rgba(115,87,255,0.35)] transition-all">
-                    Book a Free AI Consultation
+                <a href="#consultation" data-open-modal="consultation" class="hidden md:inline-flex items-center justify-center px-4 xl:px-5 py-2.5 rounded-lg bg-primary-container text-on-primary-container font-label-lg text-label-lg hover:bg-primary hover:text-on-primary shadow-[0_0_20px_rgba(115,87,255,0.35)] transition-all whitespace-nowrap">
+                    Book Consultation
                 </a>
 
                 <!-- Mobile Menu Button -->
