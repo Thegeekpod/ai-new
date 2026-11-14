@@ -1,0 +1,88 @@
+/* ==========================================================================
+   Bharat AI Foundry / AI Consultant Agency - Common Stylesheet
+   ========================================================================== */
+
+@layer base {
+  html, body {
+    margin: 0;
+    padding: 0;
+    background-color: #031426;
+    color: #d3e4fd;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+  body {
+    overscroll-behavior: none;
+  }
+  main > :first-child {
+    margin-top: 0 !important;
+  }
+  main > :last-child {
+    margin-bottom: 0 !important;
+  }
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #031426;
+}
+::-webkit-scrollbar-thumb {
+  background: #1b2b3e;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #7357ff;
+}
+
+/* Ambient glow & border transitions */
+.glow-primary {
+  box-shadow: 0 0 20px rgba(115, 87, 255, 0.4);
+}
+.glow-secondary {
+  box-shadow: 0 0 16px rgba(69, 223, 240, 0.45);
+}
+
+/* Subtle architectural grid pattern */
+.bg-grid-pattern {
+  background-size: 32px 32px;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+}
+
+/* Modal and Drawer backdrop animation */
+.backdrop-fade-in {
+  animation: fadeIn 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+.drawer-slide-in {
+  animation: slideRight 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideRight {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+
+/* Smooth card transitions */
+.card-hover-fx {
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.card-hover-fx:hover {
+  transform: translateY(-2px);
+  border-color: rgba(115, 87, 255, 0.45);
+  box-shadow: 0 12px 32px -8px rgba(115, 87, 255, 0.2);
+}
+
+/* Material symbols vertical alignment fix */
+.material-symbols-outlined {
+  vertical-align: middle;
+  font-display: swap;
+}
