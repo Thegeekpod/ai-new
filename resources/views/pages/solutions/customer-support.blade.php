@@ -8,8 +8,8 @@
 <main class="w-full pt-32 bg-surface min-h-[calc(100vh-80px)]">
 <div class="flex flex-col w-full">
 <!-- 1. BREADCRUMB & STATUS TELEMETRY BAR -->
-<section class="w-full bg-surface-container-lowest/80 backdrop-blur-md px-margin py-space-sm">
-<div class="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-space-sm text-on-surface-variant font-code text-code">
+<section class="w-full bg-surface-container-lowest/80 backdrop-blur-md py-space-sm">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col md:flex-row items-start md:items-center justify-between gap-space-sm text-on-surface-variant font-code text-code">
 <!-- Breadcrumb Nav -->
 <nav aria-label="Breadcrumb" class="flex items-center gap-space-xs flex-wrap">
 <a class="hover:text-secondary transition-colors" href="{{ route('home') }}">Home</a>
@@ -39,11 +39,11 @@
 </div>
 </section>
 <!-- 2. SOLUTION HERO SECTION -->
-<section class="relative w-full overflow-hidden px-margin py-space-xl bg-surface">
+<section class="relative w-full overflow-hidden py-space-xl bg-surface">
 <!-- Ambient Canvas Luminescence -->
 <div class="absolute -top-40 -left-40 w-96 h-96 rounded-full bg-primary-container/10 blur-[120px] pointer-events-none"></div>
 <div class="absolute top-1/2 -right-40 w-96 h-96 rounded-full bg-secondary/10 blur-[130px] pointer-events-none"></div>
-<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center relative z-10">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center relative z-10">
 <div class="lg:col-span-8 flex flex-col gap-space-md">
 <!-- Archetype Eyebrow -->
 <div class="inline-flex items-center gap-space-xs self-start px-space-sm py-1 rounded-full bg-surface-container-high text-secondary font-label-md text-label-md tracking-wider">
@@ -106,7 +106,7 @@
 </div>
 </div>
 <!-- Engineering Metrics Banner -->
-<div class="max-w-7xl mx-auto mt-space-xl pt-space-lg grid grid-cols-2 md:grid-cols-4 gap-gutter">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin mt-space-xl pt-space-lg grid grid-cols-2 md:grid-cols-4 gap-gutter">
 <div class="flex flex-col gap-1 p-space-md rounded-lg bg-surface-container-low">
 <span class="font-headline-md text-headline-md text-secondary">24/7/365</span>
 <span class="font-label-md text-label-md text-on-surface uppercase tracking-wider">Continuous Resolution</span>
@@ -130,8 +130,8 @@
 </div>
 </section>
 <!-- 3. SOLUTION OVERVIEW & CORE PHILOSOPHY -->
-<section class="w-full bg-surface-container-lowest px-margin py-space-xl">
-<div class="max-w-7xl mx-auto flex flex-col gap-space-xl">
+<section class="w-full bg-surface-container-lowest py-space-xl">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-xl">
 <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
 <div class="lg:col-span-5 flex flex-col gap-space-md">
 <div class="inline-flex items-center gap-space-xs font-label-md text-label-md text-secondary tracking-widest uppercase">
@@ -185,8 +185,8 @@
 </div>
 </section>
 <!-- 4. CRITICAL BUSINESS PROBLEMS ADDRESSED -->
-<section class="w-full bg-surface px-margin py-space-xl">
-<div class="max-w-7xl mx-auto flex flex-col gap-space-xl">
+<section class="w-full bg-surface py-space-xl">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-xl">
 <div class="flex flex-col gap-space-xs max-w-2xl">
 <span class="font-label-md text-label-md text-secondary tracking-widest uppercase">Systemic Support Bottlenecks</span>
 <h2 class="font-headline-lg text-headline-lg text-on-surface">Critical Operational Challenges We Eliminate</h2>
@@ -257,8 +257,8 @@
 </div>
 </section>
 <!-- 5. 4-STAGE RUNTIME PIPELINE -->
-<section class="w-full bg-surface-container-lowest px-margin py-space-xl">
-<div class="max-w-7xl mx-auto flex flex-col gap-space-xl">
+<section class="w-full bg-surface-container-lowest py-space-xl">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-xl">
 <div class="flex flex-col gap-space-xs max-w-2xl">
 <span class="font-label-md text-label-md text-secondary tracking-widest uppercase">Under the Hood</span>
 <h2 class="font-headline-lg text-headline-lg text-on-surface">The 4-Stage Autonomous Runtime Pipeline</h2>
@@ -325,8 +325,8 @@
 </div>
 </section>
 <!-- 6. INTERACTIVE WORKFLOW & ARCHITECTURE DIAGRAM -->
-<section class="w-full bg-surface px-margin py-space-xl" id="workflow-pipeline">
-<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<section class="w-full bg-surface py-space-xl" id="workflow-pipeline">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-lg">
 <div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
 <div class="flex flex-col gap-space-xs">
 <span class="font-label-md text-label-md text-secondary tracking-widest uppercase">System Topology</span>
@@ -448,8 +448,8 @@
 </div>
 </section>
 <!-- 7. KEY FEATURES & CAPABILITIES GRID -->
-<section class="w-full bg-surface-container-lowest px-margin py-space-xl">
-<div class="max-w-7xl mx-auto flex flex-col gap-space-xl">
+<section class="w-full bg-surface-container-lowest py-space-xl">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-xl">
 <div class="flex flex-col gap-space-xs max-w-2xl">
 <span class="font-label-md text-label-md text-secondary tracking-widest uppercase">System Specifications</span>
 <h2 class="font-headline-lg text-headline-lg text-on-surface">Enterprise-Grade Features &amp; Guardrails</h2>
@@ -508,8 +508,8 @@
 </div>
 </section>
 <!-- 8. PRACTICAL BUSINESS USE CASES FOR INDIAN ENTERPRISE -->
-<section class="w-full bg-surface px-margin py-space-xl">
-<div class="max-w-7xl mx-auto flex flex-col gap-space-xl">
+<section class="w-full bg-surface py-space-xl">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-xl">
 <div class="flex flex-col gap-space-xs max-w-2xl">
 <span class="font-label-md text-label-md text-secondary tracking-widest uppercase">Field Deployments</span>
 <h2 class="font-headline-lg text-headline-lg text-on-surface">High-Impact Indian Enterprise Scenarios</h2>
@@ -580,8 +580,8 @@
 </div>
 </section>
 <!-- 9. TANGIBLE BUSINESS BENEFITS -->
-<section class="w-full bg-surface-container-lowest px-margin py-space-xl">
-<div class="max-w-7xl mx-auto flex flex-col gap-space-xl">
+<section class="w-full bg-surface-container-lowest py-space-xl">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-xl">
 <div class="flex flex-col gap-space-xs max-w-2xl">
 <span class="font-label-md text-label-md text-secondary tracking-widest uppercase">Operational Mechanics</span>
 <h2 class="font-headline-lg text-headline-lg text-on-surface">Measurable Operational Benefits</h2>
@@ -628,8 +628,8 @@
 </div>
 </section>
 <!-- 10. TECH STACK & INTEGRATION ECOSYSTEM -->
-<section class="w-full bg-surface px-margin py-space-xl">
-<div class="max-w-7xl mx-auto flex flex-col gap-space-xl">
+<section class="w-full bg-surface py-space-xl">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-xl">
 <div class="flex flex-col gap-space-xs max-w-2xl">
 <span class="font-label-md text-label-md text-secondary tracking-widest uppercase">Sovereign Tech Foundation</span>
 <h2 class="font-headline-lg text-headline-lg text-on-surface">Technology &amp; Integration Ecosystem</h2>
@@ -706,8 +706,8 @@
 </div>
 </section>
 <!-- 11. 4-STAGE IMPLEMENTATION PROCESS -->
-<section class="w-full bg-surface-container-lowest px-margin py-space-xl">
-<div class="max-w-7xl mx-auto flex flex-col gap-space-xl">
+<section class="w-full bg-surface-container-lowest py-space-xl">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-xl">
 <div class="flex flex-col gap-space-xs max-w-2xl">
 <span class="font-label-md text-label-md text-secondary tracking-widest uppercase">Implementation Roadmap</span>
 <h2 class="font-headline-lg text-headline-lg text-on-surface">4-Week Production Deployment Timeline</h2>
@@ -750,8 +750,8 @@
 </div>
 </section>
 <!-- 12. DATA SECURITY & DPDP COMPLIANCE -->
-<section class="w-full bg-surface px-margin py-space-xl">
-<div class="max-w-7xl mx-auto bg-surface-container-low rounded-2xl p-space-lg md:p-space-xl shadow-2xl relative overflow-hidden">
+<section class="w-full bg-surface py-space-xl">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin bg-surface-container-low rounded-2xl p-space-lg md:p-space-xl shadow-2xl relative overflow-hidden">
 <!-- Glow Decorator -->
 <div class="absolute top-0 right-0 w-80 h-80 bg-primary/10 rounded-full blur-3xl pointer-events-none"></div>
 <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center relative z-10">
@@ -811,8 +811,8 @@
 </div>
 </section>
 <!-- 13. SIBLING AI SOLUTIONS & CORE SERVICES -->
-<section class="w-full bg-surface-container-lowest px-margin py-space-xl">
-<div class="max-w-7xl mx-auto flex flex-col gap-space-xl">
+<section class="w-full bg-surface-container-lowest py-space-xl">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-xl">
 <div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
 <div class="flex flex-col gap-space-xs">
 <span class="font-label-md text-label-md text-secondary tracking-widest uppercase">Ecosystem Expansion</span>
@@ -869,8 +869,8 @@
 </div>
 </section>
 <!-- 14. FREQUENTLY ASKED QUESTIONS -->
-<section class="w-full bg-surface px-margin py-space-xl">
-<div class="max-w-4xl mx-auto flex flex-col gap-space-xl">
+<section class="w-full bg-surface py-space-xl">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-xl">
 <div class="flex flex-col gap-space-xs text-center items-center">
 <span class="font-label-md text-label-md text-secondary tracking-widest uppercase">Deep Technical FAQ</span>
 <h2 class="font-headline-lg text-headline-lg text-on-surface">Frequently Asked Questions</h2>
@@ -931,8 +931,8 @@
 </div>
 </section>
 <!-- 15. HIGH-CONVERTING ARCHITECTURE CONSULTATION CTA -->
-<section class="w-full bg-surface-container-lowest px-margin py-space-xl" id="consultation-intake">
-<div class="max-w-7xl mx-auto bg-surface-container-low rounded-2xl p-space-lg md:p-space-xl shadow-2xl relative overflow-hidden">
+<section class="w-full bg-surface-container-lowest py-space-xl" id="consultation-intake">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin bg-surface-container-low rounded-2xl p-space-lg md:p-space-xl shadow-2xl relative overflow-hidden">
 <!-- Ambient Glow -->
 <div class="absolute -bottom-24 -left-24 w-80 h-80 bg-secondary/10 rounded-full blur-3xl pointer-events-none"></div>
 <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center relative z-10">

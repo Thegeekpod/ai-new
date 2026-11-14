@@ -8,8 +8,8 @@
 <main class="w-full pt-32 bg-surface min-h-[calc(100vh-80px)]">
 <div class="flex flex-col w-full">
 <!-- Live Intel Ticker & Breadcrumb Bar -->
-<section class="w-full bg-surface-container-lowest px-margin py-space-sm">
-<div class="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-space-sm text-body-sm font-body-sm text-on-surface-variant">
+<section class="w-full bg-surface-container-lowest py-space-sm">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col md:flex-row items-start md:items-center justify-between gap-space-sm text-body-sm font-body-sm text-on-surface-variant">
 <!-- Breadcrumb -->
 <nav class="flex items-center gap-space-xs text-on-surface-variant">
 <a class="hover:text-secondary transition-colors" href="{{ route('home') }}"  >Home</a>
@@ -36,10 +36,10 @@
 </div>
 </section>
 <!-- Hero Header & Strategic Search Hub -->
-<section class="w-full bg-surface-container-low px-margin py-space-xl relative overflow-hidden">
+<section class="w-full bg-surface-container-low py-space-xl relative overflow-hidden">
 <div class="absolute -top-32 -right-32 w-96 h-96 bg-primary-container/10 rounded-full blur-3xl pointer-events-none"></div>
 <div class="absolute top-1/2 -left-24 w-80 h-80 bg-secondary-container/10 rounded-full blur-3xl pointer-events-none"></div>
-<div class="max-w-7xl mx-auto relative z-10 flex flex-col gap-space-lg">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin relative z-10 flex flex-col gap-space-lg">
 <div class="flex flex-col gap-space-xs max-w-4xl">
 <div class="inline-flex items-center gap-space-xs w-fit px-space-sm py-1 rounded-full bg-surface-container-high text-secondary text-label-md font-label-md uppercase tracking-wider">
 <span class="material-symbols-outlined text-[15px]">terminal</span>
@@ -98,8 +98,8 @@
 </div>
 </section>
 <!-- Flagship Featured Article Hero -->
-<section class="w-full px-margin py-space-xl bg-background">
-<div class="max-w-7xl mx-auto">
+<section class="w-full py-space-xl bg-background">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin">
 <div class="bg-surface-container rounded-xl overflow-hidden shadow-2xl grid grid-cols-1 lg:grid-cols-12 gap-0">
 <!-- Content Column -->
 <div class="lg:col-span-7 p-space-lg lg:p-space-xl flex flex-col justify-between gap-space-lg">
@@ -220,8 +220,8 @@
 </div>
 </section>
 <!-- Latest Articles Grid -->
-<section class="w-full px-margin py-space-xl bg-surface-container-low">
-<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<section class="w-full py-space-xl bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-lg">
 <div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm">
 <div class="flex flex-col gap-space-xs">
 <span class="font-label-md text-label-md text-secondary uppercase tracking-wider">Applied Engineering</span>
@@ -342,8 +342,8 @@
 </div>
 </section>
 <!-- Popular Guides & Foundational Toolkits -->
-<section class="w-full px-margin py-space-xl bg-background">
-<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<section class="w-full py-space-xl bg-background">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-lg">
 <div class="flex flex-col gap-space-xs">
 <span class="font-label-md text-label-md text-primary uppercase tracking-wider">Executive Artifacts</span>
 <h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Foundational Toolkits &amp; Frameworks</h2>
@@ -444,8 +444,8 @@
 </div>
 </section>
 <!-- India AI Industry Pulse & Regulatory News -->
-<section class="w-full px-margin py-space-xl bg-surface-container-low">
-<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<section class="w-full py-space-xl bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-lg">
 <div class="flex flex-col gap-space-xs">
 <span class="font-label-md text-label-md text-secondary uppercase tracking-wider">Policy &amp; Sovereign Shifts</span>
 <h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">India AI Industry Pulse</h2>
@@ -521,8 +521,8 @@
 </div>
 </section>
 <!-- Startup Resources & Engineering Toolkits (Open Source / GitHub Repos) -->
-<section class="w-full px-margin py-space-xl bg-background">
-<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<section class="w-full py-space-xl bg-background">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-lg">
 <div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm">
 <div class="flex flex-col gap-space-xs">
 <span class="font-label-md text-label-md text-secondary uppercase tracking-wider">Production Starters</span>
@@ -622,8 +622,8 @@
 </div>
 </section>
 <!-- Weekly Technical Dispatch / Newsletter Subscription Hub -->
-<section class="w-full px-margin py-space-xl bg-surface-container-low relative overflow-hidden">
-<div class="max-w-5xl mx-auto bg-surface-container p-space-lg lg:p-space-xl rounded-xl shadow-2xl relative">
+<section class="w-full py-space-xl bg-surface-container-low relative overflow-hidden">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin bg-surface-container p-space-lg lg:p-space-xl rounded-xl shadow-2xl relative">
 <div class="absolute -right-20 -bottom-20 w-64 h-64 bg-primary-container/10 rounded-full blur-3xl pointer-events-none"></div>
 <div class="flex flex-col md:flex-row items-center justify-between gap-space-xl relative z-10">
 <div class="flex flex-col gap-space-sm max-w-xl">

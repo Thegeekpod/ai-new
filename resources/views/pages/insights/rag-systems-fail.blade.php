@@ -12,8 +12,8 @@
 <div class="h-1 bg-gradient-to-r from-primary-container via-primary to-secondary w-0 transition-all duration-150 ease-out" id="scroll-progress"></div>
 </div>
 <!-- Breadcrumb & Article Hero Area -->
-<section class="w-full px-margin py-space-xl bg-surface">
-<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<section class="w-full py-space-xl bg-surface">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-lg">
 <!-- Breadcrumb Bar -->
 <nav class="flex flex-wrap items-center gap-space-xs font-label-md text-label-md text-on-surface-variant">
 <a class="hover:text-primary transition-colors" href="{{ route('home') }}"  >Home</a>
@@ -96,8 +96,8 @@
 </div>
 </section>
 <!-- Technical Architecture Diagram Hero -->
-<section class="w-full px-margin py-space-lg bg-surface-dim">
-<div class="max-w-7xl mx-auto flex flex-col gap-space-md">
+<section class="w-full py-space-lg bg-surface-dim">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-md">
 <!-- Visual Container -->
 <div class="relative bg-surface-container-lowest p-space-lg md:p-space-xl rounded-xl shadow-2xl overflow-hidden">
 <!-- Architectural Backdrop & Micro Grids -->
@@ -198,8 +198,8 @@
 </div>
 </section>
 <!-- Article Core Section (Sticky Sidebar + Main Editorial Column) -->
-<section class="w-full px-margin py-space-xl bg-surface">
-<div class="max-w-7xl mx-auto flex flex-col lg:flex-row gap-space-xl items-start">
+<section class="w-full py-space-xl bg-surface">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col lg:flex-row gap-space-xl items-start">
 <!-- Left Column: Sticky Navigation Sidebar (w-1/4) -->
 <aside class="w-full lg:w-1/4 flex flex-col gap-space-lg sticky top-[140px]">
 <!-- Table of Contents Card -->
@@ -283,7 +283,7 @@
 <!-- Right Column: Editorial Body (w-3/4) -->
 <article class="w-full lg:w-3/4 flex flex-col gap-space-xl">
 <!-- Section 1: Executive Summary -->
-<section class="flex flex-col gap-space-md scroll-mt-36" id="executive-summary">
+<section class="w-full flex flex-col gap-space-md scroll-mt-36" id="executive-summary">
 <div class="flex items-center gap-space-xs">
 <span class="font-label-md text-label-md text-secondary font-mono">01 //</span>
 <h2 class="font-headline-md text-headline-md text-on-surface font-bold">Executive Summary &amp; Production Realities</h2>
@@ -318,7 +318,7 @@
 </div>
 </section>
 <!-- Section 2: The Three Choke Points -->
-<section class="flex flex-col gap-space-md scroll-mt-36" id="choke-points">
+<section class="w-full flex flex-col gap-space-md scroll-mt-36" id="choke-points">
 <div class="flex items-center gap-space-xs">
 <span class="font-label-md text-label-md text-secondary font-mono">02 //</span>
 <h2 class="font-headline-md text-headline-md text-on-surface font-bold">The 3 Choke Points in Indian Enterprise RAG</h2>
@@ -366,7 +366,7 @@
 </div>
 </section>
 <!-- Section 3: Why Naive Chunking Collapses -->
-<section class="flex flex-col gap-space-md scroll-mt-36" id="naive-chunking">
+<section class="w-full flex flex-col gap-space-md scroll-mt-36" id="naive-chunking">
 <div class="flex items-center gap-space-xs">
 <span class="font-label-md text-label-md text-secondary font-mono">03 //</span>
 <h2 class="font-headline-md text-headline-md text-on-surface font-bold">Why Naive Chunking Collapses on Indian Tax Documents</h2>
@@ -411,7 +411,7 @@
 </div>
 </section>
 <!-- Section 4: Hybrid Dense-Sparse Architecture -->
-<section class="flex flex-col gap-space-md scroll-mt-36" id="hybrid-architecture">
+<section class="w-full flex flex-col gap-space-md scroll-mt-36" id="hybrid-architecture">
 <div class="flex items-center gap-space-xs">
 <span class="font-label-md text-label-md text-secondary font-mono">04 //</span>
 <h2 class="font-headline-md text-headline-md text-on-surface font-bold">The Hybrid Dense-Sparse &amp; Layout-Aware Architecture</h2>
@@ -430,7 +430,7 @@
 </div>
 </section>
 <!-- Section 5: Quantized Inference AWQ -->
-<section class="flex flex-col gap-space-md scroll-mt-36" id="quantized-inference">
+<section class="w-full flex flex-col gap-space-md scroll-mt-36" id="quantized-inference">
 <div class="flex items-center gap-space-xs">
 <span class="font-label-md text-label-md text-secondary font-mono">05 //</span>
 <h2 class="font-headline-md text-headline-md text-on-surface font-bold">Quantized Inference: Slashing AWS vLLM Costs by 68%</h2>
@@ -454,7 +454,7 @@
 </ul>
 </section>
 <!-- Section 6: Guardrails & Code Snippet -->
-<section class="flex flex-col gap-space-md scroll-mt-36" id="pydantic-guardrails">
+<section class="w-full flex flex-col gap-space-md scroll-mt-36" id="pydantic-guardrails">
 <div class="flex items-center gap-space-xs">
 <span class="font-label-md text-label-md text-secondary font-mono">06 //</span>
 <h2 class="font-headline-md text-headline-md text-on-surface font-bold">Guardrails: Eliminating Hallucinations with Pydantic Schemas</h2>
@@ -509,7 +509,7 @@
 </div>
 </section>
 <!-- Section 7: Production Benchmark Matrix -->
-<section class="flex flex-col gap-space-md scroll-mt-36" id="benchmarks">
+<section class="w-full flex flex-col gap-space-md scroll-mt-36" id="benchmarks">
 <div class="flex items-center gap-space-xs">
 <span class="font-label-md text-label-md text-secondary font-mono">07 //</span>
 <h2 class="font-headline-md text-headline-md text-on-surface font-bold">Production Field Benchmarks</h2>
@@ -566,7 +566,7 @@
 </div>
 </section>
 <!-- Section 8: Key Takeaways for CTOs -->
-<section class="flex flex-col gap-space-md scroll-mt-36" id="key-takeaways">
+<section class="w-full flex flex-col gap-space-md scroll-mt-36" id="key-takeaways">
 <div class="flex items-center gap-space-xs">
 <span class="font-label-md text-label-md text-secondary font-mono">08 //</span>
 <h2 class="font-headline-md text-headline-md text-on-surface font-bold">Key Takeaways for Enterprise CTOs</h2>
@@ -596,8 +596,8 @@
 </div>
 </section>
 <!-- Related AI Engineering Services Section -->
-<section class="w-full px-margin py-space-xl bg-surface-container-lowest">
-<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<section class="w-full py-space-xl bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-lg">
 <div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
 <div class="flex flex-col">
 <span class="font-label-md text-label-md text-secondary uppercase tracking-wider">Turnkey Engineering Execution</span>
@@ -671,8 +671,8 @@
 </div>
 </section>
 <!-- Related Technical Articles -->
-<section class="w-full px-margin py-space-xl bg-surface">
-<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<section class="w-full py-space-xl bg-surface">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-lg">
 <div class="flex items-center justify-between">
 <div class="flex flex-col">
 <span class="font-label-md text-label-md text-secondary uppercase tracking-wider">Related Intelligence</span>
@@ -754,8 +754,8 @@
 </div>
 </section>
 <!-- Author Bio Card & Direct Feasibility Audit Booking Form -->
-<section class="w-full px-margin py-space-xl bg-surface-container-low">
-<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+<section class="w-full py-space-xl bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
 <!-- Author Bio Column -->
 <div class="lg:col-span-5 flex flex-col gap-space-md">
 <div class="flex items-center gap-space-md">

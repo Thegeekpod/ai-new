@@ -8,8 +8,8 @@
 <main class="w-full pt-32 bg-surface min-h-[calc(100vh-80px)]">
 <div class="flex flex-col w-full text-on-surface">
 <!-- Section 1: Breadcrumb & Status Ribbon -->
-<section class="w-full bg-surface-container-lowest px-gutter-mobile lg:px-margin py-3">
-<div class="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-3 text-body-sm font-body-sm">
+<section class="w-full bg-surface-container-lowest py-3">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col md:flex-row items-start md:items-center justify-between gap-3 text-body-sm font-body-sm">
 <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-on-surface-variant">
 <a class="hover:text-primary transition-colors" href="{{ route('home') }}"  >Home</a>
 <span class="text-outline">/</span>
@@ -32,11 +32,11 @@
 </div>
 </section>
 <!-- Section 2: Hero Section & Foundry Architecture Core Visualizer -->
-<section class="relative w-full px-gutter-mobile lg:px-margin pt-10 pb-16 overflow-hidden">
+<section class="relative w-full pt-10 pb-16 overflow-hidden">
 <!-- Ambient glowing backdrops -->
 <div class="absolute -top-32 left-1/4 w-96 h-96 rounded-full bg-primary-container/15 blur-[120px] pointer-events-none"></div>
 <div class="absolute top-1/3 -right-20 w-[500px] h-[500px] rounded-full bg-secondary/10 blur-[140px] pointer-events-none"></div>
-<div class="max-w-7xl mx-auto flex flex-col gap-10">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-10">
 <div class="flex flex-col items-start gap-4 max-w-4xl">
 <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-surface-container-high text-secondary font-label-md text-label-md tracking-wider uppercase">
 <span class="material-symbols-outlined text-[16px]">domain_verification</span>
@@ -180,8 +180,8 @@
 </div>
 </section>
 <!-- Section 3: Brand Story & Origin -->
-<section class="w-full px-gutter-mobile lg:px-margin py-16 bg-surface-container-lowest">
-<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+<section class="w-full py-16 bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
 <div class="lg:col-span-7 flex flex-col gap-6">
 <span class="inline-flex items-center gap-1.5 font-label-md text-label-md text-secondary tracking-widest uppercase">
 <span class="material-symbols-outlined text-[16px]">history_edu</span>
@@ -263,8 +263,8 @@
 </div>
 </section>
 <!-- Section 4: Mission & Vision -->
-<section class="w-full px-gutter-mobile lg:px-margin py-16 bg-surface">
-<div class="max-w-7xl mx-auto flex flex-col gap-10">
+<section class="w-full py-16 bg-surface">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-10">
 <div class="flex flex-col items-center text-center max-w-2xl mx-auto gap-3">
 <span class="font-label-md text-label-md text-secondary uppercase tracking-widest">Purpose &amp; Trajectory</span>
 <h2 class="font-headline-lg text-headline-lg-mobile lg:text-headline-lg text-on-surface">Architecting India's AI Infrastructure</h2>
@@ -312,8 +312,8 @@
 </div>
 </section>
 <!-- Section 5: Business & Engineering Philosophy (4 Pillars) -->
-<section class="w-full px-gutter-mobile lg:px-margin py-16 bg-surface-container-lowest">
-<div class="max-w-7xl mx-auto flex flex-col gap-12">
+<section class="w-full py-16 bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-12">
 <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
 <div>
 <span class="font-label-md text-label-md text-secondary tracking-widest uppercase">Engineering Doctrine</span>
@@ -390,8 +390,8 @@
 </div>
 </section>
 <!-- Section 6: Core AI Development Capabilities -->
-<section class="w-full px-gutter-mobile lg:px-margin py-16 bg-surface" id="capabilities">
-<div class="max-w-7xl mx-auto flex flex-col gap-12">
+<section class="w-full py-16 bg-surface" id="capabilities">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-12">
 <div class="flex flex-col items-start gap-3">
 <span class="font-label-md text-label-md text-secondary tracking-widest uppercase">Full-Spectrum Engineering</span>
 <h2 class="font-headline-lg text-headline-lg-mobile lg:text-headline-lg text-on-surface tracking-tight">
@@ -526,8 +526,8 @@
 </div>
 </section>
 <!-- Section 7: 6-Step Development Methodology -->
-<section class="w-full px-gutter-mobile lg:px-margin py-16 bg-surface-container-lowest">
-<div class="max-w-7xl mx-auto flex flex-col gap-12">
+<section class="w-full py-16 bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-12">
 <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
 <div>
 <span class="font-label-md text-label-md text-secondary tracking-widest uppercase">Delivery Lifecycle</span>
@@ -641,8 +641,8 @@
 </div>
 </section>
 <!-- Section 8: Company Values & Working Principles -->
-<section class="w-full px-gutter-mobile lg:px-margin py-16 bg-surface">
-<div class="max-w-7xl mx-auto flex flex-col gap-10">
+<section class="w-full py-16 bg-surface">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-10">
 <div class="flex flex-col items-center text-center max-w-2xl mx-auto gap-3">
 <span class="font-label-md text-label-md text-secondary uppercase tracking-widest">Ethos &amp; Standards</span>
 <h2 class="font-headline-lg text-headline-lg-mobile lg:text-headline-lg text-on-surface">How We Work With You</h2>
@@ -689,8 +689,8 @@
 </div>
 </section>
 <!-- Section 9: Leadership & Engineering Team Structure -->
-<section class="w-full px-gutter-mobile lg:px-margin py-16 bg-surface-container-lowest">
-<div class="max-w-7xl mx-auto flex flex-col gap-12">
+<section class="w-full py-16 bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-12">
 <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
 <div>
 <span class="font-label-md text-label-md text-secondary tracking-widest uppercase">The Foundry Collective</span>
@@ -788,8 +788,8 @@
 </div>
 </section>
 <!-- Section 10: Technology Expertise Ecosystem -->
-<section class="w-full px-gutter-mobile lg:px-margin py-16 bg-surface">
-<div class="max-w-7xl mx-auto flex flex-col gap-10">
+<section class="w-full py-16 bg-surface">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-10">
 <div class="flex flex-col items-center text-center max-w-2xl mx-auto gap-3">
 <span class="font-label-md text-label-md text-secondary uppercase tracking-widest">Architectural Arsenal</span>
 <h2 class="font-headline-lg text-headline-lg-mobile lg:text-headline-lg text-on-surface">Technology Expertise Ecosystem</h2>
@@ -860,8 +860,8 @@
 </div>
 </section>
 <!-- Section 11: Delivery Hubs & Regional Presence -->
-<section class="w-full px-gutter-mobile lg:px-margin py-16 bg-surface-container-lowest">
-<div class="max-w-7xl mx-auto flex flex-col gap-10">
+<section class="w-full py-16 bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-10">
 <div class="flex flex-col items-start gap-3">
 <span class="font-label-md text-label-md text-secondary tracking-widest uppercase">Geographic Footprint</span>
 <h2 class="font-headline-lg text-headline-lg-mobile lg:text-headline-lg text-on-surface tracking-tight">
@@ -927,10 +927,10 @@
 </div>
 </section>
 <!-- Section 12: High-Converting Consultation & Partnership CTA -->
-<section class="w-full px-gutter-mobile lg:px-margin py-20 bg-surface relative overflow-hidden" id="consultation-inquiry">
+<section class="w-full py-20 bg-surface relative overflow-hidden" id="consultation-inquiry">
 <!-- Kinetic edge glow -->
 <div class="absolute bottom-0 right-0 w-96 h-96 rounded-full bg-primary-container/20 blur-[130px] pointer-events-none"></div>
-<div class="max-w-7xl mx-auto p-8 md:p-12 lg:p-14 rounded-2xl bg-surface-container-low shadow-2xl">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin p-8 md:p-12 lg:p-14 rounded-2xl bg-surface-container-low shadow-2xl">
 <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
 <!-- Left Column: Value Pitch & Guarantees -->
 <div class="lg:col-span-5 flex flex-col gap-6">

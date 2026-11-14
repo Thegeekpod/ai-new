@@ -9,7 +9,7 @@
 <div class="flex flex-col w-full">
 <!-- Top Breadcrumb & Trust Strip -->
 <div class="w-full bg-surface-container-lowest py-space-sm px-gutter-mobile lg:px-margin">
-<div class="max-w-7xl mx-auto flex flex-col md:flex-row md:items-center justify-between gap-space-sm">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col md:flex-row md:items-center justify-between gap-space-sm">
 <nav class="flex items-center flex-wrap gap-2 text-on-surface-variant font-label-md text-label-md">
 <a class="hover:text-secondary transition-colors" href="{{ route('home') }}"  >Home</a>
 <span class="material-symbols-outlined text-[14px]">chevron_right</span>
@@ -32,11 +32,11 @@
 </div>
 </div>
 <!-- Hero / Case Study Header -->
-<section class="w-full relative overflow-hidden bg-gradient-to-b from-surface-container-lowest via-surface to-surface-container-low py-space-xl px-gutter-mobile lg:px-margin">
+<section class="w-full relative overflow-hidden bg-gradient-to-b from-surface-container-lowest via-surface to-surface-container-low py-space-xl">
 <!-- Atmospheric Ambient Glows -->
 <div class="absolute -top-32 right-1/4 w-96 h-96 bg-primary-container/10 rounded-full blur-3xl pointer-events-none"></div>
 <div class="absolute top-1/2 -left-20 w-80 h-80 bg-secondary/10 rounded-full blur-3xl pointer-events-none"></div>
-<div class="max-w-7xl mx-auto relative z-10 flex flex-col gap-space-lg">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin relative z-10 flex flex-col gap-space-lg">
 <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-space-md">
 <div class="max-w-4xl flex flex-col gap-space-sm">
 <div class="flex items-center gap-space-xs">
@@ -134,8 +134,8 @@
 </div>
 </section>
 <!-- Section 3: The Business Challenge -->
-<section class="w-full py-space-xl px-gutter-mobile lg:px-margin bg-surface">
-<div class="max-w-7xl mx-auto flex flex-col gap-space-xl">
+<section class="w-full py-space-xl bg-surface">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-xl">
 <div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
 <div class="max-w-2xl flex flex-col gap-space-xs">
 <span class="font-label-md text-label-md text-secondary uppercase tracking-widest">Section 01 // Operational Reality</span>
@@ -217,8 +217,8 @@
 </div>
 </section>
 <!-- Section 4: Engineering Architecture (Interactive Stages) -->
-<section class="w-full py-space-xl px-gutter-mobile lg:px-margin bg-surface-container-lowest relative" id="pipeline-architecture">
-<div class="max-w-7xl mx-auto flex flex-col gap-space-xl">
+<section class="w-full py-space-xl bg-surface-container-lowest relative" id="pipeline-architecture">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-xl">
 <div class="flex flex-col gap-space-xs max-w-3xl">
 <span class="font-label-md text-label-md text-secondary uppercase tracking-widest">Section 02 // Engineering Architecture</span>
 <h2 class="font-display text-headline-lg text-on-surface tracking-tight">Four-Stage Sovereign Inference Pipeline</h2>
@@ -347,8 +347,8 @@
 </div>
 </section>
 <!-- Section 5: Phased Engineering Process -->
-<section class="w-full py-space-xl px-gutter-mobile lg:px-margin bg-surface">
-<div class="max-w-7xl mx-auto flex flex-col gap-space-xl">
+<section class="w-full py-space-xl bg-surface">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-xl">
 <div class="flex flex-col gap-space-xs max-w-3xl">
 <span class="font-label-md text-label-md text-secondary uppercase tracking-widest">Section 03 // Execution Methodology</span>
 <h2 class="font-display text-headline-lg text-on-surface tracking-tight">From Raw Data Audit to Production in 4 Weeks</h2>
@@ -429,8 +429,8 @@
 </div>
 </section>
 <!-- Section 6: Categorized Tech Stack Grid -->
-<section class="w-full py-space-xl px-gutter-mobile lg:px-margin bg-surface-container-lowest">
-<div class="max-w-7xl mx-auto flex flex-col gap-space-xl">
+<section class="w-full py-space-xl bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-xl">
 <div class="flex flex-col gap-space-xs max-w-3xl">
 <span class="font-label-md text-label-md text-secondary uppercase tracking-widest">Section 04 // Production Stack</span>
 <h2 class="font-display text-headline-lg text-on-surface tracking-tight">Sovereign Architecture &amp; Compute Specification</h2>
@@ -527,8 +527,8 @@
 </div>
 </section>
 <!-- Section 7: Verifiable Project Outcomes & Before/After Matrix -->
-<section class="w-full py-space-xl px-gutter-mobile lg:px-margin bg-surface">
-<div class="max-w-7xl mx-auto flex flex-col gap-space-xl">
+<section class="w-full py-space-xl bg-surface">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-xl">
 <div class="flex flex-col gap-space-xs max-w-3xl">
 <span class="font-label-md text-label-md text-secondary uppercase tracking-widest">Section 05 // Impact Verification</span>
 <h2 class="font-display text-headline-lg text-on-surface tracking-tight">Before vs. After Enterprise Benchmarks</h2>
@@ -613,8 +613,8 @@
 </div>
 </section>
 <!-- Section 8: Stakeholder Endorsement Quote -->
-<section class="w-full py-space-xl px-gutter-mobile lg:px-margin bg-surface-container-lowest">
-<div class="max-w-7xl mx-auto">
+<section class="w-full py-space-xl bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin">
 <div class="relative rounded-2xl bg-gradient-to-r from-surface-container-low via-surface-container to-surface-container-low p-space-lg lg:p-space-xl shadow-2xl overflow-hidden">
 <div class="absolute -right-16 -bottom-16 w-64 h-64 bg-primary/10 rounded-full blur-3xl pointer-events-none"></div>
 <div class="flex flex-col gap-space-lg relative z-10">
@@ -647,8 +647,8 @@
 </div>
 </section>
 <!-- Section 9: Related Case Studies Carousel -->
-<section class="w-full py-space-xl px-gutter-mobile lg:px-margin bg-surface">
-<div class="max-w-7xl mx-auto flex flex-col gap-space-xl">
+<section class="w-full py-space-xl bg-surface">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-xl">
 <div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
 <div class="max-w-2xl flex flex-col gap-space-xs">
 <span class="font-label-md text-label-md text-secondary uppercase tracking-widest">Explore More Transformations</span>
@@ -726,8 +726,8 @@
 </div>
 </section>
 <!-- Section 10: Technical Feasibility Audit / Consultation Intake -->
-<section class="w-full py-space-xl px-gutter-mobile lg:px-margin bg-surface-container-lowest" id="audit-intake">
-<div class="max-w-7xl mx-auto rounded-2xl bg-surface-container p-space-lg lg:p-space-xl flex flex-col lg:flex-row gap-space-xl items-start">
+<section class="w-full py-space-xl bg-surface-container-lowest" id="audit-intake">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin rounded-2xl bg-surface-container p-space-lg lg:p-space-xl flex flex-col lg:flex-row gap-space-xl items-start">
 <div class="flex-1 flex flex-col gap-space-md">
 <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-container-high text-secondary font-label-md text-label-md self-start">
 <span class="w-2 h-2 rounded-full bg-secondary"></span>

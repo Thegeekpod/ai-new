@@ -8,8 +8,8 @@
 <main class="w-full pt-32 bg-surface min-h-[calc(100vh-80px)]">
 <div class="flex flex-col w-full">
 <!-- TOP TELEMETRY & BREADCRUMB BAR -->
-<section class="w-full bg-surface-container-lowest border-b-0 px-gutter-mobile lg:px-margin py-space-sm">
-<div class="max-w-7xl mx-auto flex flex-col md:flex-row md:items-center justify-between gap-space-sm text-body-sm font-body-sm text-on-surface-variant">
+<section class="w-full bg-surface-container-lowest border-b-0 py-space-sm">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col md:flex-row md:items-center justify-between gap-space-sm text-body-sm font-body-sm text-on-surface-variant">
 <div class="flex items-center gap-2 overflow-x-auto whitespace-nowrap py-1">
 <a class="hover:text-secondary transition-colors inline-flex items-center gap-1 font-label-md text-label-md" href="{{ route('home') }}"  >
 <span class="material-symbols-outlined text-[16px]">home</span> Home
@@ -29,11 +29,11 @@
 </div>
 </section>
 <!-- HERO SECTION: PRODUCTION OUTCOMES -->
-<section class="relative w-full overflow-hidden px-gutter-mobile lg:px-margin pt-space-xl pb-space-lg">
+<section class="relative w-full overflow-hidden pt-space-xl pb-space-lg">
 <!-- Atmospheric glows -->
 <div class="absolute top-0 right-1/4 w-96 h-96 bg-primary/10 rounded-full blur-3xl pointer-events-none -z-10"></div>
 <div class="absolute bottom-0 left-1/3 w-80 h-80 bg-secondary/10 rounded-full blur-3xl pointer-events-none -z-10"></div>
-<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-lg">
 <div class="flex flex-col gap-space-sm max-w-4xl">
 <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-container-high w-fit">
 <span class="material-symbols-outlined text-secondary text-[16px]">verified</span>
@@ -102,8 +102,8 @@
 </div>
 </section>
 <!-- INTERACTIVE TAXONOMY & FILTER BAR -->
-<section class="sticky top-20 z-40 bg-surface/90 backdrop-blur-xl px-gutter-mobile lg:px-margin py-space-sm shadow-md">
-<div class="max-w-7xl mx-auto flex flex-col gap-space-sm" id="case-study-filters">
+<section class="w-full sticky top-20 z-40 bg-surface/90 backdrop-blur-xl py-space-sm shadow-md">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-sm" id="case-study-filters">
 <!-- Top Row: Archetype Segment Tabs -->
 <div class="flex flex-wrap items-center justify-between gap-space-sm">
 <div class="flex items-center gap-2 p-1 bg-surface-container-lowest rounded-xl overflow-x-auto w-full md:w-auto">
@@ -146,8 +146,8 @@
 </div>
 </section>
 <!-- FEATURED FLAGSHIP CASE STUDY (HERO BANNER CARD) -->
-<section class="w-full px-gutter-mobile lg:px-margin py-space-xl">
-<div class="max-w-7xl mx-auto">
+<section class="w-full py-space-xl">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin">
 <div class="flex items-center justify-between gap-space-sm mb-space-md">
 <div class="flex items-center gap-2">
 <span class="material-symbols-outlined text-secondary text-[20px]">military_tech</span>
@@ -293,8 +293,8 @@
 </div>
 </section>
 <!-- DETAILED CASE STUDIES GRID -->
-<section class="w-full px-gutter-mobile lg:px-margin py-space-lg">
-<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<section class="w-full py-space-lg">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-lg">
 <div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm">
 <div>
 <span class="font-label-lg text-label-lg text-secondary uppercase tracking-widest">Production Deployments &amp; Applied R&amp;D</span>
@@ -700,8 +700,8 @@
 </div>
 </section>
 <!-- ENGINEERING RIGOR & 4-STAGE LIFECYCLE BREAKDOWN -->
-<section class="w-full bg-surface-container-lowest px-gutter-mobile lg:px-margin py-space-xl">
-<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<section class="w-full bg-surface-container-lowest py-space-xl">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-lg">
 <div class="flex flex-col gap-2 max-w-3xl">
 <span class="font-label-lg text-label-lg text-secondary uppercase tracking-widest">Our Engineering Standard</span>
 <h2 class="font-display text-headline-lg text-on-surface">The 4-Stage Production Delivery Lifecycle</h2>
@@ -778,8 +778,8 @@
 </div>
 </section>
 <!-- VERIFIED ENTERPRISE TESTIMONIALS & ENDORSEMENTS -->
-<section class="w-full px-gutter-mobile lg:px-margin py-space-xl">
-<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<section class="w-full py-space-xl">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-lg">
 <div class="flex flex-col gap-2">
 <span class="font-label-lg text-label-lg text-secondary uppercase tracking-widest">Client Endorsements</span>
 <h2 class="font-display text-headline-lg text-on-surface">What Engineering Leaders Say</h2>
@@ -861,8 +861,8 @@
 </div>
 </section>
 <!-- FEASIBILITY AUDIT INTAKE & CTA MODULE -->
-<section class="w-full px-gutter-mobile lg:px-margin pb-space-xl">
-<div class="max-w-7xl mx-auto">
+<section class="w-full pb-space-xl">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin">
 <div class="bg-surface-container-high rounded-2xl p-space-lg lg:p-space-xl relative overflow-hidden shadow-2xl">
 <!-- Ambient accents -->
 <div class="absolute -right-20 -top-20 w-80 h-80 bg-primary/20 rounded-full blur-3xl pointer-events-none"></div>

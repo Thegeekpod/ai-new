@@ -8,8 +8,8 @@
 <main class="w-full pt-32 bg-surface min-h-[calc(100vh-80px)]">
 <div class="flex flex-col w-full">
 <!-- System Status Notification Bar -->
-<section class="w-full bg-surface-container-lowest py-space-sm px-margin border-none">
-<div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-space-sm font-label-md text-label-md text-on-surface-variant">
+<section class="w-full bg-surface-container-lowest py-space-sm border-none">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-wrap items-center justify-between gap-space-sm font-label-md text-label-md text-on-surface-variant">
 <div class="flex items-center gap-space-sm">
 <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-surface-container text-secondary">
 <span class="w-1.5 h-1.5 rounded-full bg-secondary shadow-[0_0_8px_rgba(69,223,240,0.8)]"></span>
@@ -27,8 +27,8 @@
 </div>
 </section>
 <!-- Hero Section -->
-<section class="w-full relative overflow-hidden py-space-xl px-margin bg-surface">
-<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+<section class="w-full relative overflow-hidden py-space-xl bg-surface">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
 <!-- Left Content Column -->
 <div class="lg:col-span-7 flex flex-col gap-space-md">
 <div class="inline-flex items-center gap-space-xs w-fit px-3 py-1 rounded-full bg-surface-container-high text-secondary font-label-md text-label-md">
@@ -144,8 +144,8 @@
 </div>
 </section>
 <!-- Problem / Operational Challenges Section -->
-<section class="w-full py-space-xl px-margin bg-surface-container-lowest">
-<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<section class="w-full py-space-xl bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-lg">
 <div class="flex flex-col gap-space-xs max-w-3xl">
 <span class="font-label-lg text-label-lg text-secondary uppercase tracking-widest">CRITICAL BOTTLENECK ANALYSIS</span>
 <h2 class="font-headline-lg text-headline-lg text-on-surface">Operational Challenges in Indian &amp; Global Healthcare</h2>
@@ -216,8 +216,8 @@
 </div>
 </section>
 <!-- Solutions Catalog Grid -->
-<section class="w-full py-space-xl px-margin bg-surface" id="solutions-catalog">
-<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<section class="w-full py-space-xl bg-surface" id="solutions-catalog">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-lg">
 <div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
 <div class="flex flex-col gap-space-xs max-w-2xl">
 <span class="font-label-lg text-label-lg text-primary uppercase tracking-widest">DEPLOYMENT CAPABILITIES</span>
@@ -324,8 +324,8 @@
 </div>
 </section>
 <!-- Interactive Workflow Section -->
-<section class="w-full py-space-xl px-margin bg-surface-container-lowest">
-<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<section class="w-full py-space-xl bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-lg">
 <div class="flex flex-col gap-space-xs text-center max-w-3xl mx-auto">
 <span class="font-label-lg text-label-lg text-secondary uppercase tracking-widest">END-TO-END PIPELINE</span>
 <h2 class="font-headline-lg text-headline-lg text-on-surface">From Raw Patient Interaction to Sovereign ABDM Health Record</h2>
@@ -366,8 +366,8 @@
 </div>
 </section>
 <!-- Production Impact & Case Studies -->
-<section class="w-full py-space-xl px-margin bg-surface">
-<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<section class="w-full py-space-xl bg-surface">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-lg">
 <div class="flex flex-col gap-space-xs max-w-2xl">
 <span class="font-label-lg text-label-lg text-primary uppercase tracking-widest">VERIFIED PRODUCTION IMPACT</span>
 <h2 class="font-headline-lg text-headline-lg text-on-surface">Real-World Clinical Deployments</h2>
@@ -450,8 +450,8 @@
 </div>
 </section>
 <!-- Visual Proof: AI Diagnostics Showcase -->
-<section class="w-full py-space-xl px-margin bg-surface-container-lowest">
-<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-space-xl items-center">
+<section class="w-full py-space-xl bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin grid grid-cols-1 lg:grid-cols-2 gap-space-xl items-center">
 <div class="relative rounded-xl overflow-hidden shadow-2xl bg-surface-container h-80 sm:h-96">
 <img class="w-full h-full object-cover" data-alt="Dark clinical medical UI displaying a high-resolution chest radiograph with glowing cyan Grad-CAM heatmaps highlighting pulmonary consolidation. Violet status widgets show confidence metrics and ICD-10 suggestions in a modern medical software dashboard." src="{{ asset('images/assets/img_17efa0aab4.png') }}"/>
 <div class="absolute bottom-3 left-3 right-3 p-space-sm rounded-lg bg-surface-container-highest/90 backdrop-blur-md flex items-center justify-between text-on-surface">
@@ -486,8 +486,8 @@
 </div>
 </section>
 <!-- Security, Privacy & Compliance (Sovereign Promise) -->
-<section class="w-full py-space-xl px-margin bg-surface">
-<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<section class="w-full py-space-xl bg-surface">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-lg">
 <div class="flex flex-col gap-space-xs max-w-3xl">
 <span class="font-label-lg text-label-lg text-secondary uppercase tracking-widest">SOVEREIGN HEALTH ARCHITECTURE</span>
 <h2 class="font-headline-lg text-headline-lg text-on-surface">The Clinical Data Sovereignty Promise</h2>
@@ -534,8 +534,8 @@
 </div>
 </section>
 <!-- Recommended Healthcare Tech Stack -->
-<section class="w-full py-space-xl px-margin bg-surface-container-lowest">
-<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<section class="w-full py-space-xl bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-lg">
 <div class="flex flex-col gap-space-xs max-w-2xl">
 <span class="font-label-lg text-label-lg text-primary uppercase tracking-widest">TECHNICAL STACK</span>
 <h2 class="font-headline-lg text-headline-lg text-on-surface">Engineered for Clinical Robustness</h2>
@@ -606,8 +606,8 @@
 </div>
 </section>
 <!-- Related Service Pathways -->
-<section class="w-full py-space-xl px-margin bg-surface">
-<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<section class="w-full py-space-xl bg-surface">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-lg">
 <div class="flex flex-col gap-space-xs max-w-2xl">
 <span class="font-label-lg text-label-lg text-secondary uppercase tracking-widest">EXPLORE ADJACENT SERVICES</span>
 <h2 class="font-headline-lg text-headline-lg text-on-surface">Complementary AI Engineering Solutions</h2>
@@ -649,8 +649,8 @@
 </div>
 </section>
 <!-- Comprehensive Healthcare SEO FAQ Accordion -->
-<section class="w-full py-space-xl px-margin bg-surface-container-lowest">
-<div class="max-w-4xl mx-auto flex flex-col gap-space-lg">
+<section class="w-full py-space-xl bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-lg">
 <div class="flex flex-col gap-space-xs text-center">
 <span class="font-label-lg text-label-lg text-secondary uppercase tracking-widest">KNOWLEDGE BASE</span>
 <h2 class="font-headline-lg text-headline-lg text-on-surface">Frequently Asked Questions</h2>
@@ -721,8 +721,8 @@
 </div>
 </section>
 <!-- Consultation Booking Section -->
-<section class="w-full py-space-xl px-margin bg-surface" id="consultation-booking">
-<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-start">
+<section class="w-full py-space-xl bg-surface" id="consultation-booking">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-start">
 <!-- Left Consultation Details -->
 <div class="lg:col-span-5 flex flex-col gap-space-md">
 <span class="font-label-lg text-label-lg text-secondary uppercase tracking-widest">SCHEDULE STRATEGY SESSION</span>

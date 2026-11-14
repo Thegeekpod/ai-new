@@ -8,8 +8,8 @@
 <main class="w-full pt-32 bg-surface min-h-[calc(100vh-80px)]">
 <div class="flex flex-col w-full">
 <!-- Operational SLA & Protocol Bar -->
-<section class="w-full bg-surface-container-lowest py-2.5 px-margin">
-<div class="max-w-[1440px] mx-auto flex flex-col xl:flex-row items-start xl:items-center justify-between gap-space-sm text-body-sm">
+<section class="w-full bg-surface-container-lowest py-2.5">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col xl:flex-row items-start xl:items-center justify-between gap-space-sm text-body-sm">
 <div class="flex flex-wrap items-center gap-space-xs text-on-surface-variant font-code text-code">
 <span class="hover:text-primary transition-colors cursor-pointer">Home</span>
 <span class="text-outline-variant">/</span>
@@ -38,10 +38,10 @@
 </div>
 </section>
 <!-- Hero Section -->
-<section class="relative w-full py-space-xl px-margin overflow-hidden bg-surface">
+<section class="relative w-full py-space-xl overflow-hidden bg-surface">
 <div class="absolute -top-32 -left-32 w-96 h-96 rounded-full bg-primary-container/10 blur-[100px] pointer-events-none"></div>
 <div class="absolute top-1/2 -right-32 w-[30rem] h-[30rem] rounded-full bg-secondary/10 blur-[120px] pointer-events-none"></div>
-<div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center relative z-10">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center relative z-10">
 <div class="lg:col-span-7 flex flex-col gap-space-md">
 <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-container-high w-fit shadow-sm">
 <span class="w-2 h-2 rounded-full bg-secondary"></span>
@@ -130,8 +130,8 @@
 </div>
 </section>
 <!-- Industry Landscape & The High-Impact AI Opportunity -->
-<section class="w-full py-space-xl px-margin bg-surface-container-low">
-<div class="max-w-[1440px] mx-auto flex flex-col gap-space-lg">
+<section class="w-full py-space-xl bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-lg">
 <div class="flex flex-col gap-space-xs max-w-3xl">
 <span class="font-label-md text-label-md uppercase tracking-wider text-secondary">Market Context • India E-Commerce Paradigm</span>
 <h2 class="font-headline-lg text-headline-lg text-on-surface">Deterministic Neural Engineering vs. Generic Chatbots</h2>
@@ -174,8 +174,8 @@
 </div>
 </section>
 <!-- 4 Major Operational Challenges in Indian E-Commerce We Solve -->
-<section class="w-full py-space-xl px-margin bg-surface">
-<div class="max-w-[1440px] mx-auto flex flex-col gap-space-lg">
+<section class="w-full py-space-xl bg-surface">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-lg">
 <div class="flex flex-col gap-space-xs">
 <span class="font-label-md text-label-md uppercase tracking-wider text-primary">Direct Interventions</span>
 <h2 class="font-headline-lg text-headline-lg text-on-surface">Engineered to Neutralize Indian Retail Bottlenecks</h2>
@@ -261,8 +261,8 @@
 </div>
 </section>
 <!-- Core AI Solutions Designed for E-Commerce & Retail (6 Pillars) -->
-<section class="w-full py-space-xl px-margin bg-surface-container-low">
-<div class="max-w-[1440px] mx-auto flex flex-col gap-space-lg">
+<section class="w-full py-space-xl bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-lg">
 <div class="flex flex-col gap-space-xs max-w-3xl">
 <span class="font-label-md text-label-md uppercase tracking-wider text-secondary">Modular Architecture</span>
 <h2 class="font-headline-lg text-headline-lg text-on-surface">6 Core Autonomous Retail Capabilities</h2>
@@ -371,8 +371,8 @@
 </div>
 </section>
 <!-- Interactive Workflow Architecture Diagram -->
-<section class="w-full py-space-xl px-margin bg-surface" id="architecture-topology">
-<div class="max-w-[1440px] mx-auto flex flex-col gap-space-lg">
+<section class="w-full py-space-xl bg-surface" id="architecture-topology">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-lg">
 <div class="flex flex-col gap-space-xs">
 <div class="flex items-center gap-2">
 <span class="w-2 h-2 rounded-full bg-secondary"></span>
@@ -479,8 +479,8 @@
 </div>
 </section>
 <!-- Custom AI Software & Agentic Capabilities for Retailers (3 Columns) -->
-<section class="w-full py-space-xl px-margin bg-surface-container-low">
-<div class="max-w-[1440px] mx-auto flex flex-col gap-space-lg">
+<section class="w-full py-space-xl bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-lg">
 <div class="flex flex-col gap-space-xs max-w-3xl">
 <span class="font-label-md text-label-md uppercase tracking-wider text-primary">Capabilities Breakdown</span>
 <h2 class="font-headline-lg text-headline-lg text-on-surface">Architected for Every Retail Function</h2>
@@ -571,8 +571,8 @@
 </div>
 </section>
 <!-- Real-World Business Scenarios / Case Deployments -->
-<section class="w-full py-space-xl px-margin bg-surface">
-<div class="max-w-[1440px] mx-auto flex flex-col gap-space-lg">
+<section class="w-full py-space-xl bg-surface">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-lg">
 <div class="flex flex-col gap-space-xs">
 <span class="font-label-md text-label-md uppercase tracking-wider text-secondary">Demonstrated Impact</span>
 <h2 class="font-headline-lg text-headline-lg text-on-surface">Production Field Case Studies Across India</h2>
@@ -657,8 +657,8 @@
 </div>
 </section>
 <!-- Technology & Integration Ecosystem Grid -->
-<section class="w-full py-space-xl px-margin bg-surface-container-low">
-<div class="max-w-[1440px] mx-auto flex flex-col gap-space-lg">
+<section class="w-full py-space-xl bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-lg">
 <div class="flex flex-col gap-space-xs">
 <span class="font-label-md text-label-md uppercase tracking-wider text-secondary">Deterministic Stack</span>
 <h2 class="font-headline-lg text-headline-lg text-on-surface">Production Models &amp; Certified Integrations</h2>
@@ -759,8 +759,8 @@
 </div>
 </section>
 <!-- Security, Privacy & DPDP Act 2023 Compliance Panel -->
-<section class="w-full py-space-xl px-margin bg-surface">
-<div class="max-w-[1440px] mx-auto bg-surface-container p-space-lg lg:p-space-xl rounded-xl shadow-xl flex flex-col gap-space-lg">
+<section class="w-full py-space-xl bg-surface">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin bg-surface-container p-space-lg lg:p-space-xl rounded-xl shadow-xl flex flex-col gap-space-lg">
 <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-space-md pb-space-md border-b border-surface-container-highest">
 <div class="flex flex-col gap-1">
 <span class="font-label-md text-label-md uppercase tracking-wider text-secondary">Sovereign Data Governance</span>
@@ -803,8 +803,8 @@
 </div>
 </section>
 <!-- 4-Stage Implementation Methodology -->
-<section class="w-full py-space-xl px-margin bg-surface-container-low">
-<div class="max-w-[1440px] mx-auto flex flex-col gap-space-lg">
+<section class="w-full py-space-xl bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-lg">
 <div class="flex flex-col gap-space-xs">
 <span class="font-label-md text-label-md uppercase tracking-wider text-primary">Deployment Roadmap</span>
 <h2 class="font-headline-lg text-headline-lg text-on-surface">4-Week Production Readiness Sprint</h2>
@@ -869,8 +869,8 @@
 </div>
 </section>
 <!-- Related Solutions Navigation Grid -->
-<section class="w-full py-space-lg px-margin bg-surface">
-<div class="max-w-[1440px] mx-auto flex flex-col gap-space-md">
+<section class="w-full py-space-lg bg-surface">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-md">
 <div class="flex items-center justify-between">
 <span class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant">Complementary Architectural Blueprints</span>
 <a class="text-secondary hover:text-secondary-fixed text-code font-code transition-colors flex items-center gap-1" href="{{ route('solutions') }}"  >
@@ -902,8 +902,8 @@
 </div>
 </section>
 <!-- Industry-Specific FAQ Accordion -->
-<section class="w-full py-space-xl px-margin bg-surface-container-low">
-<div class="max-w-[1440px] mx-auto flex flex-col lg:flex-row gap-space-xl">
+<section class="w-full py-space-xl bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col lg:flex-row gap-space-xl">
 <div class="lg:w-1/3 flex flex-col gap-space-sm">
 <span class="font-label-md text-label-md uppercase tracking-wider text-secondary">Technical Clarifications</span>
 <h2 class="font-headline-lg text-headline-lg text-on-surface">Frequently Asked Architecture Questions</h2>
@@ -973,8 +973,8 @@
 </div>
 </section>
 <!-- High-Converting Architecture Consultation Intake Card -->
-<section class="w-full py-space-xl px-margin bg-surface" id="consultation-card">
-<div class="max-w-[1440px] mx-auto bg-surface-container-high rounded-2xl p-space-lg lg:p-space-xl shadow-2xl relative overflow-hidden">
+<section class="w-full py-space-xl bg-surface" id="consultation-card">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin bg-surface-container-high rounded-2xl p-space-lg lg:p-space-xl shadow-2xl relative overflow-hidden">
 <div class="absolute -bottom-24 -right-24 w-80 h-80 rounded-full bg-primary-container/20 blur-[80px] pointer-events-none"></div>
 <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl relative z-10">
 <!-- Left: Pitch & Guarantees -->

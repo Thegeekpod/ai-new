@@ -1,5 +1,5 @@
 <footer class="w-full bg-surface-container-lowest text-on-surface-variant pt-space-xl pb-space-lg border-t border-surface-container/50">
-    <div class="max-w-7xl mx-auto px-gutter-mobile lg:px-margin">
+    <div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin">
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-space-xl pb-space-xl">
             
             <!-- Brand & Mission Column -->

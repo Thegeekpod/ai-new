@@ -8,7 +8,8 @@
 <main class="w-full pt-32 bg-surface min-h-[calc(100vh-80px)]">
 <div class="flex flex-col w-full">
 <!-- BREADCRUMB & METADATA BAR -->
-<section class="w-full px-gutter-mobile lg:px-margin max-w-7xl mx-auto pt-4 pb-6">
+<section class="w-full pt-4 pb-6">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin">
 <div class="flex flex-wrap items-center justify-between gap-4">
 <nav aria-label="Breadcrumb" class="flex items-center gap-2">
 <a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors" href="{{ route('home') }}"  >Home</a>
@@ -28,9 +29,11 @@
         </span>
 </div>
 </div>
+</div>
 </section>
 <!-- HERO SECTION -->
-<section class="w-full px-gutter-mobile lg:px-margin max-w-7xl mx-auto pb-16 relative">
+<section class="w-full pb-16 relative">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin">
 <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
 <!-- Left Column: Narrative -->
 <div class="lg:col-span-7 flex flex-col gap-6">
@@ -135,10 +138,11 @@
 </div>
 </div>
 </div>
+</div>
 </section>
 <!-- STRATEGIC VALUE PILLARS SECTION -->
 <section class="w-full bg-surface-container-lowest py-20">
-<div class="max-w-7xl mx-auto px-gutter-mobile lg:px-margin">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin">
 <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-12">
 <div class="max-w-2xl">
 <span class="font-label-md text-label-md text-secondary tracking-widest uppercase">The Engineering Differential</span>
@@ -215,7 +219,8 @@
 </div>
 </section>
 <!-- 6 CORE SERVICES GRID -->
-<section class="w-full px-gutter-mobile lg:px-margin max-w-7xl mx-auto py-24">
+<section class="w-full py-24">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin">
 <div class="text-center max-w-3xl mx-auto pb-16">
 <span class="font-label-md text-label-md text-secondary tracking-widest uppercase">Comprehensive Offerings</span>
 <h2 class="font-display text-display text-on-surface mt-2">
@@ -497,10 +502,11 @@
 </div>
 </div>
 </div>
+</div>
 </section>
 <!-- BUSINESS PROBLEMS WE SOLVE -->
 <section class="w-full bg-surface-container-lowest py-20">
-<div class="max-w-7xl mx-auto px-gutter-mobile lg:px-margin">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin">
 <div class="max-w-3xl pb-14">
 <span class="font-label-md text-label-md text-secondary tracking-widest uppercase">Targeted Outcomes</span>
 <h2 class="font-display text-headline-lg text-on-surface mt-2">
@@ -587,7 +593,8 @@
 </div>
 </section>
 <!-- 6-STEP AI DEVELOPMENT LIFECYCLE -->
-<section class="w-full px-gutter-mobile lg:px-margin max-w-7xl mx-auto py-24">
+<section class="w-full py-24">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin">
 <div class="text-center max-w-2xl mx-auto pb-16">
 <span class="font-label-md text-label-md text-secondary tracking-widest uppercase">Methodology</span>
 <h2 class="font-display text-display text-on-surface mt-2">
@@ -695,10 +702,11 @@
 </div>
 </div>
 </div>
+</div>
 </section>
 <!-- FEATURED CLIENT CASE STUDIES -->
 <section class="w-full bg-surface-container-lowest py-20" id="case-studies">
-<div class="max-w-7xl mx-auto px-gutter-mobile lg:px-margin">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin">
 <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-14">
 <div>
 <span class="font-label-md text-label-md text-secondary tracking-widest uppercase">Proven Deployments</span>
@@ -827,7 +835,8 @@
 </div>
 </section>
 <!-- TECHNOLOGY ECOSYSTEM & FRAMEWORKS -->
-<section class="w-full px-gutter-mobile lg:px-margin max-w-7xl mx-auto py-24">
+<section class="w-full py-24">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin">
 <div class="text-center max-w-3xl mx-auto pb-14">
 <span class="font-label-md text-label-md text-secondary tracking-widest uppercase">Deep Tech Stack</span>
 <h2 class="font-display text-display text-on-surface mt-2">
@@ -939,10 +948,11 @@
 </div>
 </div>
 </div>
+</div>
 </section>
 <!-- WHY CHOOSE US / THE AGENCY ADVANTAGE -->
 <section class="w-full bg-surface-container-lowest py-20">
-<div class="max-w-7xl mx-auto px-gutter-mobile lg:px-margin">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin">
 <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
 <div class="lg:col-span-5 space-y-6">
 <span class="font-label-md text-label-md text-secondary tracking-widest uppercase">The Agency Advantage</span>
@@ -993,7 +1003,8 @@
 </div>
 </section>
 <!-- FAQ SECTION ACCORDION -->
-<section class="w-full px-gutter-mobile lg:px-margin max-w-7xl mx-auto py-24">
+<section class="w-full py-24">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin">
 <div class="max-w-3xl mx-auto text-center pb-14">
 <span class="font-label-md text-label-md text-secondary tracking-widest uppercase">Answers &amp; Clarifications</span>
 <h2 class="font-display text-display text-on-surface mt-2">
@@ -1003,7 +1014,7 @@
         Everything you need to know about our engineering engagements, deployment timelines, and pricing model in India.
       </p>
 </div>
-<div class="max-w-4xl mx-auto space-y-4">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin space-y-4">
 <!-- FAQ Item 1 -->
 <details class="bg-surface-container rounded-xl p-6 group transition-colors open:bg-surface-container-high" open="">
 <summary class="font-headline-sm text-headline-sm text-on-surface flex items-center justify-between cursor-pointer list-none">
@@ -1069,10 +1080,11 @@
         </div>
 </details>
 </div>
+</div>
 </section>
 <!-- INTERACTIVE HIGH-CONVERTING CONSULTATION SECTION -->
 <section class="w-full bg-surface-container-lowest py-20">
-<div class="max-w-7xl mx-auto px-gutter-mobile lg:px-margin">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin">
 <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
 <!-- Left: Pitch & Hub Contacts -->
 <div class="lg:col-span-5 space-y-6">

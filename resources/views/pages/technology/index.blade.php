@@ -8,8 +8,8 @@
 <main class="w-full pt-32 bg-surface min-h-[calc(100vh-80px)]">
 <div class="flex flex-col w-full">
 <!-- Section 1: Telemetry & Breadcrumb Bar -->
-<section class="w-full bg-surface-container-lowest px-margin py-space-sm">
-<div class="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-space-sm">
+<section class="w-full bg-surface-container-lowest py-space-sm">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col md:flex-row items-start md:items-center justify-between gap-space-sm">
 <div class="flex items-center gap-space-xs font-label-md text-label-md text-on-surface-variant">
 <a class="hover:text-secondary transition-colors" href="{{ route('home') }}"  >Home</a>
 <span class="text-outline">/</span>
@@ -34,12 +34,12 @@
 </div>
 </section>
 <!-- Section 2: Hero Section -->
-<section class="relative w-full overflow-hidden bg-background px-margin py-space-xl">
+<section class="relative w-full overflow-hidden bg-background py-space-xl">
 <!-- Algorithmic Grid Backdrop & Kinetic Glow Accents -->
 <div class="absolute inset-0 bg-[radial-gradient(#1b2b3e_1px,transparent_1px)] [background-size:24px_24px] opacity-25 pointer-events-none"></div>
 <div class="absolute top-1/4 right-5 w-96 h-96 rounded-full bg-primary-container/20 blur-[120px] pointer-events-none"></div>
 <div class="absolute -bottom-10 left-10 w-80 h-80 rounded-full bg-secondary-container/15 blur-[100px] pointer-events-none"></div>
-<div class="relative max-w-7xl mx-auto flex flex-col gap-space-xl">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin relative flex flex-col gap-space-xl">
 <div class="max-w-4xl flex flex-col gap-space-md">
 <div class="inline-flex items-center gap-space-xs self-start px-space-sm py-space-xs rounded-full bg-surface-container-high text-secondary font-label-md text-label-md uppercase tracking-widest shadow-sm">
 <span class="material-symbols-outlined text-[15px]">terminal</span>
@@ -100,8 +100,8 @@
 </div>
 </section>
 <!-- Section 3: Technology Ecosystem Introduction & Philosophy Banner -->
-<section class="w-full bg-surface-container-lowest px-margin py-space-xl">
-<div class="max-w-7xl mx-auto rounded-xl bg-surface-container p-space-xl shadow-2xl relative overflow-hidden">
+<section class="w-full bg-surface-container-lowest py-space-xl">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin rounded-xl bg-surface-container p-space-xl shadow-2xl relative overflow-hidden">
 <div class="absolute -right-16 -top-16 w-64 h-64 rounded-full bg-secondary-container/10 blur-[80px]"></div>
 <div class="relative grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
 <div class="lg:col-span-8 flex flex-col gap-space-sm">
@@ -161,8 +161,8 @@
 </div>
 </section>
 <!-- Section 4: Comprehensive Technology Categories Grid -->
-<section class="w-full bg-background px-margin py-space-xl" id="tech-categories">
-<div class="max-w-7xl mx-auto flex flex-col gap-space-xl">
+<section class="w-full bg-background py-space-xl" id="tech-categories">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-xl">
 <div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
 <div>
 <span class="font-label-lg text-label-lg text-secondary tracking-widest uppercase">Layered Stack Taxonomy</span>
@@ -526,8 +526,8 @@
 </div>
 </section>
 <!-- Section 5: Technology Selection Methodology -->
-<section class="w-full bg-surface-container-lowest px-margin py-space-xl">
-<div class="max-w-7xl mx-auto flex flex-col gap-space-xl">
+<section class="w-full bg-surface-container-lowest py-space-xl">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-xl">
 <div class="text-center max-w-3xl mx-auto flex flex-col items-center gap-space-xs">
 <span class="font-label-lg text-label-lg text-secondary tracking-widest uppercase">Precision Decision Matrix</span>
 <h2 class="font-headline-lg text-headline-lg text-on-surface">
@@ -614,8 +614,8 @@
 </div>
 </section>
 <!-- Section 6: Related AI Services Matrix -->
-<section class="w-full bg-background px-margin py-space-xl">
-<div class="max-w-7xl mx-auto flex flex-col gap-space-xl">
+<section class="w-full bg-background py-space-xl">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-xl">
 <div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
 <div>
 <span class="font-label-lg text-label-lg text-secondary tracking-widest uppercase">Applied Delivery</span>
@@ -700,8 +700,8 @@
 </div>
 </section>
 <!-- Section 7: FAQ Accordion -->
-<section class="w-full bg-surface-container-lowest px-margin py-space-xl">
-<div class="max-w-4xl mx-auto flex flex-col gap-space-xl">
+<section class="w-full bg-surface-container-lowest py-space-xl">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-xl">
 <div class="text-center flex flex-col items-center gap-space-xs">
 <span class="font-label-lg text-label-lg text-secondary tracking-widest uppercase">Technical Clarifications</span>
 <h2 class="font-headline-lg text-headline-lg text-on-surface">Frequently Asked Questions</h2>
@@ -784,9 +784,9 @@
 </div>
 </section>
 <!-- Section 8: Consultation Intake Module -->
-<section class="w-full bg-background px-margin py-space-xl relative overflow-hidden" id="consultation-intake">
+<section class="w-full bg-background py-space-xl relative overflow-hidden" id="consultation-intake">
 <div class="absolute bottom-0 right-1/4 w-[500px] h-[500px] rounded-full bg-primary-container/15 blur-[140px] pointer-events-none"></div>
-<div class="max-w-7xl mx-auto rounded-xl bg-surface-container p-space-xl shadow-2xl relative">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin rounded-xl bg-surface-container p-space-xl shadow-2xl relative">
 <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
 <!-- Left Column: Context & Hotline -->
 <div class="lg:col-span-5 flex flex-col justify-between gap-space-lg">

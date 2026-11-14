@@ -8,8 +8,8 @@
 <main class="w-full pt-32 bg-surface min-h-[calc(100vh-80px)]">
 <div class="flex flex-col w-full">
 <!-- TOP BREADCRUMB & STATUS BAR -->
-<section class="w-full bg-surface-container-lowest px-gutter-mobile lg:px-margin py-4">
-<div class="max-w-7xl mx-auto flex flex-col md:flex-row md:items-center justify-between gap-3 text-body-sm">
+<section class="w-full bg-surface-container-lowest py-4">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col md:flex-row md:items-center justify-between gap-3 text-body-sm">
 <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-on-surface-variant font-label-md text-label-md">
 <a class="hover:text-secondary transition-colors" href="{{ route('home') }}"  >Home</a>
 <span class="text-outline">/</span>
@@ -30,11 +30,11 @@
 </div>
 </section>
 <!-- HERO SECTION -->
-<section class="relative w-full bg-surface px-gutter-mobile lg:px-margin py-16 lg:py-24 overflow-hidden">
+<section class="relative w-full bg-surface py-16 lg:py-24 overflow-hidden">
 <!-- Ambient kinetic glow backdrops -->
 <div class="absolute -top-32 -left-32 w-96 h-96 rounded-full bg-primary-container/20 blur-3xl pointer-events-none"></div>
 <div class="absolute top-1/2 -right-40 w-96 h-96 rounded-full bg-secondary/15 blur-3xl pointer-events-none"></div>
-<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
 <!-- Left Column: Copy & CTAs -->
 <div class="lg:col-span-6 flex flex-col gap-6">
 <div class="inline-flex items-center gap-2 self-start px-3.5 py-1 rounded-full bg-surface-container-high text-primary font-label-md text-label-md shadow-sm">
@@ -146,8 +146,8 @@
 </div>
 </section>
 <!-- EXECUTIVE OVERVIEW & 3 CORE PILLARS -->
-<section class="w-full bg-surface-container-lowest px-gutter-mobile lg:px-margin py-20">
-<div class="max-w-7xl mx-auto flex flex-col gap-12">
+<section class="w-full bg-surface-container-lowest py-20">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-12">
 <div class="flex flex-col gap-3 max-w-3xl">
 <span class="font-label-lg text-label-lg text-secondary uppercase tracking-widest">Executive Assessment</span>
 <h2 class="font-display text-headline-lg text-on-surface">The Strategic Advantage: Why 85% of AI Prototypes Never Make It to Production</h2>
@@ -202,8 +202,8 @@
 </div>
 </section>
 <!-- BUSINESS CHALLENGES & AI OPPORTUNITIES -->
-<section class="w-full bg-surface px-gutter-mobile lg:px-margin py-20">
-<div class="max-w-7xl mx-auto flex flex-col gap-12">
+<section class="w-full bg-surface py-20">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-12">
 <div class="flex flex-col gap-3">
 <span class="font-label-lg text-label-lg text-secondary uppercase tracking-widest">Pain Point Transformation</span>
 <h2 class="font-display text-headline-lg text-on-surface">Solving Critical AI Bottlenecks for Growing Enterprises</h2>
@@ -308,8 +308,8 @@
 </div>
 </section>
 <!-- 4-PILLAR AI READINESS DIAGNOSTIC -->
-<section class="w-full bg-surface-container-lowest px-gutter-mobile lg:px-margin py-20" id="readiness-framework">
-<div class="max-w-7xl mx-auto flex flex-col gap-12">
+<section class="w-full bg-surface-container-lowest py-20" id="readiness-framework">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-12">
 <div class="flex flex-col gap-3">
 <span class="font-label-lg text-label-lg text-secondary uppercase tracking-widest">Diagnostic Framework</span>
 <h2 class="font-display text-headline-lg text-on-surface">The 4-Pillar AI Readiness Diagnostic</h2>
@@ -402,8 +402,8 @@
 </div>
 </section>
 <!-- 18-MONTH PHASED IMPLEMENTATION ROADMAP -->
-<section class="w-full bg-surface px-gutter-mobile lg:px-margin py-20">
-<div class="max-w-7xl mx-auto flex flex-col gap-12">
+<section class="w-full bg-surface py-20">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-12">
 <div class="flex flex-col gap-3">
 <span class="font-label-lg text-label-lg text-secondary uppercase tracking-widest">Execution Roadmap</span>
 <h2 class="font-display text-headline-lg text-on-surface">From Fragmented Ideation to Production: The 18-Month Phased Roadmap</h2>
@@ -496,8 +496,8 @@
 </div>
 </section>
 <!-- CUSTOM USE CASES FOR INDIAN STARTUPS & SMBS -->
-<section class="w-full bg-surface-container-lowest px-gutter-mobile lg:px-margin py-20">
-<div class="max-w-7xl mx-auto flex flex-col gap-12">
+<section class="w-full bg-surface-container-lowest py-20">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-12">
 <div class="flex flex-col gap-3">
 <span class="font-label-lg text-label-lg text-secondary uppercase tracking-widest">Market-Specific Implementations</span>
 <h2 class="font-display text-headline-lg text-on-surface">High-ROI Strategic Use Cases Built for Indian Realities</h2>
@@ -602,8 +602,8 @@
 </div>
 </section>
 <!-- ENGAGEMENT MODELS & PRICING TIERS -->
-<section class="w-full bg-surface px-gutter-mobile lg:px-margin py-20">
-<div class="max-w-7xl mx-auto flex flex-col gap-12">
+<section class="w-full bg-surface py-20">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-12">
 <div class="flex flex-col gap-3">
 <span class="font-label-lg text-label-lg text-secondary uppercase tracking-widest">Collaboration Framework</span>
 <h2 class="font-display text-headline-lg text-on-surface">How We Collaborate: Flexible, High-Velocity Engagement Models</h2>
@@ -700,8 +700,8 @@
 </div>
 </section>
 <!-- PRODUCTION-GRADE TECHNOLOGY EVALUATION MATRIX -->
-<section class="w-full bg-surface-container-lowest px-gutter-mobile lg:px-margin py-20">
-<div class="max-w-7xl mx-auto flex flex-col gap-12">
+<section class="w-full bg-surface-container-lowest py-20">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-12">
 <div class="flex flex-col gap-3">
 <span class="font-label-lg text-label-lg text-secondary uppercase tracking-widest">Stack Agnostic</span>
 <h2 class="font-display text-headline-lg text-on-surface">Agnostic, Production-Grade Technology Evaluation</h2>
@@ -798,8 +798,8 @@
 </div>
 </section>
 <!-- REAL-WORLD BUSINESS SCENARIOS / MINI CASE STUDIES -->
-<section class="w-full bg-surface px-gutter-mobile lg:px-margin py-20">
-<div class="max-w-7xl mx-auto flex flex-col gap-12">
+<section class="w-full bg-surface py-20">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-12">
 <div class="flex flex-col gap-3">
 <span class="font-label-lg text-label-lg text-secondary uppercase tracking-widest">Case Records</span>
 <h2 class="font-display text-headline-lg text-on-surface">Real-World Consulting Impact</h2>
@@ -863,8 +863,8 @@
 </div>
 </section>
 <!-- RELATED SERVICES NAVIGATION -->
-<section class="w-full bg-surface-container-lowest px-gutter-mobile lg:px-margin py-20">
-<div class="max-w-7xl mx-auto flex flex-col gap-10">
+<section class="w-full bg-surface-container-lowest py-20">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-10">
 <div class="flex flex-col gap-2">
 <span class="font-label-lg text-label-lg text-secondary uppercase tracking-widest">Engineering Services</span>
 <h2 class="font-display text-headline-lg text-on-surface">Explore Our Full Engineering Lifecycle</h2>
@@ -922,8 +922,8 @@
 </div>
 </section>
 <!-- SEO-FOCUSED FAQS (ACCORDION) -->
-<section class="w-full bg-surface px-gutter-mobile lg:px-margin py-20">
-<div class="max-w-4xl mx-auto flex flex-col gap-10">
+<section class="w-full bg-surface py-20">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-10">
 <div class="flex flex-col gap-3 text-center items-center">
 <span class="font-label-lg text-label-lg text-secondary uppercase tracking-widest">Inquiries &amp; Answers</span>
 <h2 class="font-display text-headline-lg text-on-surface">Frequently Asked Questions</h2>
@@ -996,8 +996,8 @@
 </div>
 </section>
 <!-- HIGH-CONVERTING BOOKING & CONSULTATION SECTION -->
-<section class="w-full bg-surface-container-lowest px-gutter-mobile lg:px-margin py-20" id="consultation-booking">
-<div class="max-w-7xl mx-auto rounded-2xl bg-surface-container-low p-8 lg:p-14 relative overflow-hidden shadow-2xl">
+<section class="w-full bg-surface-container-lowest py-20" id="consultation-booking">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin rounded-2xl bg-surface-container-low p-8 lg:p-14 relative overflow-hidden shadow-2xl">
 <!-- Background Ambient Glow -->
 <div class="absolute -top-32 -right-32 w-80 h-80 rounded-full bg-primary-container/20 blur-3xl pointer-events-none"></div>
 <div class="absolute -bottom-32 -left-32 w-80 h-80 rounded-full bg-secondary/15 blur-3xl pointer-events-none"></div>

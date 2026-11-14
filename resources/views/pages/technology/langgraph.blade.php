@@ -14,9 +14,9 @@
 <!-- Radial Luminous Emitters -->
 <div class="absolute top-20 left-1/4 w-96 h-96 bg-primary-container/15 rounded-full blur-3xl pointer-events-none"></div>
 <div class="absolute top-64 right-10 w-96 h-96 bg-secondary/10 rounded-full blur-3xl pointer-events-none"></div>
-<div class="max-w-7xl mx-auto px-margin py-space-lg flex flex-col gap-space-xl relative z-10">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin py-space-lg flex flex-col gap-space-xl relative z-10">
 <!-- 1. Breadcrumb & Tech Status Header -->
-<section class="flex flex-col gap-space-sm pt-space-xs">
+<section class="w-full flex flex-col gap-space-sm pt-space-xs">
 <div class="flex flex-wrap items-center justify-between gap-space-sm">
 <nav aria-label="Breadcrumb" class="flex items-center gap-space-xs font-code text-code text-on-surface-variant">
 <a class="hover:text-secondary transition-colors" href="{{ route('home') }}"  >Home</a>
@@ -51,7 +51,7 @@
 </div>
 </section>
 <!-- 2. Hero Section -->
-<section class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center">
+<section class="w-full grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center">
 <div class="lg:col-span-7 flex flex-col gap-space-md">
 <div class="inline-flex items-center gap-space-xs text-secondary font-label-md text-label-md tracking-widest uppercase">
 <span class="material-symbols-outlined text-[16px]">hub</span>
@@ -175,7 +175,7 @@
 </div>
 </section>
 <!-- 3. What is LangGraph? Architectural Breakdown -->
-<section class="bg-surface-container-low p-space-xl rounded-xl shadow-xl flex flex-col gap-space-lg">
+<section class="w-full bg-surface-container-low p-space-xl rounded-xl shadow-xl flex flex-col gap-space-lg">
 <div class="flex flex-col gap-space-xs max-w-3xl">
 <span class="font-label-md text-label-md text-secondary tracking-widest uppercase">Deep Architecture Appraisal</span>
 <h2 class="font-headline-md text-headline-md text-on-surface">What is LangGraph and Why Does Cyclic State Matter?</h2>
@@ -214,7 +214,7 @@
 </div>
 </section>
 <!-- 4. How LangGraph Works: 4-Step Execution Flow -->
-<section class="flex flex-col gap-space-lg">
+<section class="w-full flex flex-col gap-space-lg">
 <div class="flex flex-col gap-space-xs">
 <span class="font-label-md text-label-md text-secondary tracking-widest uppercase">Execution Mechanics</span>
 <h2 class="font-headline-md text-headline-md text-on-surface">The 4-Step LangGraph Runtime Model</h2>
@@ -267,7 +267,7 @@
 </div>
 </section>
 <!-- 5. Key Capabilities & Technical Features -->
-<section class="flex flex-col gap-space-lg">
+<section class="w-full flex flex-col gap-space-lg">
 <div class="flex flex-col gap-space-xs">
 <span class="font-label-md text-label-md text-secondary tracking-widest uppercase">System Specifications</span>
 <h2 class="font-headline-md text-headline-md text-on-surface">Enterprise LangGraph Capabilities Built for Scale</h2>
@@ -318,7 +318,7 @@
 </div>
 </section>
 <!-- 6. How We Use LangGraph in Production & Code Snippet -->
-<section class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start" id="code-implementation">
+<section class="w-full grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start" id="code-implementation">
 <div class="lg:col-span-5 flex flex-col gap-space-md">
 <div class="flex flex-col gap-space-xs">
 <span class="font-label-md text-label-md text-secondary tracking-widest uppercase">Implementation Engineering</span>
@@ -413,7 +413,7 @@ app = workflow.compile(
 </div>
 </section>
 <!-- 7. Enterprise Business Use Cases -->
-<section class="flex flex-col gap-space-lg">
+<section class="w-full flex flex-col gap-space-lg">
 <div class="flex flex-col gap-space-xs">
 <span class="font-label-md text-label-md text-secondary tracking-widest uppercase">Verified Deployments</span>
 <h2 class="font-headline-md text-headline-md text-on-surface">Production Use Cases Architected on LangGraph</h2>
@@ -478,7 +478,7 @@ app = workflow.compile(
 </div>
 </section>
 <!-- 8. Production Architecture Diagram & Workflow Comparison -->
-<section class="flex flex-col gap-space-lg" id="benchmarks">
+<section class="w-full flex flex-col gap-space-lg" id="benchmarks">
 <div class="flex flex-col gap-space-xs">
 <span class="font-label-md text-label-md text-secondary tracking-widest uppercase">Benchmark &amp; Topology Matrix</span>
 <h2 class="font-headline-md text-headline-md text-on-surface">LangGraph Cyclic State Machine vs Alternatives</h2>
@@ -529,7 +529,7 @@ app = workflow.compile(
 </div>
 </section>
 <!-- 9. Benefits & Limitations (Honest Engineering Appraisal) -->
-<section class="grid grid-cols-1 md:grid-cols-2 gap-space-lg">
+<section class="w-full grid grid-cols-1 md:grid-cols-2 gap-space-lg">
 <!-- Advantages -->
 <div class="bg-surface-container p-space-md rounded-lg shadow-md flex flex-col gap-space-md">
 <div class="flex items-center gap-space-xs text-secondary">
@@ -574,7 +574,7 @@ app = workflow.compile(
 </div>
 </section>
 <!-- 10. Related Services & Technology Ecosystem -->
-<section class="flex flex-col gap-space-lg">
+<section class="w-full flex flex-col gap-space-lg">
 <div class="flex flex-col gap-space-xs">
 <span class="font-label-md text-label-md text-secondary tracking-widest uppercase">Ecosystem Synergy</span>
 <h2 class="font-headline-md text-headline-md text-on-surface">Related AI Capabilities &amp; Technology Stack</h2>
@@ -618,7 +618,7 @@ app = workflow.compile(
 </div>
 </section>
 <!-- 11. Engineering Accordion FAQs -->
-<section class="flex flex-col gap-space-lg">
+<section class="w-full flex flex-col gap-space-lg">
 <div class="flex flex-col gap-space-xs">
 <span class="font-label-md text-label-md text-secondary tracking-widest uppercase">Technical FAQ</span>
 <h2 class="font-headline-md text-headline-md text-on-surface">Frequently Asked Questions: LangGraph Implementation</h2>
@@ -677,7 +677,7 @@ app = workflow.compile(
 </div>
 </section>
 <!-- 12. High-Converting Project Consultation CTA & NDA Guarantee -->
-<section class="bg-surface-container-low p-space-xl rounded-xl shadow-2xl flex flex-col lg:flex-row gap-space-xl items-center relative overflow-hidden" id="consultation-card">
+<section class="w-full bg-surface-container-low p-space-xl rounded-xl shadow-2xl flex flex-col lg:flex-row gap-space-xl items-center relative overflow-hidden" id="consultation-card">
 <div class="absolute -right-20 -bottom-20 w-80 h-80 bg-primary/10 rounded-full blur-3xl pointer-events-none"></div>
 <div class="flex flex-col gap-space-md max-w-xl">
 <div class="inline-flex items-center gap-space-xs text-secondary font-label-md text-label-md uppercase tracking-wider">

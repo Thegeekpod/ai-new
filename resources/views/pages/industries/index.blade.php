@@ -10,7 +10,8 @@
 <!-- Subtle Architectural Canvas Backdrop Grid -->
 <div class="relative w-full overflow-hidden">
 <!-- Hero / Operational SLA Section -->
-<section class="relative max-w-[1440px] mx-auto px-margin pt-space-md pb-space-xl">
+<section class="w-full relative pt-space-md pb-space-xl">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin">
 <!-- Breadcrumb & Operational SLA Bar -->
 <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-sm mb-space-lg pb-space-sm">
 <nav aria-label="Breadcrumb" class="flex items-center gap-2 font-code text-code text-on-surface-variant">
@@ -175,9 +176,11 @@
 </div>
 </div>
 </div>
+</div>
 </section>
 <!-- Industry Grid Section -->
-<section class="max-w-[1440px] mx-auto px-margin py-space-xl" id="industry-matrix">
+<section class="w-full py-space-xl" id="industry-matrix">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin">
 <div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-xl">
 <div>
 <span class="font-label-md text-label-md text-secondary uppercase tracking-widest font-semibold">Production Vertical Blueprints</span>
@@ -494,9 +497,11 @@
 </div>
 </article>
 </div>
+</div>
 </section>
 <!-- Cross-Industry Operational Challenges & Sovereign Mitigations -->
-<section class="max-w-[1440px] mx-auto px-margin py-space-xl">
+<section class="w-full py-space-xl">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin">
 <div class="p-space-lg rounded-2xl bg-surface-container-low shadow-xl">
 <div class="max-w-3xl mb-space-lg">
 <span class="font-label-md text-label-md text-primary uppercase tracking-widest font-semibold">Sovereign Architecture Standards</span>
@@ -582,9 +587,11 @@
 </div>
 </div>
 </div>
+</div>
 </section>
 <!-- Visual Architecture Schematic Section -->
-<section class="max-w-[1440px] mx-auto px-margin py-space-xl">
+<section class="w-full py-space-xl">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin">
 <div class="p-space-lg rounded-2xl bg-surface-container-lowest shadow-2xl relative overflow-hidden">
 <div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-xl">
 <div>
@@ -690,9 +697,11 @@
 <div class="text-tertiary">Cluster High-Availability: 99.98% SLA Guaranteed</div>
 </div>
 </div>
+</div>
 </section>
 <!-- 4-Stage Enterprise Implementation Methodology -->
-<section class="max-w-[1440px] mx-auto px-margin py-space-xl">
+<section class="w-full py-space-xl">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin">
 <div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-xl">
 <div>
 <span class="font-label-md text-label-md text-primary uppercase tracking-widest font-semibold">Deployment Playbook</span>
@@ -769,9 +778,11 @@
           </div>
 </div>
 </div>
+</div>
 </section>
 <!-- Technology Ecosystem & Enterprise Connectors Section -->
-<section class="max-w-[1440px] mx-auto px-margin py-space-xl">
+<section class="w-full py-space-xl">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin">
 <div class="p-space-lg rounded-2xl bg-surface-container-lowest shadow-xl">
 <div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-lg">
 <div>
@@ -852,9 +863,11 @@
 </div>
 </div>
 </div>
+</div>
 </section>
 <!-- Cross-Link Cards to Other Core Services -->
-<section class="max-w-[1440px] mx-auto px-margin py-space-xl">
+<section class="w-full py-space-xl">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin">
 <div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-lg">
 <div>
 <span class="font-label-md text-label-md text-primary uppercase tracking-widest font-semibold">Specialized Capabilities</span>
@@ -924,9 +937,11 @@
 </div>
 </a>
 </div>
+</div>
 </section>
 <!-- Industry Implementation FAQ Section -->
-<section class="max-w-[1440px] mx-auto px-margin py-space-xl">
+<section class="w-full py-space-xl">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin">
 <div class="p-space-lg rounded-2xl bg-surface-container-low shadow-xl">
 <div class="max-w-3xl mb-space-lg">
 <span class="font-label-md text-label-md text-secondary uppercase tracking-widest font-semibold">Technical Clarifications</span>
@@ -1000,9 +1015,11 @@
 </div>
 </div>
 </div>
+</div>
 </section>
 <!-- Final High-Converting Consultation CTA Module -->
-<section class="max-w-[1440px] mx-auto px-margin py-space-xl mb-space-lg" id="consultation-form">
+<section class="w-full py-space-xl mb-space-lg" id="consultation-form">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin">
 <div class="p-space-lg lg:p-space-xl rounded-2xl bg-gradient-to-br from-surface-container-high via-surface-container to-surface-container-lowest shadow-2xl relative overflow-hidden">
 <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-start">
 <!-- Left Intake Context -->
@@ -1119,6 +1136,7 @@
 <div class="flex items-center gap-2">
 <span class="material-symbols-outlined text-primary text-[16px]">location_on</span>
 <span>Zero Cross-Border Data Transfer Guarantee</span>
+</div>
 </div>
 </div>
 </div>

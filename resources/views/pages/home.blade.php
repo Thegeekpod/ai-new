@@ -1422,7 +1422,7 @@
 </section>
 <!-- SECTION 16: FAQ ACCORDION -->
 <section class="w-full py-20 lg:py-28 bg-surface">
-<div class="max-w-4xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin">
 <div class="text-center mb-16">
 <span class="font-label-lg text-label-lg text-secondary tracking-widest uppercase">Clear Answers</span>
 <h2 class="font-headline-lg text-headline-lg-mobile sm:text-headline-lg text-on-surface mt-2">

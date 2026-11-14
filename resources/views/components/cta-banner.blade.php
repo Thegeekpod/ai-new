@@ -6,7 +6,7 @@
 ])
 
 <section class="w-full bg-surface-container-lowest py-20 border-t border-surface-container/40">
-    <div class="max-w-7xl mx-auto px-gutter-mobile lg:px-margin">
+    <div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             <!-- Left: Pitch & Hub Contacts -->
             <div class="lg:col-span-6 space-y-6">

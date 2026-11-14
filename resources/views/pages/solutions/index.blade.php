@@ -9,7 +9,7 @@
 <div class="flex flex-col w-full">
 <!-- 1. Breadcrumb & Operational SLA Bar -->
 <section class="w-full bg-surface-container-lowest py-space-sm border-b-0">
-<div class="max-w-7xl mx-auto px-margin flex flex-col md:flex-row md:items-center justify-between gap-space-sm">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col md:flex-row md:items-center justify-between gap-space-sm">
 <div class="flex items-center gap-space-xs text-on-surface-variant font-label-md text-label-md">
 <a class="hover:text-secondary transition-colors" href="{{ route('home') }}">Home</a>
 <span class="text-outline">/</span>
@@ -38,7 +38,7 @@
 <!-- Ambient Radial Glow backdrop -->
 <div class="absolute -top-32 left-1/2 -translate-x-1/2 w-[720px] h-[360px] bg-primary/10 rounded-full blur-[140px] pointer-events-none"></div>
 <div class="absolute top-1/4 right-[-10%] w-[420px] h-[420px] bg-secondary/10 rounded-full blur-[120px] pointer-events-none"></div>
-<div class="relative max-w-7xl mx-auto px-margin flex flex-col gap-space-lg">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin relative flex flex-col gap-space-lg">
 <div class="flex flex-col gap-space-sm max-w-4xl">
 <div class="inline-flex items-center gap-space-xs self-start px-space-sm py-1 rounded-full bg-surface-container-high text-secondary font-label-md text-label-md uppercase tracking-widest">
 <span class="material-symbols-outlined text-[16px]">terminal</span>
@@ -101,7 +101,7 @@
 </section>
 <!-- 3. Strategic Framing: Bharat AI Foundry Methodology -->
 <section class="w-full py-space-xl bg-surface-container-lowest">
-<div class="max-w-7xl mx-auto px-margin grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
 <div class="lg:col-span-6 flex flex-col gap-space-md">
 <div class="flex items-center gap-space-xs text-secondary font-label-md text-label-md tracking-wider uppercase">
 <span class="material-symbols-outlined text-[16px]">account_tree</span>
@@ -178,7 +178,7 @@
 </section>
 <!-- 4. 9 Comprehensive AI Solution Category Cards (Interactive Grid) -->
 <section class="w-full py-space-xl bg-background" id="solutions-grid">
-<div class="max-w-7xl mx-auto px-margin flex flex-col gap-space-lg">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-lg">
 <div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm">
 <div class="flex flex-col gap-space-xs max-w-2xl">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider">Solution Directory</span>
@@ -398,7 +398,7 @@
 </section>
 <!-- 5. Solutions by Business Function Matrix -->
 <section class="w-full py-space-xl bg-surface-container-lowest">
-<div class="max-w-7xl mx-auto px-margin flex flex-col gap-space-lg">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-lg">
 <div class="flex flex-col gap-space-xs max-w-2xl">
 <span class="text-primary font-label-md text-label-md uppercase tracking-wider">Functional Alignment</span>
 <h2 class="font-headline-lg text-headline-lg text-on-surface">Solutions by Enterprise Department</h2>
@@ -482,7 +482,7 @@
 </section>
 <!-- 6. How Our AI Solutions Work (The 4-Stage Implementation Pipeline) -->
 <section class="w-full py-space-xl bg-surface">
-<div class="max-w-7xl mx-auto px-margin flex flex-col gap-space-lg">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-lg">
 <div class="flex flex-col gap-space-xs max-w-2xl">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider">Engineering Rigor</span>
 <h2 class="font-headline-lg text-headline-lg text-on-surface">The 4-Stage Sovereign Implementation Pipeline</h2>
@@ -526,7 +526,7 @@
 </section>
 <!-- 7. Architecture Spotlight Diagram (Visual Breakdown) -->
 <section class="w-full py-space-xl bg-surface-container-lowest">
-<div class="max-w-7xl mx-auto px-margin flex flex-col gap-space-lg">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-lg">
 <div class="flex flex-col gap-space-xs max-w-2xl">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider">System Blueprints</span>
 <h2 class="font-headline-lg text-headline-lg text-on-surface">End-to-End Enterprise Solution Topology</h2>
@@ -626,7 +626,7 @@
 </section>
 <!-- 8. Technology Ecosystem Supporting Our Solutions -->
 <section class="w-full py-space-xl bg-surface">
-<div class="max-w-7xl mx-auto px-margin flex flex-col gap-space-lg">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-lg">
 <div class="flex flex-col gap-space-xs text-center max-w-3xl mx-auto">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider">Engineered Without Shortcuts</span>
 <h2 class="font-headline-lg text-headline-lg text-on-surface">The Technology Engine Behind Our Deployments</h2>
@@ -662,7 +662,7 @@
 </section>
 <!-- 9. Related AI Services & Cross-Navigation -->
 <section class="w-full py-space-xl bg-surface-container-lowest">
-<div class="max-w-7xl mx-auto px-margin flex flex-col gap-space-lg">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-lg">
 <div class="flex flex-col gap-space-xs">
 <span class="text-primary font-label-md text-label-md uppercase tracking-wider">Extended Capabilities</span>
 <h2 class="font-headline-lg text-headline-lg text-on-surface">Explore Related Services &amp; Proofs</h2>
@@ -717,7 +717,7 @@
 </section>
 <!-- 10. Technical Frequently Asked Questions (Accordion) -->
 <section class="w-full py-space-xl bg-surface">
-<div class="max-w-4xl mx-auto px-margin flex flex-col gap-space-lg">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-lg">
 <div class="flex flex-col gap-space-xs text-center">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider">Implementation Clarity</span>
 <h2 class="font-headline-lg text-headline-lg text-on-surface">Frequently Asked Technical Questions</h2>
@@ -791,7 +791,7 @@
 <section class="relative w-full py-space-xl bg-gradient-to-t from-surface-container-lowest to-surface overflow-hidden" id="consultation">
 <!-- Ambient glow accent -->
 <div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-[800px] h-[300px] bg-primary/15 rounded-full blur-[140px] pointer-events-none"></div>
-<div class="relative max-w-5xl mx-auto px-margin p-space-xl rounded-3xl bg-surface-container-low shadow-2xl flex flex-col items-center text-center gap-space-md">
+<div class="relative max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin p-space-xl rounded-3xl bg-surface-container-low shadow-2xl flex flex-col items-center text-center gap-space-md">
 <div class="inline-flex items-center gap-space-xs px-space-sm py-1 rounded-full bg-surface-container-high text-secondary font-label-md text-label-md">
 <span class="w-2 h-2 rounded-full bg-secondary shadow-[0_0_8px_rgba(69,223,240,0.8)]"></span>
 <span>High-Priority Architecture Advisory</span>

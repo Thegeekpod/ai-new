@@ -2,7 +2,7 @@
 
 <header class="fixed top-0 left-0 w-full z-50">
     <!-- Top Announcement Bar -->
-    <div class="bg-surface-container-lowest/90 backdrop-blur-md px-gutter-mobile lg:px-margin py-space-xs border-b border-surface-container/40">
+    <div class="bg-surface-container-lowest/90 backdrop-blur-md px-gutter-mobile sm:px-gutter lg:px-margin py-space-xs border-b border-surface-container/40">
         <div class="max-w-7xl mx-auto flex items-center justify-between gap-space-sm">
             <div class="flex items-center gap-space-sm overflow-hidden text-ellipsis whitespace-nowrap">
                 <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-surface-container-high text-secondary font-label-md text-label-md">
@@ -22,7 +22,7 @@
 
     <!-- Main Navigation Bar -->
     <div class="bg-surface/85 backdrop-blur-xl border-b border-surface-container/50 shadow-[0_1px_8px_rgba(0,0,0,0.3)]">
-        <div class="max-w-7xl mx-auto h-20 px-gutter-mobile lg:px-margin flex items-center justify-between gap-space-md">
+        <div class="max-w-7xl mx-auto h-20 px-gutter-mobile sm:px-gutter lg:px-margin flex items-center justify-between gap-space-md">
             
             <!-- Brand Logo -->
             <a href="{{ route('home') }}" class="flex items-center gap-3 shrink-0 group">
