@@ -169,16 +169,17 @@
                 <a href="{{ route('about') }}" class="font-label-lg text-label-lg transition-colors {{ $active === 'about' ? 'text-primary font-bold' : 'text-on-surface-variant hover:text-on-surface' }}">
                     About
                 </a>
+
+                <!-- Contact -->
+                <a href="{{ route('contact') }}" class="font-label-lg text-label-lg transition-colors {{ $active === 'contact' ? 'text-primary font-bold' : 'text-on-surface-variant hover:text-on-surface' }}">
+                    Contact
+                </a>
             </nav>
 
             <!-- Action Cluster -->
             <div class="flex items-center gap-space-md shrink-0">
                 <a href="#consultation" data-open-modal="consultation" class="hidden md:inline-flex items-center justify-center px-space-lg py-2.5 rounded-lg bg-primary-container text-on-primary-container font-label-lg text-label-lg hover:bg-primary hover:text-on-primary shadow-[0_0_20px_rgba(115,87,255,0.35)] transition-all">
                     Book a Free AI Consultation
-                </a>
-                
-                <a href="{{ route('contact') }}" title="Direct Contact" class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0 hover:scale-105 transition-transform">
-                    <span class="material-symbols-outlined text-on-primary text-[18px]">person</span>
                 </a>
 
                 <!-- Mobile Menu Button -->
