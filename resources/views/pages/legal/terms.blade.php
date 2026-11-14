@@ -2,7 +2,8 @@
 
 @section('content')
 <main class="w-full pt-32 bg-surface min-h-[calc(100vh-80px)]">
-    <div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin">
+    <section class="w-full py-12">
+        <div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin">
         <div class="mb-8">
             <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-high text-secondary font-label-md text-label-md mb-4">
                 <span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span>
@@ -42,6 +43,7 @@
             </section>
         </div>
     </div>
+    </section>
 </main>
 @endsection
 

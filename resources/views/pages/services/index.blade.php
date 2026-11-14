@@ -221,7 +221,7 @@
 <!-- 6 CORE SERVICES GRID -->
 <section class="w-full py-24">
 <div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin">
-<div class="text-center max-w-3xl mx-auto pb-16">
+<div class="text-left lg:text-center max-w-3xl mx-auto pb-16">
 <span class="font-label-md text-label-md text-secondary tracking-widest uppercase">Comprehensive Offerings</span>
 <h2 class="font-display text-display text-on-surface mt-2">
         Engineered for Scalable Enterprise Impact
@@ -595,7 +595,7 @@
 <!-- 6-STEP AI DEVELOPMENT LIFECYCLE -->
 <section class="w-full py-24">
 <div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin">
-<div class="text-center max-w-2xl mx-auto pb-16">
+<div class="text-left lg:text-center max-w-2xl mx-auto pb-16">
 <span class="font-label-md text-label-md text-secondary tracking-widest uppercase">Methodology</span>
 <h2 class="font-display text-display text-on-surface mt-2">
         The 6-Step Engineering Lifecycle
@@ -837,7 +837,7 @@
 <!-- TECHNOLOGY ECOSYSTEM & FRAMEWORKS -->
 <section class="w-full py-24">
 <div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin">
-<div class="text-center max-w-3xl mx-auto pb-14">
+<div class="text-left lg:text-center max-w-3xl mx-auto pb-14">
 <span class="font-label-md text-label-md text-secondary tracking-widest uppercase">Deep Tech Stack</span>
 <h2 class="font-display text-display text-on-surface mt-2">
         Engineered on Production-Grade Frameworks
@@ -1005,7 +1005,7 @@
 <!-- FAQ SECTION ACCORDION -->
 <section class="w-full py-24">
 <div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin">
-<div class="max-w-3xl mx-auto text-center pb-14">
+<div class="max-w-3xl mx-auto text-left lg:text-center pb-14">
 <span class="font-label-md text-label-md text-secondary tracking-widest uppercase">Answers &amp; Clarifications</span>
 <h2 class="font-display text-display text-on-surface mt-2">
         Frequently Asked Questions

@@ -924,7 +924,7 @@
 <!-- SEO-FOCUSED FAQS (ACCORDION) -->
 <section class="w-full bg-surface py-20">
 <div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-10">
-<div class="flex flex-col gap-3 text-center items-center">
+<div class="flex flex-col gap-3 text-left lg:text-center items-start lg:items-center">
 <span class="font-label-lg text-label-lg text-secondary uppercase tracking-widest">Inquiries &amp; Answers</span>
 <h2 class="font-display text-headline-lg text-on-surface">Frequently Asked Questions</h2>
 <p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">

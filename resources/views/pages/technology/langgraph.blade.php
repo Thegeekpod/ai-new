@@ -735,7 +735,7 @@ app = workflow.compile(
 </div>
 </section>
 <!-- Template Reusability Banner -->
-<div class="bg-surface-container-high/40 rounded-lg p-space-sm flex flex-col sm:flex-row items-center justify-between gap-space-sm text-center sm:text-left">
+<div class="bg-surface-container-high/40 rounded-lg p-space-sm flex flex-col sm:flex-row items-start lg:items-center justify-between gap-space-sm text-left lg:text-center sm:text-left">
 <div class="flex items-center gap-space-xs">
 <span class="material-symbols-outlined text-secondary text-[20px]">layers</span>
 <span class="font-body-sm text-body-sm text-on-surface-variant">

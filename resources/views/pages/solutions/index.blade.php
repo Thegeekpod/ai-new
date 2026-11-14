@@ -627,33 +627,33 @@
 <!-- 8. Technology Ecosystem Supporting Our Solutions -->
 <section class="w-full py-space-xl bg-surface">
 <div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-lg">
-<div class="flex flex-col gap-space-xs text-center max-w-3xl mx-auto">
+<div class="flex flex-col gap-space-xs text-left lg:text-center max-w-3xl mx-auto">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider">Engineered Without Shortcuts</span>
 <h2 class="font-headline-lg text-headline-lg text-on-surface">The Technology Engine Behind Our Deployments</h2>
 <p class="font-body-md text-body-md text-on-surface-variant">We don't rely on brittle high-level wrappers. We build with low-level orchestration frameworks, optimized tensor runtimes, and enterprise vector databases.</p>
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-6 gap-space-md pt-space-xs">
-<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col items-center justify-center gap-space-xs text-center shadow-sm">
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col items-start lg:items-center justify-center gap-space-xs text-left lg:text-center shadow-sm">
 <span class="font-headline-sm text-headline-sm text-on-surface">LangGraph</span>
 <span class="font-code text-xs text-secondary">Cyclic State Machine</span>
 </div>
-<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col items-center justify-center gap-space-xs text-center shadow-sm">
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col items-start lg:items-center justify-center gap-space-xs text-left lg:text-center shadow-sm">
 <span class="font-headline-sm text-headline-sm text-on-surface">vLLM Engine</span>
 <span class="font-code text-xs text-primary">PagedAttention 4.0</span>
 </div>
-<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col items-center justify-center gap-space-xs text-center shadow-sm">
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col items-start lg:items-center justify-center gap-space-xs text-left lg:text-center shadow-sm">
 <span class="font-headline-sm text-headline-sm text-on-surface">Qdrant</span>
 <span class="font-code text-xs text-secondary">Hybrid Vector Store</span>
 </div>
-<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col items-center justify-center gap-space-xs text-center shadow-sm">
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col items-start lg:items-center justify-center gap-space-xs text-left lg:text-center shadow-sm">
 <span class="font-headline-sm text-headline-sm text-on-surface">Sarvam AI</span>
 <span class="font-code text-xs text-primary">Indic Vernacular</span>
 </div>
-<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col items-center justify-center gap-space-xs text-center shadow-sm">
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col items-start lg:items-center justify-center gap-space-xs text-left lg:text-center shadow-sm">
 <span class="font-headline-sm text-headline-sm text-on-surface">Whisper v3</span>
 <span class="font-code text-xs text-secondary">Sub-Second ASR</span>
 </div>
-<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col items-center justify-center gap-space-xs text-center shadow-sm">
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col items-start lg:items-center justify-center gap-space-xs text-left lg:text-center shadow-sm">
 <span class="font-headline-sm text-headline-sm text-on-surface">Temporal.io</span>
 <span class="font-code text-xs text-primary">Durable Execution</span>
 </div>
@@ -718,7 +718,7 @@
 <!-- 10. Technical Frequently Asked Questions (Accordion) -->
 <section class="w-full py-space-xl bg-surface">
 <div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-lg">
-<div class="flex flex-col gap-space-xs text-center">
+<div class="flex flex-col gap-space-xs text-left lg:text-center">
 <span class="text-secondary font-label-md text-label-md uppercase tracking-wider">Implementation Clarity</span>
 <h2 class="font-headline-lg text-headline-lg text-on-surface">Frequently Asked Technical Questions</h2>
 <p class="font-body-md text-body-md text-on-surface-variant">Clear, zero-fluff engineering answers to common enterprise security, accuracy, and deployment concerns.</p>
@@ -791,7 +791,7 @@
 <section class="relative w-full py-space-xl bg-gradient-to-t from-surface-container-lowest to-surface overflow-hidden" id="consultation">
 <!-- Ambient glow accent -->
 <div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-[800px] h-[300px] bg-primary/15 rounded-full blur-[140px] pointer-events-none"></div>
-<div class="relative max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin p-space-xl rounded-3xl bg-surface-container-low shadow-2xl flex flex-col items-center text-center gap-space-md">
+<div class="relative max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin p-space-xl rounded-3xl bg-surface-container-low shadow-2xl flex flex-col items-start lg:items-center text-left lg:text-left lg:text-center gap-space-md">
 <div class="inline-flex items-center gap-space-xs px-space-sm py-1 rounded-full bg-surface-container-high text-secondary font-label-md text-label-md">
 <span class="w-2 h-2 rounded-full bg-secondary shadow-[0_0_8px_rgba(69,223,240,0.8)]"></span>
 <span>High-Priority Architecture Advisory</span>

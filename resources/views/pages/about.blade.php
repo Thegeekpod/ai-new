@@ -265,7 +265,7 @@
 <!-- Section 4: Mission & Vision -->
 <section class="w-full py-16 bg-surface">
 <div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-10">
-<div class="flex flex-col items-center text-center max-w-2xl mx-auto gap-3">
+<div class="flex flex-col items-start lg:items-center text-left lg:text-left lg:text-center max-w-2xl mx-auto gap-3">
 <span class="font-label-md text-label-md text-secondary uppercase tracking-widest">Purpose &amp; Trajectory</span>
 <h2 class="font-headline-lg text-headline-lg-mobile lg:text-headline-lg text-on-surface">Architecting India's AI Infrastructure</h2>
 </div>
@@ -643,7 +643,7 @@
 <!-- Section 8: Company Values & Working Principles -->
 <section class="w-full py-16 bg-surface">
 <div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-10">
-<div class="flex flex-col items-center text-center max-w-2xl mx-auto gap-3">
+<div class="flex flex-col items-start lg:items-center text-left lg:text-left lg:text-center max-w-2xl mx-auto gap-3">
 <span class="font-label-md text-label-md text-secondary uppercase tracking-widest">Ethos &amp; Standards</span>
 <h2 class="font-headline-lg text-headline-lg-mobile lg:text-headline-lg text-on-surface">How We Work With You</h2>
 <p class="font-body-md text-body-md text-on-surface-variant">The contractual values that set us apart from traditional offshore IT consultancies.</p>
@@ -790,7 +790,7 @@
 <!-- Section 10: Technology Expertise Ecosystem -->
 <section class="w-full py-16 bg-surface">
 <div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-10">
-<div class="flex flex-col items-center text-center max-w-2xl mx-auto gap-3">
+<div class="flex flex-col items-start lg:items-center text-left lg:text-left lg:text-center max-w-2xl mx-auto gap-3">
 <span class="font-label-md text-label-md text-secondary uppercase tracking-widest">Architectural Arsenal</span>
 <h2 class="font-headline-lg text-headline-lg-mobile lg:text-headline-lg text-on-surface">Technology Expertise Ecosystem</h2>
 <p class="font-body-md text-body-md text-on-surface-variant">We build on top-tier open weights and production-grade runtime runtimes.</p>

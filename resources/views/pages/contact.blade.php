@@ -6,7 +6,8 @@
 
 @section('content')
 <main class="w-full pt-32 bg-surface min-h-[calc(100vh-80px)]">
-    <div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin">
+    <section class="w-full py-12">
+        <div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin">
         
         <!-- Header Breadcrumb & Tag -->
         <div class="flex items-center gap-2 mb-4">
@@ -168,6 +169,7 @@
         </div>
 
     </div>
+    </section>
 </main>
 @endsection
 

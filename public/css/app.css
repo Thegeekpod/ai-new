@@ -9,6 +9,8 @@
     background-color: #031426;
     color: #d3e4fd;
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
   }
   body {
     overscroll-behavior: none;
@@ -19,6 +21,32 @@
   main > :last-child {
     margin-bottom: 0 !important;
   }
+}
+
+/* ==========================================================================
+   Typography Consistency (Unified Across All Pages)
+   ========================================================================== */
+h1, h2, h3, h4, h5, h6,
+.font-display,
+.font-headline-lg,
+.font-headline-md,
+.font-headline-sm,
+.font-display-mobile,
+.font-headline-lg-mobile,
+.font-label-lg,
+.font-label-md {
+  font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+}
+
+body, p, li, span,
+.font-body-lg,
+.font-body-md,
+.font-body-sm {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.font-code, code, pre, kbd {
+  font-family: 'Inter', monospace !important;
 }
 
 /* Custom Scrollbars */
@@ -87,3 +115,103 @@
   font-display: swap;
 }
 
+/* ==========================================================================
+   Mobile Optimization & Mobile Left-Alignment
+   ========================================================================== */
+@media (max-width: 1023px) {
+  /* Force left-alignment on mobile for sections, headings, intros and badges */
+  main h1,
+  main h2,
+  main h3,
+  main h4,
+  main p,
+  main .font-display,
+  main .font-headline-lg,
+  main .font-headline-md,
+  main .font-headline-sm {
+    text-align: left;
+  }
+
+  /* Section header containers aligned to left on mobile */
+  main section .text-center:not(.stat-tile):not(.modal-dialog),
+  main section div[class*="text-center"]:not(.stat-tile):not(.modal-dialog) {
+    text-align: left;
+    align-items: flex-start;
+  }
+
+  /* Badge and status chip containers align to left on mobile */
+  main .flex.justify-center:not(.btn-icon):not(.stat-grid):not(.pagination),
+  main .justify-center:not(.btn):not(.btn-icon):not(.stat-grid) {
+    justify-content: flex-start;
+  }
+
+  /* Flex column headers aligned to left on mobile */
+  main .flex-col.items-center:not(.stat-tile):not(.btn-icon):not(.card-icon) {
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  /* Action buttons row align left on mobile */
+  main .flex-col.sm\:flex-row.items-center,
+  main .flex.items-center.justify-center {
+    align-items: flex-start;
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 768px) {
+  /* Responsive mobile heading typography - prevents word overflow */
+  h1,
+  .font-display.text-display,
+  .text-display,
+  .text-display-mobile {
+    font-size: clamp(28px, 7.5vw, 36px) !important;
+    line-height: 1.2 !important;
+    letter-spacing: -0.02em !important;
+    word-break: break-word;
+    overflow-wrap: break-word;
+    text-align: left !important;
+  }
+
+  h2,
+  .font-display.text-headline-lg,
+  .text-headline-lg,
+  .text-headline-lg-mobile {
+    font-size: clamp(22px, 5.5vw, 28px) !important;
+    line-height: 1.25 !important;
+    letter-spacing: -0.01em !important;
+    word-break: break-word;
+    overflow-wrap: break-word;
+    text-align: left !important;
+  }
+
+  h3,
+  .font-display.text-headline-md,
+  .text-headline-md {
+    font-size: clamp(18px, 4.5vw, 22px) !important;
+    line-height: 1.3 !important;
+    text-align: left !important;
+  }
+
+  /* Readable body paragraphs on mobile */
+  p,
+  .font-body-lg,
+  .font-body-md {
+    font-size: 15px !important;
+    line-height: 1.6 !important;
+    text-align: left !important;
+  }
+
+  /* Micro labels & badges */
+  .font-label-md {
+    font-size: 11px !important;
+    line-height: 15px !important;
+  }
+
+  /* Mobile tables & code blocks horizontal scroll */
+  pre, code, table {
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+}

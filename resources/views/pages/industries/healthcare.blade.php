@@ -326,7 +326,7 @@
 <!-- Interactive Workflow Section -->
 <section class="w-full py-space-xl bg-surface-container-lowest">
 <div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-lg">
-<div class="flex flex-col gap-space-xs text-center max-w-3xl mx-auto">
+<div class="flex flex-col gap-space-xs text-left lg:text-center max-w-3xl mx-auto">
 <span class="font-label-lg text-label-lg text-secondary uppercase tracking-widest">END-TO-END PIPELINE</span>
 <h2 class="font-headline-lg text-headline-lg text-on-surface">From Raw Patient Interaction to Sovereign ABDM Health Record</h2>
 <p class="font-body-md text-body-md text-on-surface-variant">A zero-data-leakage pipeline ensuring deterministic verification at every step of the clinical workflow.</p>
@@ -651,7 +651,7 @@
 <!-- Comprehensive Healthcare SEO FAQ Accordion -->
 <section class="w-full py-space-xl bg-surface-container-lowest">
 <div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-lg">
-<div class="flex flex-col gap-space-xs text-center">
+<div class="flex flex-col gap-space-xs text-left lg:text-center">
 <span class="font-label-lg text-label-lg text-secondary uppercase tracking-widest">KNOWLEDGE BASE</span>
 <h2 class="font-headline-lg text-headline-lg text-on-surface">Frequently Asked Questions</h2>
 <p class="font-body-md text-body-md text-on-surface-variant">Everything hospital CIOs, clinical directors, and health tech founders need to know.</p>

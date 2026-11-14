@@ -528,7 +528,7 @@
 <!-- Section 5: Technology Selection Methodology -->
 <section class="w-full bg-surface-container-lowest py-space-xl">
 <div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-xl">
-<div class="text-center max-w-3xl mx-auto flex flex-col items-center gap-space-xs">
+<div class="text-left lg:text-left lg:text-center max-w-3xl mx-auto flex flex-col items-start lg:items-center gap-space-xs">
 <span class="font-label-lg text-label-lg text-secondary tracking-widest uppercase">Precision Decision Matrix</span>
 <h2 class="font-headline-lg text-headline-lg text-on-surface">
           How We Choose the Right Technology for Each Project
@@ -702,7 +702,7 @@
 <!-- Section 7: FAQ Accordion -->
 <section class="w-full bg-surface-container-lowest py-space-xl">
 <div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-xl">
-<div class="text-center flex flex-col items-center gap-space-xs">
+<div class="text-left lg:text-center flex flex-col items-start lg:items-center gap-space-xs">
 <span class="font-label-lg text-label-lg text-secondary tracking-widest uppercase">Technical Clarifications</span>
 <h2 class="font-headline-lg text-headline-lg text-on-surface">Frequently Asked Questions</h2>
 <p class="font-body-md text-body-md text-on-surface-variant">

@@ -637,37 +637,37 @@
 </div>
 <!-- Core Engine Logos/Badges Grid -->
 <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-space-sm">
-<div class="p-space-md rounded-lg bg-surface-container-low flex flex-col items-center justify-center text-center gap-1">
+<div class="p-space-md rounded-lg bg-surface-container-low flex flex-col items-start lg:items-center justify-center text-left lg:text-center gap-1">
 <span class="material-symbols-outlined text-secondary text-[24px]">schema</span>
 <span class="font-label-md text-label-md text-on-surface">LangGraph</span>
 <span class="font-code text-code text-[11px] text-outline">State Engine</span>
 </div>
-<div class="p-space-md rounded-lg bg-surface-container-low flex flex-col items-center justify-center text-center gap-1">
+<div class="p-space-md rounded-lg bg-surface-container-low flex flex-col items-start lg:items-center justify-center text-left lg:text-center gap-1">
 <span class="material-symbols-outlined text-primary text-[24px]">neurology</span>
 <span class="font-label-md text-label-md text-on-surface">Llama 3.3</span>
 <span class="font-code text-code text-[11px] text-outline">vLLM 70B</span>
 </div>
-<div class="p-space-md rounded-lg bg-surface-container-low flex flex-col items-center justify-center text-center gap-1">
+<div class="p-space-md rounded-lg bg-surface-container-low flex flex-col items-start lg:items-center justify-center text-left lg:text-center gap-1">
 <span class="material-symbols-outlined text-secondary text-[24px]">translate</span>
 <span class="font-label-md text-label-md text-on-surface">Sarvam AI</span>
 <span class="font-code text-code text-[11px] text-outline">IndicLID</span>
 </div>
-<div class="p-space-md rounded-lg bg-surface-container-low flex flex-col items-center justify-center text-center gap-1">
+<div class="p-space-md rounded-lg bg-surface-container-low flex flex-col items-start lg:items-center justify-center text-left lg:text-center gap-1">
 <span class="material-symbols-outlined text-tertiary text-[24px]">database</span>
 <span class="font-label-md text-label-md text-on-surface">Qdrant</span>
 <span class="font-code text-code text-[11px] text-outline">Vector DB</span>
 </div>
-<div class="p-space-md rounded-lg bg-surface-container-low flex flex-col items-center justify-center text-center gap-1">
+<div class="p-space-md rounded-lg bg-surface-container-low flex flex-col items-start lg:items-center justify-center text-left lg:text-center gap-1">
 <span class="material-symbols-outlined text-secondary text-[24px]">rocket_launch</span>
 <span class="font-label-md text-label-md text-on-surface">FastAPI</span>
 <span class="font-code text-code text-[11px] text-outline">Async Core</span>
 </div>
-<div class="p-space-md rounded-lg bg-surface-container-low flex flex-col items-center justify-center text-center gap-1">
+<div class="p-space-md rounded-lg bg-surface-container-low flex flex-col items-start lg:items-center justify-center text-left lg:text-center gap-1">
 <span class="material-symbols-outlined text-primary text-[24px]">memory</span>
 <span class="font-label-md text-label-md text-on-surface">Redis Cluster</span>
 <span class="font-code text-code text-[11px] text-outline">State Cache</span>
 </div>
-<div class="p-space-md rounded-lg bg-surface-container-low flex flex-col items-center justify-center text-center gap-1">
+<div class="p-space-md rounded-lg bg-surface-container-low flex flex-col items-start lg:items-center justify-center text-left lg:text-center gap-1">
 <span class="material-symbols-outlined text-secondary text-[24px]">deployed_code</span>
 <span class="font-label-md text-label-md text-on-surface">Docker / K8s</span>
 <span class="font-code text-code text-[11px] text-outline">ap-south-1</span>
@@ -871,7 +871,7 @@
 <!-- 14. FREQUENTLY ASKED QUESTIONS -->
 <section class="w-full bg-surface py-space-xl">
 <div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin flex flex-col gap-space-xl">
-<div class="flex flex-col gap-space-xs text-center items-center">
+<div class="flex flex-col gap-space-xs text-left lg:text-center items-start lg:items-center">
 <span class="font-label-md text-label-md text-secondary tracking-widest uppercase">Deep Technical FAQ</span>
 <h2 class="font-headline-lg text-headline-lg text-on-surface">Frequently Asked Questions</h2>
 <p class="font-body-md text-body-md text-on-surface-variant">Key technical and architectural considerations answered by our engineering team.</p>

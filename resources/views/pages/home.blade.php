@@ -14,7 +14,7 @@
 <div class="absolute top-1/3 right-10 w-[450px] h-[450px] bg-secondary/10 rounded-full blur-[120px] pointer-events-none -z-10"></div>
 <div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin">
 <!-- Pre-Title Badge -->
-<div class="flex items-center justify-center lg:justify-start mb-6">
+<div class="flex items-center justify-start mb-6">
 <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-surface-container-high text-secondary font-label-md text-label-md shadow-sm">
 <span class="text-base leading-none">🇮🇳</span>
 <span class="tracking-wide">India’s Premier AI Development &amp; Automation Partner</span>
@@ -24,7 +24,7 @@
 <!-- Main Grid: Pitch & Dynamic Neural Centerpiece -->
 <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
 <!-- Left Column: High-Impact Typography & Action -->
-<div class="lg:col-span-7 flex flex-col text-center lg:text-left">
+<div class="lg:col-span-7 flex flex-col text-left">
 <h1 class="font-display text-display-mobile lg:text-display text-on-surface tracking-tight leading-tight">
             Build Smarter Businesses with <span class="bg-gradient-to-r from-primary via-primary-fixed to-secondary bg-clip-text text-transparent">Custom AI Solutions</span>
 </h1>
@@ -32,7 +32,7 @@
             We help Indian startups, high-growth SMBs, and modern enterprises convert operational bottlenecks into autonomous engines with production-grade AI agents, workflow automation, and custom fine-tuned model architectures.
           </p>
 <!-- Action Cluster -->
-<div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 mt-8">
+<div class="flex flex-col sm:flex-row items-center justify-start gap-4 mt-8">
 <a class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-space-xl py-3.5 rounded-lg bg-primary-container text-on-primary-container font-label-lg text-label-lg shadow-xl shadow-primary-container/25 hover:bg-primary hover:text-on-primary transition-all" href="#consultation" data-open-modal="consultation">
 <span>Book a Free AI Consultation</span>
 <span class="material-symbols-outlined text-sm font-bold">arrow_forward</span>
@@ -44,19 +44,19 @@
 </div>
 <!-- Micro Trust Proof Badges -->
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-12 pt-8 bg-surface-container-low/40 rounded-xl p-4">
-<div class="flex flex-col items-center lg:items-start">
+<div class="flex flex-col items-start">
 <span class="font-display text-headline-sm text-secondary font-bold">50+</span>
 <span class="font-body-sm text-body-sm text-on-surface-variant">AI Solutions Shipped</span>
 </div>
-<div class="flex flex-col items-center lg:items-start">
+<div class="flex flex-col items-start">
 <span class="font-display text-headline-sm text-primary font-bold">40–70%</span>
 <span class="font-body-sm text-body-sm text-on-surface-variant">Efficiency Gain</span>
 </div>
-<div class="flex flex-col items-center lg:items-start">
+<div class="flex flex-col items-start">
 <span class="font-display text-headline-sm text-secondary-fixed font-bold">3-Week</span>
 <span class="font-body-sm text-body-sm text-on-surface-variant">MVP Delivery Cycle</span>
 </div>
-<div class="flex flex-col items-center lg:items-start">
+<div class="flex flex-col items-start">
 <span class="font-display text-headline-sm text-on-surface font-bold">100%</span>
 <span class="font-body-sm text-body-sm text-on-surface-variant">Data Sovereignty</span>
 </div>
@@ -147,7 +147,7 @@
 </section>
 <!-- SECTION 03: TECHNOLOGY & MODEL ECOSYSTEM -->
 <section class="w-full py-16 bg-surface-container-lowest">
-<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin text-center">
+<div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin text-left lg:text-center">
 <span class="font-label-lg text-label-lg text-secondary tracking-widest uppercase">Ecosystem Engineering</span>
 <h2 class="font-headline-lg text-headline-lg-mobile sm:text-headline-lg text-on-surface mt-2">
         Engineered Across the World’s Leading AI Foundations
@@ -201,7 +201,7 @@
 <!-- SECTION 04: BUSINESS CHALLENGES WE SOLVE -->
 <section class="w-full py-20 lg:py-28 bg-surface">
 <div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin">
-<div class="text-center max-w-3xl mx-auto mb-16">
+<div class="text-left lg:text-center max-w-3xl mx-auto mb-16">
 <span class="font-label-lg text-label-lg text-secondary tracking-widest uppercase">The Bottleneck Solvers</span>
 <h2 class="font-headline-lg text-headline-lg-mobile sm:text-headline-lg text-on-surface mt-2">
           Bridging the AI Adoption Gap for Indian Businesses
@@ -413,7 +413,7 @@
 <!-- SECTION 06: SIX CORE SERVICES -->
 <section class="w-full py-20 lg:py-28 bg-surface" id="services">
 <div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin">
-<div class="text-center max-w-3xl mx-auto mb-16">
+<div class="text-left lg:text-center max-w-3xl mx-auto mb-16">
 <span class="font-label-lg text-label-lg text-primary tracking-widest uppercase">Deep Domain Expertise</span>
 <h2 class="font-headline-lg text-headline-lg-mobile sm:text-headline-lg text-on-surface mt-2">
           Comprehensive AI Engineering Services
@@ -555,7 +555,7 @@
 <!-- SECTION 07: SOLUTIONS BY BUSINESS FUNCTION (INTERACTIVE TABS) -->
 <section class="w-full py-20 bg-surface-container-lowest">
 <div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin">
-<div class="text-center max-w-3xl mx-auto mb-12">
+<div class="text-left lg:text-center max-w-3xl mx-auto mb-12">
 <span class="font-label-lg text-label-lg text-secondary tracking-widest uppercase">Cross-Functional Power</span>
 <h2 class="font-headline-lg text-headline-lg-mobile sm:text-headline-lg text-on-surface mt-2">
           Tailored AI for Every Business Function
@@ -715,7 +715,7 @@
 <!-- SECTION 08: INDUSTRY SOLUTIONS (SPECIALIZED DOMAIN BLUEPRINTS) -->
 <section class="w-full py-20 lg:py-28 bg-surface" id="industries">
 <div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin">
-<div class="text-center max-w-3xl mx-auto mb-16">
+<div class="text-left lg:text-center max-w-3xl mx-auto mb-16">
 <span class="font-label-lg text-label-lg text-secondary tracking-widest uppercase">Targeted Blueprints</span>
 <h2 class="font-headline-lg text-headline-lg-mobile sm:text-headline-lg text-on-surface mt-2">
           Domain-Trained AI Solutions for Key Indian Sectors
@@ -959,7 +959,7 @@
 <!-- SECTION 10: WHY CHOOSE US -->
 <section class="w-full py-20 lg:py-28 bg-surface">
 <div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin">
-<div class="text-center max-w-3xl mx-auto mb-16">
+<div class="text-left lg:text-center max-w-3xl mx-auto mb-16">
 <span class="font-label-lg text-label-lg text-primary tracking-widest uppercase">The Agency Advantage</span>
 <h2 class="font-headline-lg text-headline-lg-mobile sm:text-headline-lg text-on-surface mt-2">
           Why Forward-Thinking Indian Companies Choose Us
@@ -1025,7 +1025,7 @@
 <!-- SECTION 11: 6-STEP DEVELOPMENT METHODOLOGY -->
 <section class="w-full py-20 bg-surface-container-lowest">
 <div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin">
-<div class="text-center max-w-3xl mx-auto mb-16">
+<div class="text-left lg:text-center max-w-3xl mx-auto mb-16">
 <span class="font-label-lg text-label-lg text-secondary tracking-widest uppercase">The Delivery Engine</span>
 <h2 class="font-headline-lg text-headline-lg-mobile sm:text-headline-lg text-on-surface mt-2">
           From Vision to Production: Our Proven 6-Step Framework
@@ -1107,7 +1107,7 @@
 <!-- SECTION 12: TECH STACK MATRIX -->
 <section class="w-full py-20 lg:py-28 bg-surface">
 <div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin">
-<div class="text-center max-w-3xl mx-auto mb-16">
+<div class="text-left lg:text-center max-w-3xl mx-auto mb-16">
 <span class="font-label-lg text-label-lg text-primary tracking-widest uppercase">Infrastructure</span>
 <h2 class="font-headline-lg text-headline-lg-mobile sm:text-headline-lg text-on-surface mt-2">
           Modern, Scalable Enterprise AI Tech Stack
@@ -1251,7 +1251,7 @@
 <!-- SECTION 14: TESTIMONIALS & TRUST -->
 <section class="w-full py-20 lg:py-28 bg-surface">
 <div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin">
-<div class="text-center max-w-3xl mx-auto mb-16">
+<div class="text-left lg:text-center max-w-3xl mx-auto mb-16">
 <span class="font-label-lg text-label-lg text-secondary tracking-widest uppercase">Verified Endorsements</span>
 <h2 class="font-headline-lg text-headline-lg-mobile sm:text-headline-lg text-on-surface mt-2">
           What Founders and Business Leaders Say
@@ -1423,7 +1423,7 @@
 <!-- SECTION 16: FAQ ACCORDION -->
 <section class="w-full py-20 lg:py-28 bg-surface">
 <div class="max-w-7xl mx-auto px-gutter-mobile sm:px-gutter lg:px-margin">
-<div class="text-center mb-16">
+<div class="text-left lg:text-center mb-16">
 <span class="font-label-lg text-label-lg text-secondary tracking-widest uppercase">Clear Answers</span>
 <h2 class="font-headline-lg text-headline-lg-mobile sm:text-headline-lg text-on-surface mt-2">
           Frequently Asked Questions About AI Development
