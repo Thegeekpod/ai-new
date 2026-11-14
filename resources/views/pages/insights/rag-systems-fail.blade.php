@@ -5,7 +5,7 @@
 @endpush
 
 @section('content')
-<main class="w-full pt-[120px] bg-background">
+<main class="w-full pt-32 bg-surface min-h-[calc(100vh-80px)]">
 <div class="flex flex-col w-full">
 <!-- Reading Progress Bar (Fixed beneath Shell Header) -->
 <div class="sticky top-[120px] left-0 w-full z-40 bg-surface-container-lowest/80 backdrop-blur-md">

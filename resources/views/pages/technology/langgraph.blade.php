@@ -5,7 +5,7 @@
 @endpush
 
 @section('content')
-<main class="w-full pt-20 bg-background min-h-screen">
+<main class="w-full pt-32 bg-surface min-h-[calc(100vh-80px)]">
 <div class="flex flex-col w-full">
 <!-- Subtle Background Grid Overlay Wrapper -->
 <div class="relative w-full overflow-hidden bg-background">

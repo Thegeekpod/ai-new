@@ -5,7 +5,7 @@
 @endpush
 
 @section('content')
-<main class="w-full pt-20 bg-surface min-h-screen">
+<main class="w-full pt-32 bg-surface min-h-[calc(100vh-80px)]">
 <div class="flex flex-col w-full">
 <!-- System Status Notification Bar -->
 <section class="w-full bg-surface-container-lowest py-space-sm px-margin border-none">

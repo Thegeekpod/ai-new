@@ -130,9 +130,7 @@
     <x-header :active="$active ?? ''" />
 
     <!-- Main Content Area -->
-    <div class="flex-grow">
-        @yield('content')
-    </div>
+    @yield('content')
 
     <!-- Reusable Site Footer -->
     <x-footer />
@@ -145,3 +143,4 @@
     @stack('scripts')
 </body>
 </html>
+

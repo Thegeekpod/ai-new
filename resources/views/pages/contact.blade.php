@@ -5,7 +5,7 @@
 @endpush
 
 @section('content')
-<main class="w-full pt-32 pb-24 bg-surface min-h-[calc(100vh-80px)]">
+<main class="w-full pt-32 bg-surface min-h-[calc(100vh-80px)]">
     <div class="max-w-7xl mx-auto px-gutter-mobile lg:px-margin">
         
         <!-- Header Breadcrumb & Tag -->
@@ -174,3 +174,4 @@
 @push('scripts')
     <script src="{{ asset('js/pages/contact.js') }}"></script>
 @endpush
+

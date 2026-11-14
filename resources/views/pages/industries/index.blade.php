@@ -5,7 +5,7 @@
 @endpush
 
 @section('content')
-<main class="w-full pt-20 bg-background flex-1">
+<main class="w-full pt-32 bg-surface min-h-[calc(100vh-80px)]">
 <div class="flex flex-col w-full">
 <!-- Subtle Architectural Canvas Backdrop Grid -->
 <div class="relative w-full overflow-hidden">

@@ -5,7 +5,7 @@
 @endpush
 
 @section('content')
-<main class="w-full pt-20 bg-background min-h-screen">
+<main class="w-full pt-32 bg-surface min-h-[calc(100vh-80px)]">
 <div class="flex flex-col w-full">
 <!-- Section 1: Telemetry & Breadcrumb Bar -->
 <section class="w-full bg-surface-container-lowest px-margin py-space-sm">
