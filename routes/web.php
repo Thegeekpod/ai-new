@@ -78,6 +78,8 @@ Route::prefix('admin')->name('admin.')->group(function (): void {
 
         // 6. Git Sync & Push
         Route::get('/git', [GitController::class, 'index'])->name('git.index');
+        Route::post('/git/token', [GitController::class, 'saveToken'])->name('git.token');
+        Route::post('/git/test', [GitController::class, 'test'])->name('git.test');
         Route::post('/git/push', [GitController::class, 'push'])->name('git.push');
         Route::post('/git/pull', [GitController::class, 'pull'])->name('git.pull');
     });

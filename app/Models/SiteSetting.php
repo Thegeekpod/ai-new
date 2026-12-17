@@ -13,7 +13,16 @@ class SiteSetting extends Model
         'global_head_scripts',
         'global_body_scripts',
         'global_footer_scripts',
+        'git_token',
+        'git_remote_url',
     ];
+
+    protected function casts(): array
+    {
+        return [
+            'git_token' => 'encrypted',
+        ];
+    }
 
     public static function current(): self
     {

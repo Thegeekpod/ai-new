@@ -73,8 +73,81 @@
     @endif
 
     <div class="row g-4">
-      {{-- Left Column: Commit & Push Form --}}
+      {{-- Left Column: GitHub Token, Commit & Push Form --}}
       <div class="col-12 col-lg-5">
+        {{-- GitHub Token & Connection Card --}}
+        <div class="card border-0 shadow-sm mb-4">
+          <div class="card-header bg-white py-3 d-flex justify-content-between align-items-center">
+            <h2 class="h6 fw-semibold mb-0">GitHub Token &amp; Connection</h2>
+            @if($hasToken)
+              <span class="badge text-bg-success">Token Saved (Encrypted)</span>
+            @else
+              <span class="badge text-bg-secondary">No DB Token</span>
+            @endif
+          </div>
+          <div class="card-body">
+            <form method="POST" action="{{ route('admin.git.token') }}">
+              @csrf
+
+              <div class="mb-3">
+                <label for="git_remote_url" class="form-label fw-medium">Repository HTTPS URL</label>
+                <input
+                  type="url"
+                  id="git_remote_url"
+                  name="git_remote_url"
+                  value="{{ old('git_remote_url', str_starts_with($remoteUrl, 'http') ? $remoteUrl : '') }}"
+                  class="form-control font-monospace @error('git_remote_url') is-invalid @enderror"
+                  placeholder="https://github.com/username/repo.git"
+                >
+                @error('git_remote_url')
+                  <div class="invalid-feedback">{{ $message }}</div>
+                @enderror
+                <div class="form-text">Leave blank to keep current origin (<code>{{ $status['remote'] }}</code>).</div>
+              </div>
+
+              <div class="mb-3">
+                <label for="git_token" class="form-label fw-medium">GitHub Personal Access Token (PAT)</label>
+                <input
+                  type="password"
+                  id="git_token"
+                  name="git_token"
+                  autocomplete="new-password"
+                  class="form-control font-monospace @error('git_token') is-invalid @enderror"
+                  placeholder="{{ $hasToken ? '•••••••••••••••••••• (leave blank to keep current)' : 'github_pat_...' }}"
+                >
+                @error('git_token')
+                  <div class="invalid-feedback">{{ $message }}</div>
+                @enderror
+                <div class="form-text">
+                  Stored encrypted in the database (<code>site_settings</code>). Requires <strong>Contents: Read and write</strong>.
+                </div>
+              </div>
+
+              @if($hasToken)
+                <div class="form-check mb-3">
+                  <input class="form-check-input" type="checkbox" value="1" id="clear_token" name="clear_token">
+                  <label class="form-check-label small text-danger" for="clear_token">
+                    Remove saved token from database
+                  </label>
+                </div>
+              @endif
+
+              <div class="d-flex flex-wrap gap-2">
+                <button type="submit" class="btn btn-primary flex-grow-1">
+                  Save Token
+                </button>
+                <button type="submit" form="git-test-form" class="btn btn-outline-success">
+                  Test Connection
+                </button>
+              </div>
+            </form>
+
+            <form id="git-test-form" method="POST" action="{{ route('admin.git.test') }}">
+              @csrf
+            </form>
+          </div>
+        </div>
+
         <div class="card border-0 shadow-sm mb-4">
           <div class="card-header bg-white py-3">
             <h2 class="h6 fw-semibold mb-0">Commit &amp; Push Changes</h2>

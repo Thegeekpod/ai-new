@@ -2,10 +2,25 @@
 
 namespace App\Services;
 
+use App\Models\SiteSetting;
 use Illuminate\Support\Facades\Process;
 
 class GitService
 {
+    private function resolveToken(): string
+    {
+        try {
+            $dbToken = (string) (SiteSetting::current()->git_token ?? '');
+            if ($dbToken !== '') {
+                return $dbToken;
+            }
+        } catch (\Throwable) {
+            // Fallback if table isn't migrated yet
+        }
+
+        return (string) config('services.git.token', '');
+    }
+
     private function runGit(array $args, int $timeout = 30)
     {
         $home = function_exists('posix_getpwuid') && function_exists('posix_geteuid')
@@ -21,7 +36,7 @@ class GitService
             '-c', 'user.name=' . $authorName,
             '-c', 'user.email=' . $authorEmail,
         ];
-        $token = (string) config('services.git.token', '');
+        $token = $this->resolveToken();
         if ($token !== '') {
             $username = (string) config('services.git.username', 'x-access-token');
             $basic = base64_encode($username . ':' . $token);
@@ -207,6 +222,68 @@ class GitService
             'ok' => true,
             'message' => "Pulled latest changes from origin/{$branch}.",
             'output' => $output,
+        ];
+    }
+
+    /**
+     * Update origin remote URL if provided.
+     *
+     * @return array{ok: bool, message: string}
+     */
+    public function setRemoteUrl(string $remoteUrl): array
+    {
+        $res = $this->runGit(['remote', 'set-url', 'origin', $remoteUrl]);
+        if (! $res->successful()) {
+            return [
+                'ok' => false,
+                'message' => trim($res->errorOutput() ?: 'Failed to update origin remote URL.'),
+            ];
+        }
+
+        return [
+            'ok' => true,
+            'message' => 'Origin remote URL updated.',
+        ];
+    }
+
+    /**
+     * Test both read (ls-remote) and write (push --dry-run) access to origin.
+     *
+     * @return array{ok: bool, message: string, output: string}
+     */
+    public function testConnection(): array
+    {
+        $branch = trim($this->runGit(['branch', '--show-current'])->output()) ?: 'main';
+
+        $readRes = $this->runGit(['ls-remote', 'origin', 'HEAD'], 30);
+        if (! $readRes->successful()) {
+            return [
+                'ok' => false,
+                'message' => 'Git read test failed. Check your token and repository URL.',
+                'output' => trim($readRes->errorOutput() ?: $readRes->output()),
+            ];
+        }
+
+        $pushRes = $this->runGit(['push', '--dry-run', 'origin', $branch], 30);
+        $combinedOutput = trim(implode("\n", array_filter([
+            'Read check (ls-remote HEAD): OK',
+            trim($readRes->output()),
+            'Write check (push --dry-run): ' . ($pushRes->successful() ? 'OK' : 'FAILED'),
+            trim($pushRes->output() . "\n" . $pushRes->errorOutput()),
+        ])));
+
+        if (! $pushRes->successful()) {
+            return [
+                'ok' => false,
+                'message' => 'Read succeeded, but Git push permission test failed (403/denied). Ensure Contents: Read and write is enabled.',
+                'output' => $combinedOutput,
+            ];
+        }
+
+        return [
+            'ok' => true,
+            'message' => "Git connection verified! Read & Write (push) access to origin/{$branch} is working.",
+            'output' => $combinedOutput,
         ];
     }
 
