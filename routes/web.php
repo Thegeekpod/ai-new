@@ -19,7 +19,7 @@ Route::get('/', function (SeoService $seoService, MenuService $menuService) {
     $headerMenu = $menuService->getHeaderMenu();
     $footerMenu = $menuService->getFooterMenu();
 
-    return view('home', compact('seo', 'headerMenu', 'footerMenu'));
+    return view('frontend.home', compact('seo', 'headerMenu', 'footerMenu'));
 })->name('home');
 
 // Public Physical XML Sitemap

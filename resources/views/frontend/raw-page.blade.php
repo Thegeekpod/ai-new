@@ -25,13 +25,13 @@
 <body>
   <a href="#main-content" class="sr-only">Skip to main content</a>
 
-  @include('partials.header')
+  @include('frontend.partials.header')
 
   <main id="main-content" class="raw-page-main">
     {!! $rawBodyHtml !!}
   </main>
 
-  @include('partials.footer')
+  @include('frontend.partials.footer')
 
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js" defer></script>

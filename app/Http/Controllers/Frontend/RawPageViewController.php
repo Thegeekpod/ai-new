@@ -51,7 +51,7 @@ class RawPageViewController extends Controller
         $headerMenu = $this->menuService->getHeaderMenu();
         $footerMenu = $this->menuService->getFooterMenu();
 
-        return view('raw-page', compact(
+        return view('frontend.raw-page', compact(
             'page',
             'rawHeadAssets',
             'rawBodyHtml',
