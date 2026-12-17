@@ -1799,6 +1799,21 @@ ol {
   color: var(--text-secondary);
 }
 
+.wf-detail-pane:not(.is-active),
+.ind-spot-pane:not(.is-active),
+.case-showcase:not(.is-active),
+.proc-pane:not(.is-active) {
+  display: none;
+}
+
+.ind-spot-pane.is-active {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 2rem;
+  flex: 1;
+}
+
 .wf-detail-title {
   font-size: 1.65rem;
   margin-bottom: 0.65rem;

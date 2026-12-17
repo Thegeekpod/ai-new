@@ -877,11 +877,31 @@
           <div class="workflow-detail-card">
             <canvas id="workflow-canvas" aria-label="Interactive AI Workflow Network"></canvas>
             <div id="workflow-detail-content">
-              <span class="eyebrow" id="wf-detail-step">Stage 01 · Discover</span>
-              <h3 class="wf-detail-title" id="wf-detail-title">Audit &amp; Operational Mapping</h3>
-              <p class="wf-detail-desc" id="wf-detail-desc">
-                We map your current tools, team bottlenecks, data sources, and customer touchpoints so every AI initiative solves a real operational problem.
-              </p>
+              <div class="wf-detail-pane is-active" data-wf-pane="0">
+                <span class="eyebrow">Stage 01 · Discover</span>
+                <h3 class="wf-detail-title">Audit &amp; Operational Mapping</h3>
+                <p class="wf-detail-desc">We map your current tools, team bottlenecks, data sources, and customer touchpoints so every AI initiative solves a real operational problem.</p>
+              </div>
+              <div class="wf-detail-pane" data-wf-pane="1">
+                <span class="eyebrow">Stage 02 · Strategize</span>
+                <h3 class="wf-detail-title">Architecture &amp; ROI Roadmap</h3>
+                <p class="wf-detail-desc">We identify high-impact AI opportunities, select the right models and integrations, and define a clear phased implementation plan.</p>
+              </div>
+              <div class="wf-detail-pane" data-wf-pane="2">
+                <span class="eyebrow">Stage 03 · Build</span>
+                <h3 class="wf-detail-title">Custom AI Engineering</h3>
+                <p class="wf-detail-desc">We develop custom AI agents, RAG knowledge systems, automation workflows, and APIs with reliability and data security built in.</p>
+              </div>
+              <div class="wf-detail-pane" data-wf-pane="3">
+                <span class="eyebrow">Stage 04 · Deploy</span>
+                <h3 class="wf-detail-title">Production Launch &amp; Integration</h3>
+                <p class="wf-detail-desc">We test edge cases, connect systems into your live environment, and onboard your team with clear operational documentation.</p>
+              </div>
+              <div class="wf-detail-pane" data-wf-pane="4">
+                <span class="eyebrow">Stage 05 · Optimize</span>
+                <h3 class="wf-detail-title">Continuous Monitoring &amp; Refinement</h3>
+                <p class="wf-detail-desc">We track system performance, refine prompts and workflows based on real usage, and expand automation as your business scales.</p>
+              </div>
             </div>
           </div>
         </div>
@@ -903,31 +923,149 @@
             <div class="ind-spot-progress" aria-hidden="true">
               <span class="ind-spot-progress-fill" id="ind-spot-progress-fill"></span>
             </div>
-            <div>
-              <div class="industry-spotlight-meta">
-                <span class="eyebrow eyebrow--flush" id="globe-panel-eyebrow"><span class="eyebrow-dot pulse-dot"></span>01 · Healthcare</span>
-                <span class="globe-stack-pill" id="globe-panel-stack">Voice AI · RAG · HIPAA-Ready APIs</span>
+
+            <div class="ind-spot-pane is-active" data-industry-pane="0">
+              <div>
+                <div class="industry-spotlight-meta">
+                  <span class="eyebrow eyebrow--flush"><span class="eyebrow-dot pulse-dot"></span>01 · Healthcare</span>
+                  <span class="globe-stack-pill">Voice AI · RAG · HIPAA-Ready APIs</span>
+                </div>
+                <h3 class="industry-spotlight-title">Healthcare AI Operations</h3>
+                <p class="industry-spotlight-desc">Streamline patient enquiries, automate appointment scheduling, and reduce administrative load across clinics and care teams.</p>
+                <div class="industry-spotlight-divider"></div>
+                <div class="industry-spotlight-label">Key AI Implementations</div>
+                <ul class="industry-spotlight-list">
+                  <li><i data-lucide="check-circle-2"></i><span>24/7 patient triage and enquiry handling</span></li>
+                  <li><i data-lucide="check-circle-2"></i><span>Automated appointment booking and reminders</span></li>
+                  <li><i data-lucide="check-circle-2"></i><span>Digital intake forms and EHR/CRM synchronization</span></li>
+                </ul>
               </div>
-              <h3 class="industry-spotlight-title" id="ind-spot-title">Healthcare AI Operations</h3>
-              <p class="industry-spotlight-desc" id="ind-spot-desc">
-                Streamline patient enquiries, automate appointment scheduling, and reduce administrative load across clinics and care teams.
-              </p>
-
-              <div class="industry-spotlight-divider"></div>
-
-              <div class="industry-spotlight-label">Key AI Implementations</div>
-              <ul class="industry-spotlight-list" id="ind-spot-list">
-                <li><i data-lucide="check-circle-2"></i><span>24/7 patient triage and enquiry handling</span></li>
-                <li><i data-lucide="check-circle-2"></i><span>Automated appointment booking and reminders</span></li>
-                <li><i data-lucide="check-circle-2"></i><span>Digital intake forms and EHR/CRM synchronization</span></li>
-              </ul>
+              <div class="industry-spotlight-footer">
+                <button type="button" class="btn btn--primary btn--sm" data-open-modal="consultation" data-project-context="Healthcare AI Operations">
+                  Discuss Healthcare AI
+                  <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                </button>
+              </div>
             </div>
 
-            <div class="industry-spotlight-footer">
-              <button type="button" class="btn btn--primary btn--sm" id="ind-spot-cta" data-open-modal="consultation" data-project-context="Healthcare AI Operations">
-                Discuss Healthcare AI
-                <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-              </button>
+            <div class="ind-spot-pane" data-industry-pane="1">
+              <div>
+                <div class="industry-spotlight-meta">
+                  <span class="eyebrow eyebrow--flush"><span class="eyebrow-dot pulse-dot"></span>02 · Real Estate</span>
+                  <span class="globe-stack-pill">AI Agents · WhatsApp · n8n</span>
+                </div>
+                <h3 class="industry-spotlight-title">Real Estate Lead Intelligence</h3>
+                <p class="industry-spotlight-desc">Qualify property buyers around the clock, answer listing questions instantly, and automate site visit scheduling.</p>
+                <div class="industry-spotlight-divider"></div>
+                <div class="industry-spotlight-label">Key AI Implementations</div>
+                <ul class="industry-spotlight-list">
+                  <li><i data-lucide="check-circle-2"></i><span>Instant WhatsApp &amp; web lead qualification</span></li>
+                  <li><i data-lucide="check-circle-2"></i><span>Automated property matching by budget &amp; location</span></li>
+                  <li><i data-lucide="check-circle-2"></i><span>Site visit booking and CRM follow-up sequences</span></li>
+                </ul>
+              </div>
+              <div class="industry-spotlight-footer">
+                <button type="button" class="btn btn--primary btn--sm" data-open-modal="consultation" data-project-context="Real Estate Lead Intelligence">
+                  Discuss Real Estate AI
+                  <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="ind-spot-pane" data-industry-pane="2">
+              <div>
+                <div class="industry-spotlight-meta">
+                  <span class="eyebrow eyebrow--flush"><span class="eyebrow-dot pulse-dot"></span>03 · E-commerce</span>
+                  <span class="globe-stack-pill">RAG Knowledge · Storefront API · Chat</span>
+                </div>
+                <h3 class="industry-spotlight-title">E-commerce Support &amp; Discovery</h3>
+                <p class="industry-spotlight-desc">Deliver instant order tracking, policy answers, and guided product discovery to convert more shoppers without extra support overhead.</p>
+                <div class="industry-spotlight-divider"></div>
+                <div class="industry-spotlight-label">Key AI Implementations</div>
+                <ul class="industry-spotlight-list">
+                  <li><i data-lucide="check-circle-2"></i><span>Automated order status and return handling</span></li>
+                  <li><i data-lucide="check-circle-2"></i><span>AI shopping assistant trained on your catalog</span></li>
+                  <li><i data-lucide="check-circle-2"></i><span>Seamless escalation to human support with context</span></li>
+                </ul>
+              </div>
+              <div class="industry-spotlight-footer">
+                <button type="button" class="btn btn--primary btn--sm" data-open-modal="consultation" data-project-context="E-commerce Support &amp; Discovery">
+                  Discuss E-commerce AI
+                  <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="ind-spot-pane" data-industry-pane="3">
+              <div>
+                <div class="industry-spotlight-meta">
+                  <span class="eyebrow eyebrow--flush"><span class="eyebrow-dot pulse-dot"></span>04 · Education</span>
+                  <span class="globe-stack-pill">Multimodal AI · Knowledge Base · Web</span>
+                </div>
+                <h3 class="industry-spotlight-title">Education &amp; Admissions AI</h3>
+                <p class="industry-spotlight-desc">Support prospective students, automate admissions FAQs, and provide tailored learning assistance at scale.</p>
+                <div class="industry-spotlight-divider"></div>
+                <div class="industry-spotlight-label">Key AI Implementations</div>
+                <ul class="industry-spotlight-list">
+                  <li><i data-lucide="check-circle-2"></i><span>24/7 admissions and course eligibility guidance</span></li>
+                  <li><i data-lucide="check-circle-2"></i><span>Automated counselor call scheduling</span></li>
+                  <li><i data-lucide="check-circle-2"></i><span>Curriculum-grounded AI study assistants</span></li>
+                </ul>
+              </div>
+              <div class="industry-spotlight-footer">
+                <button type="button" class="btn btn--primary btn--sm" data-open-modal="consultation" data-project-context="Education &amp; Admissions AI">
+                  Discuss Education AI
+                  <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="ind-spot-pane" data-industry-pane="4">
+              <div>
+                <div class="industry-spotlight-meta">
+                  <span class="eyebrow eyebrow--flush"><span class="eyebrow-dot pulse-dot"></span>05 · Manufacturing</span>
+                  <span class="globe-stack-pill">Python · Document AI · ERP Sync</span>
+                </div>
+                <h3 class="industry-spotlight-title">Manufacturing Process Intelligence</h3>
+                <p class="industry-spotlight-desc">Automate vendor document processing, production reporting, and operational visibility across plants and supply chains.</p>
+                <div class="industry-spotlight-divider"></div>
+                <div class="industry-spotlight-label">Key AI Implementations</div>
+                <ul class="industry-spotlight-list">
+                  <li><i data-lucide="check-circle-2"></i><span>Automated invoice &amp; purchase order extraction</span></li>
+                  <li><i data-lucide="check-circle-2"></i><span>Daily shift and operational summary reporting</span></li>
+                  <li><i data-lucide="check-circle-2"></i><span>ERP integration and exception alerts</span></li>
+                </ul>
+              </div>
+              <div class="industry-spotlight-footer">
+                <button type="button" class="btn btn--primary btn--sm" data-open-modal="consultation" data-project-context="Manufacturing Process Intelligence">
+                  Discuss Manufacturing AI
+                  <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="ind-spot-pane" data-industry-pane="5">
+              <div>
+                <div class="industry-spotlight-meta">
+                  <span class="eyebrow eyebrow--flush"><span class="eyebrow-dot pulse-dot"></span>06 · Professional Services</span>
+                  <span class="globe-stack-pill">Anthropic Claude · pgvector · Webhooks</span>
+                </div>
+                <h3 class="industry-spotlight-title">Professional Services Automation</h3>
+                <p class="industry-spotlight-desc">Accelerate document review, client onboarding, and appointment workflows for consulting, legal, and financial firms.</p>
+                <div class="industry-spotlight-divider"></div>
+                <div class="industry-spotlight-label">Key AI Implementations</div>
+                <ul class="industry-spotlight-list">
+                  <li><i data-lucide="check-circle-2"></i><span>AI-assisted contract &amp; document summarization</span></li>
+                  <li><i data-lucide="check-circle-2"></i><span>Automated client onboarding and task routing</span></li>
+                  <li><i data-lucide="check-circle-2"></i><span>Smart scheduling and client communication</span></li>
+                </ul>
+              </div>
+              <div class="industry-spotlight-footer">
+                <button type="button" class="btn btn--primary btn--sm" data-open-modal="consultation" data-project-context="Professional Services Automation">
+                  Discuss Services AI
+                  <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                </button>
+              </div>
             </div>
           </div>
 
@@ -993,53 +1131,156 @@
           </button>
         </div>
 
-        <article class="case-showcase" id="case-showcase">
+        <article class="case-showcase is-active" data-case-pane="0">
           <div class="case-showcase-info">
-            <span class="demo-badge" id="cs-badge">DEMO PROJECT 01 · Illustrative Concept</span>
-            <h3 class="case-title" id="cs-title">Real Estate AI Lead Assistant</h3>
+            <span class="demo-badge">DEMO PROJECT 01 · Illustrative Concept</span>
+            <h3 class="case-title">Real Estate AI Lead Assistant</h3>
             <div class="case-meta-block">
               <div class="case-meta-label">Business Challenge</div>
-              <p class="case-meta-text" id="cs-challenge">High volume of inbound property enquiries across web forms and WhatsApp leading to delayed agent follow-ups.</p>
+              <p class="case-meta-text">High volume of inbound property enquiries across web forms and WhatsApp leading to delayed agent follow-ups.</p>
             </div>
             <div class="case-meta-block">
               <div class="case-meta-label">Implemented Solution</div>
-              <p class="case-meta-text" id="cs-solution">An AI assistant that qualifies buyer budget, preferred location, and timeline, schedules site visits, and syncs structured leads into the CRM.</p>
+              <p class="case-meta-text">An AI assistant that qualifies buyer budget, preferred location, and timeline, schedules site visits, and syncs structured leads into the CRM.</p>
             </div>
-            <div class="case-tech-tags" id="cs-tags">
+            <div class="case-tech-tags">
               <span class="case-tech-tag">OpenAI</span>
               <span class="case-tech-tag">WhatsApp Business API</span>
               <span class="case-tech-tag">n8n</span>
               <span class="case-tech-tag">PostgreSQL</span>
             </div>
-            <button type="button" class="btn btn--primary btn--sm" id="cs-cta" data-open-modal="consultation" data-project-context="Real Estate AI Lead Assistant">
+            <button type="button" class="btn btn--primary btn--sm" data-open-modal="consultation" data-project-context="Real Estate AI Lead Assistant">
               View Project Architecture
               <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
             </button>
           </div>
-
           <div class="case-preview">
             <div class="case-dashboard-mock">
               <div class="mock-topbar">
                 <div class="mock-dots"><span></span><span></span><span></span></div>
-                <span id="cs-mock-label">DEMO WORKFLOW · LEAD QUALIFICATION</span>
+                <span>DEMO WORKFLOW · LEAD QUALIFICATION</span>
               </div>
               <div class="mock-arch-flow">
                 <div class="mock-arch-node">
                   <span class="mock-arch-kicker">01 · Trigger</span>
-                  <strong id="cs-step-0-title">Enquiry Captured</strong>
-                  <span id="cs-step-0-desc">WhatsApp / Web lead received</span>
+                  <strong>Enquiry Captured</strong>
+                  <span>WhatsApp / Web lead received</span>
                 </div>
                 <div class="mock-arch-arrow" aria-hidden="true">↓</div>
                 <div class="mock-arch-node mock-arch-node--ai">
                   <span class="mock-arch-kicker">02 · AI Processing</span>
-                  <strong id="cs-step-1-title">AI Lead Qualification</strong>
-                  <span id="cs-step-1-desc">Budget, location &amp; timeline parsed</span>
+                  <strong>AI Lead Qualification</strong>
+                  <span>Budget, location &amp; timeline parsed</span>
                 </div>
                 <div class="mock-arch-arrow" aria-hidden="true">↓</div>
                 <div class="mock-arch-node">
                   <span class="mock-arch-kicker">03 · Output</span>
-                  <strong id="cs-step-2-title">CRM &amp; Site Visit Synced</strong>
-                  <span id="cs-step-2-desc">Calendar slot &amp; CRM record updated</span>
+                  <strong>CRM &amp; Site Visit Synced</strong>
+                  <span>Calendar slot &amp; CRM record updated</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="case-showcase" data-case-pane="1">
+          <div class="case-showcase-info">
+            <span class="demo-badge">DEMO PROJECT 02 · Illustrative Concept</span>
+            <h3 class="case-title">E-commerce Customer Support Automation</h3>
+            <div class="case-meta-block">
+              <div class="case-meta-label">Business Challenge</div>
+              <p class="case-meta-text">Support teams overwhelmed by repetitive order status, return policy, and product compatibility questions.</p>
+            </div>
+            <div class="case-meta-block">
+              <div class="case-meta-label">Implemented Solution</div>
+              <p class="case-meta-text">A RAG-powered support assistant connected to order management APIs that answers policy questions and escalates complex tickets with full context.</p>
+            </div>
+            <div class="case-tech-tags">
+              <span class="case-tech-tag">Anthropic Claude</span>
+              <span class="case-tech-tag">LangChain</span>
+              <span class="case-tech-tag">pgvector</span>
+              <span class="case-tech-tag">Next.js</span>
+            </div>
+            <button type="button" class="btn btn--primary btn--sm" data-open-modal="consultation" data-project-context="E-commerce Customer Support Automation">
+              View Project Architecture
+              <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </button>
+          </div>
+          <div class="case-preview">
+            <div class="case-dashboard-mock">
+              <div class="mock-topbar">
+                <div class="mock-dots"><span></span><span></span><span></span></div>
+                <span>DEMO WORKFLOW · SUPPORT RAG</span>
+              </div>
+              <div class="mock-arch-flow">
+                <div class="mock-arch-node">
+                  <span class="mock-arch-kicker">01 · Trigger</span>
+                  <strong>Customer Query</strong>
+                  <span>Order status or policy question asked</span>
+                </div>
+                <div class="mock-arch-arrow" aria-hidden="true">↓</div>
+                <div class="mock-arch-node mock-arch-node--ai">
+                  <span class="mock-arch-kicker">02 · AI Processing</span>
+                  <strong>RAG + Order API Lookup</strong>
+                  <span>Store docs &amp; live order status checked</span>
+                </div>
+                <div class="mock-arch-arrow" aria-hidden="true">↓</div>
+                <div class="mock-arch-node">
+                  <span class="mock-arch-kicker">03 · Output</span>
+                  <strong>Verified Resolution</strong>
+                  <span>Instant reply or clean agent handoff</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="case-showcase" data-case-pane="2">
+          <div class="case-showcase-info">
+            <span class="demo-badge">DEMO PROJECT 03 · Illustrative Concept</span>
+            <h3 class="case-title">Automated Invoice Processing System</h3>
+            <div class="case-meta-block">
+              <div class="case-meta-label">Business Challenge</div>
+              <p class="case-meta-text">Finance teams manually reading PDF vendor invoices, checking line items, and entering figures into accounting tools.</p>
+            </div>
+            <div class="case-meta-block">
+              <div class="case-meta-label">Implemented Solution</div>
+              <p class="case-meta-text">A multimodal document pipeline that extracts vendor fields, validates totals against purchase orders, and queues exceptions for human approval.</p>
+            </div>
+            <div class="case-tech-tags">
+              <span class="case-tech-tag">Google Gemini</span>
+              <span class="case-tech-tag">Python FastAPI</span>
+              <span class="case-tech-tag">Supabase</span>
+              <span class="case-tech-tag">Webhooks</span>
+            </div>
+            <button type="button" class="btn btn--primary btn--sm" data-open-modal="consultation" data-project-context="Automated Invoice Processing System">
+              View Project Architecture
+              <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </button>
+          </div>
+          <div class="case-preview">
+            <div class="case-dashboard-mock">
+              <div class="mock-topbar">
+                <div class="mock-dots"><span></span><span></span><span></span></div>
+                <span>DEMO WORKFLOW · DOCUMENT AI</span>
+              </div>
+              <div class="mock-arch-flow">
+                <div class="mock-arch-node">
+                  <span class="mock-arch-kicker">01 · Trigger</span>
+                  <strong>Invoice Ingested</strong>
+                  <span>PDF / Email vendor invoice received</span>
+                </div>
+                <div class="mock-arch-arrow" aria-hidden="true">↓</div>
+                <div class="mock-arch-node mock-arch-node--ai">
+                  <span class="mock-arch-kicker">02 · AI Processing</span>
+                  <strong>Multimodal Extraction</strong>
+                  <span>Line items, GST/tax &amp; PO validated</span>
+                </div>
+                <div class="mock-arch-arrow" aria-hidden="true">↓</div>
+                <div class="mock-arch-node">
+                  <span class="mock-arch-kicker">03 · Output</span>
+                  <strong>ERP &amp; Approval Sync</strong>
+                  <span>Accounting entry &amp; exception alert sent</span>
                 </div>
               </div>
             </div>
@@ -1109,21 +1350,85 @@
           </div>
 
           <div class="process-detail-panel" id="process-detail-panel">
-            <div class="process-detail-top">
-              <span class="eyebrow eyebrow--flush" id="proc-eyebrow">Stage 01 · Discover</span>
-              <span class="globe-stack-pill" id="proc-duration">Phase 1 · Blueprinting</span>
+            <div class="proc-pane is-active" data-proc-pane="0">
+              <div class="process-detail-top">
+                <span class="eyebrow eyebrow--flush">Stage 01 · Discover</span>
+                <span class="globe-stack-pill">Phase 1 · Blueprinting</span>
+              </div>
+              <h3 class="process-detail-title">Workflow Audit &amp; Opportunity Mapping</h3>
+              <p class="process-detail-desc">We analyze your daily operations, customer touchpoints, and existing software stack to pinpoint where AI delivers immediate, practical value.</p>
+              <div class="industry-spotlight-divider"></div>
+              <div class="industry-spotlight-label">Key Deliverables</div>
+              <ul class="industry-spotlight-list">
+                <li><i data-lucide="check-circle-2"></i><span>Current workflow &amp; bottleneck audit</span></li>
+                <li><i data-lucide="check-circle-2"></i><span>Data readiness &amp; integration assessment</span></li>
+                <li><i data-lucide="check-circle-2"></i><span>Prioritized AI implementation roadmap</span></li>
+              </ul>
             </div>
-            <h3 class="process-detail-title" id="proc-title">Workflow Audit &amp; Opportunity Mapping</h3>
-            <p class="process-detail-desc" id="proc-desc">
-              We analyze your daily operations, customer touchpoints, and existing software stack to pinpoint where AI delivers immediate, practical value.
-            </p>
-            <div class="industry-spotlight-divider"></div>
-            <div class="industry-spotlight-label">Key Deliverables</div>
-            <ul class="industry-spotlight-list" id="proc-deliverables">
-              <li><i data-lucide="check-circle-2"></i><span>Current workflow &amp; bottleneck audit</span></li>
-              <li><i data-lucide="check-circle-2"></i><span>Data readiness &amp; integration assessment</span></li>
-              <li><i data-lucide="check-circle-2"></i><span>Prioritized AI implementation roadmap</span></li>
-            </ul>
+
+            <div class="proc-pane" data-proc-pane="1">
+              <div class="process-detail-top">
+                <span class="eyebrow eyebrow--flush">Stage 02 · Design</span>
+                <span class="globe-stack-pill">Phase 2 · Architecture</span>
+              </div>
+              <h3 class="process-detail-title">System &amp; Prompt Architecture</h3>
+              <p class="process-detail-desc">We design the model selection, RAG knowledge structure, API integrations, guardrails, and user experience tailored to your business.</p>
+              <div class="industry-spotlight-divider"></div>
+              <div class="industry-spotlight-label">Key Deliverables</div>
+              <ul class="industry-spotlight-list">
+                <li><i data-lucide="check-circle-2"></i><span>AI agent &amp; data pipeline architecture</span></li>
+                <li><i data-lucide="check-circle-2"></i><span>Security, privacy &amp; fallback guardrails</span></li>
+                <li><i data-lucide="check-circle-2"></i><span>Interactive UI / conversation flow specs</span></li>
+              </ul>
+            </div>
+
+            <div class="proc-pane" data-proc-pane="2">
+              <div class="process-detail-top">
+                <span class="eyebrow eyebrow--flush">Stage 03 · Develop</span>
+                <span class="globe-stack-pill">Phase 3 · Engineering</span>
+              </div>
+              <h3 class="process-detail-title">Custom Build &amp; Integration</h3>
+              <p class="process-detail-desc">We engineer your AI agents, automation workflows, and custom interfaces, connecting cleanly with your CRM, ERP, WhatsApp, or internal tools.</p>
+              <div class="industry-spotlight-divider"></div>
+              <div class="industry-spotlight-label">Key Deliverables</div>
+              <ul class="industry-spotlight-list">
+                <li><i data-lucide="check-circle-2"></i><span>Custom AI workflows &amp; agent logic</span></li>
+                <li><i data-lucide="check-circle-2"></i><span>API, webhook &amp; database integrations</span></li>
+                <li><i data-lucide="check-circle-2"></i><span>Automated evaluation &amp; edge-case testing</span></li>
+              </ul>
+            </div>
+
+            <div class="proc-pane" data-proc-pane="3">
+              <div class="process-detail-top">
+                <span class="eyebrow eyebrow--flush">Stage 04 · Deploy</span>
+                <span class="globe-stack-pill">Phase 4 · Launch</span>
+              </div>
+              <h3 class="process-detail-title">Production Rollout &amp; Training</h3>
+              <p class="process-detail-desc">We deploy into your live environment with controlled rollout, monitoring dashboards, and hands-on training for your operations team.</p>
+              <div class="industry-spotlight-divider"></div>
+              <div class="industry-spotlight-label">Key Deliverables</div>
+              <ul class="industry-spotlight-list">
+                <li><i data-lucide="check-circle-2"></i><span>Cloud deployment &amp; live monitoring setup</span></li>
+                <li><i data-lucide="check-circle-2"></i><span>Team onboarding &amp; operational playbooks</span></li>
+                <li><i data-lucide="check-circle-2"></i><span>Full technical handover documentation</span></li>
+              </ul>
+            </div>
+
+            <div class="proc-pane" data-proc-pane="4">
+              <div class="process-detail-top">
+                <span class="eyebrow eyebrow--flush">Stage 05 · Optimize</span>
+                <span class="globe-stack-pill">Phase 5 · Growth</span>
+              </div>
+              <h3 class="process-detail-title">Continuous Tuning &amp; Scaling</h3>
+              <p class="process-detail-desc">We monitor real-world usage, refine prompts and retrieval accuracy, and expand automation to new departments as your business grows.</p>
+              <div class="industry-spotlight-divider"></div>
+              <div class="industry-spotlight-label">Key Deliverables</div>
+              <ul class="industry-spotlight-list">
+                <li><i data-lucide="check-circle-2"></i><span>Accuracy &amp; latency performance reviews</span></li>
+                <li><i data-lucide="check-circle-2"></i><span>Prompt, model &amp; knowledge base updates</span></li>
+                <li><i data-lucide="check-circle-2"></i><span>Ongoing feature expansion &amp; support</span></li>
+              </ul>
+            </div>
           </div>
         </div>
           </div>
