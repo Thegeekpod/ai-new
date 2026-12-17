@@ -3,11 +3,10 @@
 namespace App\Http\Controllers\Admin;
 
 use App\Http\Controllers\Controller;
+use App\Http\Controllers\Frontend\RawPageViewController;
 use App\Services\RawPageService;
-use App\Services\SeoService;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
-use Illuminate\Http\Response;
 use Illuminate\Pagination\LengthAwarePaginator;
 use Illuminate\View\View;
 use Throwable;
@@ -16,7 +15,7 @@ class RawPageController extends Controller
 {
     public function __construct(
         private readonly RawPageService $rawPages,
-        private readonly SeoService $seoService,
+        private readonly RawPageViewController $rawPageView,
     ) {}
 
     public function index(Request $request): View
@@ -124,14 +123,12 @@ class RawPageController extends Controller
             ->with('success', "Raw HTML page '/{$savedSlug}' saved to filesystem.");
     }
 
-    public function preview(string $slug): Response
+    public function preview(string $slug): View
     {
         $page = $this->rawPages->find($slug);
         abort_if($page === null, 404);
 
-        $html = $this->seoService->injectIntoRawHtml($page['html'], '/'.$page['slug'], $page['title']);
-
-        return response($html, 200, ['Content-Type' => 'text/html; charset=UTF-8']);
+        return $this->rawPageView->renderWithLayout($page);
     }
 
     public function destroy(string $slug): RedirectResponse

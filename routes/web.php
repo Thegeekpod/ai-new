@@ -7,29 +7,17 @@ use App\Http\Controllers\Admin\RawPageController;
 use App\Http\Controllers\Admin\SeoController;
 use App\Http\Controllers\Admin\SitemapController;
 use App\Http\Controllers\Frontend\RawPageViewController;
-use App\Models\Menu;
+use App\Services\MenuService;
 use App\Services\SeoService;
 use App\Services\SitemapService;
 use Illuminate\Support\Facades\File;
 use Illuminate\Support\Facades\Route;
 
 // Frontend Homepage (Database-driven Menus + SEO)
-Route::get('/', function (SeoService $seoService) {
+Route::get('/', function (SeoService $seoService, MenuService $menuService) {
     $seo = $seoService->findForUrl('/');
-
-    $headerMenu = Menu::with(['rootItems' => function ($q): void {
-        $q->where('is_active', true)->with(['activeChildren']);
-    }])
-        ->where('location', 'header')
-        ->where('is_active', true)
-        ->first();
-
-    $footerMenu = Menu::with(['rootItems' => function ($q): void {
-        $q->where('is_active', true);
-    }])
-        ->where('location', 'footer')
-        ->where('is_active', true)
-        ->first();
+    $headerMenu = $menuService->getHeaderMenu();
+    $footerMenu = $menuService->getFooterMenu();
 
     return view('home', compact('seo', 'headerMenu', 'footerMenu'));
 })->name('home');

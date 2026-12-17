@@ -619,6 +619,11 @@ ol {
   color: var(--accent-primary);
 }
 
+.raw-page-main {
+  padding-top: 82px;
+  min-height: 55vh;
+}
+
 /* ==========================================================================
    SECTION 01: HERO — AI NEURAL UNIVERSE
    ========================================================================== */
@@ -3628,6 +3633,9 @@ ol {
 @media (max-width: 767px) {
   .site-header {
     height: 68px;
+  }
+  .raw-page-main {
+    padding-top: 68px;
   }
 
   .section {
