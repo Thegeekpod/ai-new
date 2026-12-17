@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AI Consultant | AI Consulting Services &amp; Custom AI Solutions</title>
-  <meta name="description" content="AI Consultant is a full-service AI consulting agency helping startups and growing enterprises build AI automation, custom AI agents, chatbots, voice AI, and RAG systems." />
+  <title>{{ $seo?->meta_title ?: 'AI Consultant | AI Consulting Services & Custom AI Solutions' }}</title>
+  <meta name="description" content="{{ $seo?->meta_description ?: 'AI Consultant is a full-service AI consulting agency helping startups and growing enterprises build AI automation, custom AI agents, chatbots, voice AI, and RAG systems.' }}" />
   <meta name="keywords" content="AI Consulting Services, AI Automation Agency, AI Consulting Company, AI Agents Development, Custom AI Development, AI Business Automation, AI Solutions for Businesses" />
   <link rel="canonical" href="https://ai-consultant.agency/" />
 
@@ -58,6 +58,9 @@
     }
   }
   </script>
+  @if(!empty($seo?->other_scripts))
+    {!! $seo->other_scripts !!}
+  @endif
 </head>
 <body>
   <a href="#main-content" class="sr-only">Skip to main content</a>
@@ -77,107 +80,51 @@
       </a>
 
       <nav class="nav-desktop" aria-label="Primary Navigation">
-        <div class="nav-item">
-          <a href="#hero" class="nav-link is-active" data-nav="hero">Home</a>
-        </div>
-
-        <div class="nav-item" data-dropdown>
-          <a href="#services" class="nav-link" data-nav="services" aria-expanded="false" aria-haspopup="true">
-            Services
-            <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-          </a>
-          <div class="nav-dropdown nav-mega" role="menu">
-            <div class="mega-grid">
-              <a href="#services" class="mega-item" role="menuitem">
-                <span class="mega-icon"><i data-lucide="compass"></i></span>
-                <span><strong>AI Consulting</strong><small>Strategy &amp; ROI roadmap</small></span>
-              </a>
-              <a href="#services" class="mega-item" role="menuitem">
-                <span class="mega-icon mega-icon--cyan"><i data-lucide="workflow"></i></span>
-                <span><strong>AI Automation</strong><small>CRM, ops &amp; workflows</small></span>
-              </a>
-              <a href="#services" class="mega-item" role="menuitem">
-                <span class="mega-icon"><i data-lucide="bot"></i></span>
-                <span><strong>AI Agents</strong><small>Autonomous task agents</small></span>
-              </a>
-              <a href="#services" class="mega-item" role="menuitem">
-                <span class="mega-icon mega-icon--cyan"><i data-lucide="message-square"></i></span>
-                <span><strong>AI Chatbots</strong><small>Web &amp; WhatsApp support</small></span>
-              </a>
-              <a href="#services" class="mega-item" role="menuitem">
-                <span class="mega-icon"><i data-lucide="phone-call"></i></span>
-                <span><strong>Voice AI</strong><small>Inbound call receptionists</small></span>
-              </a>
-              <a href="#services" class="mega-item" role="menuitem">
-                <span class="mega-icon mega-icon--cyan"><i data-lucide="code-2"></i></span>
-                <span><strong>Custom AI Dev</strong><small>RAG &amp; tailored software</small></span>
-              </a>
-              <a href="#services" class="mega-item" role="menuitem">
-                <span class="mega-icon"><i data-lucide="globe"></i></span>
-                <span><strong>Web Development</strong><small>Fast, scalable web apps</small></span>
-              </a>
-              <a href="#services" class="mega-item" role="menuitem">
-                <span class="mega-icon mega-icon--cyan"><i data-lucide="trending-up"></i></span>
-                <span><strong>SEO</strong><small>Technical &amp; AI search growth</small></span>
-              </a>
-            </div>
-            <div class="mega-footer">
-              <span>Not sure where to start?</span>
-              <a href="#cta" data-open-modal="consultation">Book a Free Audit →</a>
-            </div>
+        @if(isset($headerMenu) && $headerMenu->rootItems->isNotEmpty())
+          @foreach($headerMenu->rootItems as $item)
+            @if($item->activeChildren->isNotEmpty())
+              <div class="nav-item" data-dropdown>
+                <a href="{{ $item->url }}" target="{{ $item->target }}" class="nav-link" aria-expanded="false" aria-haspopup="true">
+                  {{ $item->label }}
+                  <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                </a>
+                <div class="nav-dropdown nav-mega" role="menu">
+                  <div class="mega-grid">
+                    @foreach($item->activeChildren as $child)
+                      <a href="{{ $child->url }}" target="{{ $child->target }}" class="mega-item" role="menuitem">
+                        <span class="mega-icon {{ $loop->even ? 'mega-icon--cyan' : '' }}"><i data-lucide="arrow-up-right"></i></span>
+                        <span><strong>{{ $child->label }}</strong></span>
+                      </a>
+                    @endforeach
+                  </div>
+                </div>
+              </div>
+            @else
+              <div class="nav-item">
+                <a href="{{ $item->url }}" target="{{ $item->target }}" class="nav-link {{ $loop->first ? 'is-active' : '' }}">{{ $item->label }}</a>
+              </div>
+            @endif
+          @endforeach
+        @else
+          <div class="nav-item">
+            <a href="#hero" class="nav-link is-active" data-nav="hero">Home</a>
           </div>
-        </div>
-
-        <div class="nav-item">
-          <a href="#solutions" class="nav-link" data-nav="solutions">Solutions</a>
-        </div>
-
-        <div class="nav-item" data-dropdown>
-          <a href="#industries" class="nav-link" data-nav="industries" aria-expanded="false" aria-haspopup="true">
-            Industries
-            <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-          </a>
-          <div class="nav-dropdown nav-mega" role="menu">
-            <div class="mega-grid">
-              <a href="#industries" class="mega-item" role="menuitem" data-industry-jump="healthcare">
-                <span class="mega-icon"><i data-lucide="heart-pulse"></i></span>
-                <span><strong>Healthcare</strong><small>Patient triage &amp; booking</small></span>
-              </a>
-              <a href="#industries" class="mega-item" role="menuitem" data-industry-jump="real-estate">
-                <span class="mega-icon mega-icon--cyan"><i data-lucide="building-2"></i></span>
-                <span><strong>Real Estate</strong><small>Lead qualification &amp; CRM</small></span>
-              </a>
-              <a href="#industries" class="mega-item" role="menuitem" data-industry-jump="ecommerce">
-                <span class="mega-icon"><i data-lucide="shopping-bag"></i></span>
-                <span><strong>E-commerce</strong><small>Order tracking &amp; support</small></span>
-              </a>
-              <a href="#industries" class="mega-item" role="menuitem" data-industry-jump="education">
-                <span class="mega-icon mega-icon--cyan"><i data-lucide="graduation-cap"></i></span>
-                <span><strong>Education</strong><small>Admissions &amp; study AI</small></span>
-              </a>
-              <a href="#industries" class="mega-item" role="menuitem" data-industry-jump="manufacturing">
-                <span class="mega-icon"><i data-lucide="factory"></i></span>
-                <span><strong>Manufacturing</strong><small>Ops reporting &amp; ERP AI</small></span>
-              </a>
-              <a href="#industries" class="mega-item" role="menuitem" data-industry-jump="professional-services">
-                <span class="mega-icon mega-icon--cyan"><i data-lucide="briefcase"></i></span>
-                <span><strong>Professional Services</strong><small>Docs &amp; client onboarding</small></span>
-              </a>
-            </div>
-            <div class="mega-footer">
-              <span>Tailored AI for every sector</span>
-              <a href="#industries">View All Industries →</a>
-            </div>
+          <div class="nav-item">
+            <a href="#services" class="nav-link" data-nav="services">Services</a>
           </div>
-        </div>
-
-        <div class="nav-item">
-          <a href="#case-studies" class="nav-link" data-nav="case-studies">Case Studies</a>
-        </div>
-
-        <div class="nav-item">
-          <a href="#process" class="nav-link" data-nav="process">About</a>
-        </div>
+          <div class="nav-item">
+            <a href="#solutions" class="nav-link" data-nav="solutions">Solutions</a>
+          </div>
+          <div class="nav-item">
+            <a href="#industries" class="nav-link" data-nav="industries">Industries</a>
+          </div>
+          <div class="nav-item">
+            <a href="#case-studies" class="nav-link" data-nav="case-studies">Case Studies</a>
+          </div>
+          <div class="nav-item">
+            <a href="#process" class="nav-link" data-nav="process">About</a>
+          </div>
+        @endif
       </nav>
 
       <div class="header-actions">
@@ -197,40 +144,32 @@
   <div class="mobile-menu" id="mobile-menu" data-lenis-prevent aria-hidden="true">
     <nav aria-label="Mobile Navigation">
       <ul class="mobile-nav-list">
-        <li><a href="#hero" class="mobile-nav-link">Home</a></li>
-        <li class="mobile-acc-item">
-          <button type="button" class="mobile-nav-link mobile-acc-btn" aria-expanded="false">
-            <span>Services</span>
-            <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-          </button>
-          <div class="mobile-sublinks" hidden>
-            <a href="#services">AI Consulting</a>
-            <a href="#services">AI Automation</a>
-            <a href="#services">AI Agents</a>
-            <a href="#services">AI Chatbots</a>
-            <a href="#services">Voice AI</a>
-            <a href="#services">Custom AI Dev</a>
-            <a href="#services">Web Development</a>
-            <a href="#services">SEO</a>
-          </div>
-        </li>
-        <li><a href="#solutions" class="mobile-nav-link">Solutions</a></li>
-        <li class="mobile-acc-item">
-          <button type="button" class="mobile-nav-link mobile-acc-btn" aria-expanded="false">
-            <span>Industries</span>
-            <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-          </button>
-          <div class="mobile-sublinks" hidden>
-            <a href="#industries" data-industry-jump="healthcare">Healthcare</a>
-            <a href="#industries" data-industry-jump="real-estate">Real Estate</a>
-            <a href="#industries" data-industry-jump="ecommerce">E-commerce</a>
-            <a href="#industries" data-industry-jump="education">Education</a>
-            <a href="#industries" data-industry-jump="manufacturing">Manufacturing</a>
-            <a href="#industries" data-industry-jump="professional-services">Professional Services</a>
-          </div>
-        </li>
-        <li><a href="#case-studies" class="mobile-nav-link">Case Studies</a></li>
-        <li><a href="#process" class="mobile-nav-link">About</a></li>
+        @if(isset($headerMenu) && $headerMenu->rootItems->isNotEmpty())
+          @foreach($headerMenu->rootItems as $item)
+            @if($item->activeChildren->isNotEmpty())
+              <li class="mobile-acc-item">
+                <button type="button" class="mobile-nav-link mobile-acc-btn" aria-expanded="false">
+                  <span>{{ $item->label }}</span>
+                  <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                </button>
+                <div class="mobile-sublinks" hidden>
+                  @foreach($item->activeChildren as $child)
+                    <a href="{{ $child->url }}" target="{{ $child->target }}">{{ $child->label }}</a>
+                  @endforeach
+                </div>
+              </li>
+            @else
+              <li><a href="{{ $item->url }}" target="{{ $item->target }}" class="mobile-nav-link">{{ $item->label }}</a></li>
+            @endif
+          @endforeach
+        @else
+          <li><a href="#hero" class="mobile-nav-link">Home</a></li>
+          <li><a href="#services" class="mobile-nav-link">Services</a></li>
+          <li><a href="#solutions" class="mobile-nav-link">Solutions</a></li>
+          <li><a href="#industries" class="mobile-nav-link">Industries</a></li>
+          <li><a href="#case-studies" class="mobile-nav-link">Case Studies</a></li>
+          <li><a href="#process" class="mobile-nav-link">About</a></li>
+        @endif
       </ul>
     </nav>
     <div class="mobile-menu-footer">
@@ -1773,12 +1712,18 @@
         </div>
 
         <div>
-          <h3 class="footer-col-title">Company</h3>
+          <h3 class="footer-col-title">{{ $footerMenu?->name ?? 'Company' }}</h3>
           <ul class="footer-links">
-            <li><a href="#hero">About Us</a></li>
-            <li><a href="#process">Our Process</a></li>
-            <li><a href="#case-studies">Case Studies</a></li>
-            <li><a href="#cta" data-open-modal="consultation">Contact Us</a></li>
+            @if(isset($footerMenu) && $footerMenu->rootItems->isNotEmpty())
+              @foreach($footerMenu->rootItems as $fItem)
+                <li><a href="{{ $fItem->url }}" target="{{ $fItem->target }}">{{ $fItem->label }}</a></li>
+              @endforeach
+            @else
+              <li><a href="#hero">About Us</a></li>
+              <li><a href="#process">Our Process</a></li>
+              <li><a href="#case-studies">Case Studies</a></li>
+              <li><a href="#cta" data-open-modal="consultation">Contact Us</a></li>
+            @endif
           </ul>
         </div>
 
