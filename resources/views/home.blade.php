@@ -26,15 +26,15 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
 
   <!-- Stylesheets -->
-  <link rel="stylesheet" href="css/variables.css" />
-  <link rel="stylesheet" href="css/animations.css" />
-  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="{{ asset('css/variables.css') }}" />
+  <link rel="stylesheet" href="{{ asset('css/animations.css') }}" />
+  <link rel="stylesheet" href="{{ asset('css/main.css') }}" />
 
   <!-- Structured Data -->
   <script type="application/ld+json">
   {
-    "@context": "https://schema.org",
-    "@type": "ProfessionalService",
+    "@@context": "https://schema.org",
+    "@@type": "ProfessionalService",
     "name": "AI Consultant",
     "url": "https://ai-consultant.agency",
     "description": "Full-service AI consulting and development agency specializing in AI consulting services, AI business automation, AI agents, voice AI, and custom AI software.",
@@ -1586,6 +1586,6 @@
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
   <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js" defer></script>
-  <script type="module" src="js/main.js"></script>
+  <script type="module" src="{{ asset('js/main.js') }}"></script>
 </body>
 </html>
