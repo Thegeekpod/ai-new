@@ -4,36 +4,36 @@
 @section('breadcrumb', 'SEO Management')
 
 @section('content')
-  <div class="page-header">
+  <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-4">
     <div>
-      <h1 class="page-title">SEO Management</h1>
-      <p class="page-subtitle">Database-driven Meta Titles, Meta Descriptions, and custom head scripts per URL.</p>
+      <h1 class="h3 fw-bold mb-1">SEO Management</h1>
+      <p class="text-secondary small mb-0">Database-driven Meta Titles, Meta Descriptions, and custom head scripts per URL.</p>
     </div>
-    <a href="{{ route('admin.seo.create') }}" class="btn btn-primary">+ Add SEO Settings</a>
+    <a href="{{ route('admin.seo.create') }}" class="btn btn-cms-primary">+ Add SEO Settings</a>
   </div>
 
-  <div class="card">
-    <div class="card-header">
-      <form method="GET" action="{{ route('admin.seo.index') }}" style="display:flex; gap:0.6rem; flex:1; max-width:420px;">
-        <input type="text" name="search" value="{{ $search }}" placeholder="Search URL, title, or description..." class="form-control" />
-        <button type="submit" class="btn btn-secondary">Search</button>
+  <div class="card border shadow-sm rounded-3">
+    <div class="card-header bg-white py-3 d-flex flex-wrap align-items-center justify-content-between gap-2">
+      <form method="GET" action="{{ route('admin.seo.index') }}" class="d-flex gap-2 flex-grow-1 cms-search-form">
+        <input type="text" name="search" value="{{ $search }}" placeholder="Search URL, title, or description..." class="form-control form-control-sm" />
+        <button type="submit" class="btn btn-outline-secondary btn-sm">Search</button>
         @if($search !== '')
-          <a href="{{ route('admin.seo.index') }}" class="btn btn-secondary">Reset</a>
+          <a href="{{ route('admin.seo.index') }}" class="btn btn-outline-secondary btn-sm">Reset</a>
         @endif
       </form>
-      <span class="badge badge-muted">{{ $records->total() }} record(s)</span>
+      <span class="badge text-bg-light border text-secondary">{{ $records->total() }} record(s)</span>
     </div>
 
     @if($records->count() === 0)
-      <div class="empty-state">
-        <h3>No SEO Settings Found</h3>
-        <p style="margin-bottom:1.25rem;">Add custom SEO metadata for `/` or any Raw HTML page URL.</p>
-        <a href="{{ route('admin.seo.create') }}" class="btn btn-primary">+ Add SEO Settings</a>
+      <div class="card-body text-center py-5">
+        <h3 class="h5 fw-bold mb-1">No SEO Settings Found</h3>
+        <p class="text-secondary small mb-3">Add custom SEO metadata for <code>/</code> or any Raw HTML page URL.</p>
+        <a href="{{ route('admin.seo.create') }}" class="btn btn-cms-primary btn-sm">+ Add SEO Settings</a>
       </div>
     @else
-      <div class="table-wrap">
-        <table class="admin-table">
-          <thead>
+      <div class="table-responsive">
+        <table class="table table-hover align-middle mb-0">
+          <thead class="table-light">
             <tr>
               <th>Page URL</th>
               <th>Meta Title</th>
@@ -48,13 +48,13 @@
                 <td><code>{{ $rec->page_url }}</code></td>
                 <td>{{ \Illuminate\Support\Str::limit($rec->meta_title ?: '—', 55) }}</td>
                 <td>{{ \Illuminate\Support\Str::limit($rec->meta_description ?: '—', 80) }}</td>
-                <td>{{ $rec->updated_at->format('M d, Y H:i') }}</td>
+                <td class="text-nowrap">{{ $rec->updated_at->format('M d, Y H:i') }}</td>
                 <td>
-                  <div class="actions-row">
-                    <a href="{{ route('admin.seo.edit', $rec) }}" class="btn btn-secondary btn-sm">Edit</a>
+                  <div class="d-flex flex-wrap gap-1">
+                    <a href="{{ route('admin.seo.edit', $rec) }}" class="btn btn-outline-secondary btn-sm">Edit</a>
                     <form method="POST" action="{{ route('admin.seo.destroy', $rec) }}" onsubmit="return confirm('Delete SEO record for {{ $rec->page_url }}?');">
                       @csrf @method('DELETE')
-                      <button type="submit" class="btn btn-danger btn-sm">Delete</button>
+                      <button type="submit" class="btn btn-outline-danger btn-sm">Delete</button>
                     </form>
                   </div>
                 </td>
@@ -65,14 +65,14 @@
       </div>
 
       @if($records->hasPages())
-        <div class="card-body" style="border-top:1px solid var(--border); display:flex; justify-content:space-between; align-items:center;">
-          <span style="font-size:0.84rem; color:var(--text-muted);">Page {{ $records->currentPage() }} of {{ $records->lastPage() }}</span>
-          <div class="actions-row">
+        <div class="card-footer bg-white d-flex flex-wrap justify-content-between align-items-center gap-2">
+          <span class="small text-muted">Page {{ $records->currentPage() }} of {{ $records->lastPage() }}</span>
+          <div class="d-flex gap-2">
             @if($records->previousPageUrl())
-              <a href="{{ $records->previousPageUrl() }}" class="btn btn-secondary btn-sm">← Previous</a>
+              <a href="{{ $records->previousPageUrl() }}" class="btn btn-outline-secondary btn-sm">← Previous</a>
             @endif
             @if($records->nextPageUrl())
-              <a href="{{ $records->nextPageUrl() }}" class="btn btn-secondary btn-sm">Next →</a>
+              <a href="{{ $records->nextPageUrl() }}" class="btn btn-outline-secondary btn-sm">Next →</a>
             @endif
           </div>
         </div>

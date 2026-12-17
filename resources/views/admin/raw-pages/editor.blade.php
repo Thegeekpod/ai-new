@@ -7,45 +7,19 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/codemirror@5.65.18/lib/codemirror.min.css" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/codemirror@5.65.18/theme/material-darker.min.css" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/codemirror@5.65.18/addon/dialog/dialog.min.css" />
-  <style>
-    .CodeMirror {
-      height: 540px;
-      width: 100%;
-      border-radius: 10px;
-      font-size: 13.5px;
-      line-height: 1.55;
-      border: 1px solid #1E293B;
-    }
-    .editor-toolbar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.75rem;
-      flex-wrap: wrap;
-      background: #0F172A;
-      color: #E2E8F0;
-      padding: 0.65rem 1rem;
-      border-radius: 10px 10px 0 0;
-      font-size: 0.8rem;
-    }
-    .editor-toolbar + .CodeMirror {
-      border-top-left-radius: 0;
-      border-top-right-radius: 0;
-    }
-  </style>
 @endpush
 
 @section('content')
-  <div class="page-header">
+  <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-4">
     <div>
-      <h1 class="page-title">{{ $mode === 'create' ? 'Create Raw HTML Page' : 'Edit: '.$page['file_name'] }}</h1>
-      <p class="page-subtitle">Direct filesystem editor for <code>public/raw-pages/</code> (HTML, CSS &amp; JS syntax support).</p>
+      <h1 class="h3 fw-bold mb-1">{{ $mode === 'create' ? 'Create Raw HTML Page' : 'Edit: '.$page['file_name'] }}</h1>
+      <p class="text-secondary small mb-0">Direct filesystem editor for <code>public/raw-pages/</code> (HTML, CSS &amp; JS syntax support).</p>
     </div>
-    <div class="actions-row">
+    <div class="d-flex flex-wrap gap-2">
       @if($mode === 'edit')
-        <a href="{{ route('admin.raw-pages.preview', $page['slug']) }}" target="_blank" rel="noopener" class="btn btn-secondary">Preview Page</a>
+        <a href="{{ route('admin.raw-pages.preview', $page['slug']) }}" target="_blank" rel="noopener" class="btn btn-outline-secondary btn-sm">Preview Page</a>
       @endif
-      <a href="{{ route('admin.raw-pages.index') }}" class="btn btn-secondary">← Back to List</a>
+      <a href="{{ route('admin.raw-pages.index') }}" class="btn btn-outline-secondary btn-sm">← Back to List</a>
     </div>
   </div>
 
@@ -55,48 +29,46 @@
       @method('PUT')
     @endif
 
-    <div class="card" style="margin-bottom:1.25rem;">
+    <div class="card border shadow-sm rounded-3 mb-3">
       <div class="card-body">
-        <div class="form-grid">
-          <div class="form-group">
-            <label class="form-label" for="title">Page Title *</label>
+        <div class="row g-3">
+          <div class="col-12 col-md-4">
+            <label class="form-label fw-semibold small" for="title">Page Title *</label>
             <input class="form-control" type="text" id="title" name="title" value="{{ old('title', $page['title']) }}" placeholder="e.g. About Us" required />
-            @error('title') <span class="form-error">{{ $message }}</span> @enderror
+            @error('title') <div class="text-danger small mt-1">{{ $message }}</div> @enderror
           </div>
 
-          <div class="form-group">
-            <label class="form-label" for="slug">Page URL / Slug *</label>
+          <div class="col-12 col-md-4">
+            <label class="form-label fw-semibold small" for="slug">Page URL / Slug *</label>
             <input class="form-control" type="text" id="slug" name="slug" value="{{ old('slug', $page['slug']) }}" placeholder="e.g. about-us" required />
-            <span class="form-hint">Accessible at <code>/{{ old('slug', $page['slug']) ?: 'your-slug' }}</code></span>
-            @error('slug') <span class="form-error">{{ $message }}</span> @enderror
+            <div class="form-text">Accessible at <code>/{{ old('slug', $page['slug']) ?: 'your-slug' }}</code></div>
+            @error('slug') <div class="text-danger small mt-1">{{ $message }}</div> @enderror
           </div>
 
-          <div class="form-group">
-            <label class="form-label" for="status">Status *</label>
-            <select class="form-control" id="status" name="status">
+          <div class="col-12 col-md-4">
+            <label class="form-label fw-semibold small" for="status">Status *</label>
+            <select class="form-select" id="status" name="status">
               <option value="published" {{ old('status', $page['status']) === 'published' ? 'selected' : '' }}>Published (Publicly Accessible)</option>
               <option value="draft" {{ old('status', $page['status']) === 'draft' ? 'selected' : '' }}>Draft (Hidden from Public)</option>
             </select>
-            @error('status') <span class="form-error">{{ $message }}</span> @enderror
+            @error('status') <div class="text-danger small mt-1">{{ $message }}</div> @enderror
           </div>
         </div>
       </div>
     </div>
 
-    <div class="card">
+    <div class="card border shadow-sm rounded-3">
       <div class="card-body">
-        <div class="editor-toolbar">
+        <div class="cms-editor-toolbar d-flex flex-wrap align-items-center justify-content-between gap-2 px-3 py-2">
           <span>HTML / CSS / JS Code Editor · Press <strong>Ctrl+F / Cmd+F</strong> to Search &amp; Replace</span>
-          <div class="actions-row">
-            <button type="button" class="btn btn-secondary btn-sm" id="btn-format-html">Format Code</button>
-          </div>
+          <button type="button" class="btn btn-outline-light btn-sm" id="btn-format-html">Format Code</button>
         </div>
         <textarea id="html-editor" name="html">{{ old('html', $page['html']) }}</textarea>
-        @error('html') <span class="form-error">{{ $message }}</span> @enderror
+        @error('html') <div class="text-danger small mt-1">{{ $message }}</div> @enderror
 
-        <div style="margin-top:1.25rem; display:flex; justify-content:flex-end; gap:0.75rem;">
-          <a href="{{ route('admin.raw-pages.index') }}" class="btn btn-secondary">Cancel</a>
-          <button type="submit" class="btn btn-primary">{{ $mode === 'create' ? 'Create HTML File' : 'Save Changes to Disk' }}</button>
+        <div class="d-flex flex-wrap justify-content-end gap-2 mt-3">
+          <a href="{{ route('admin.raw-pages.index') }}" class="btn btn-outline-secondary">Cancel</a>
+          <button type="submit" class="btn btn-cms-primary">{{ $mode === 'create' ? 'Create HTML File' : 'Save Changes to Disk' }}</button>
         </div>
       </div>
     </div>
@@ -123,13 +95,10 @@
       autoCloseTags: true,
       indentUnit: 2,
       tabSize: 2,
-      lineWrapping: true,
-      extraKeys: { 'Ctrl-Space': 'autocomplete' }
+      lineWrapping: true
     });
 
-    document.getElementById('raw-page-form')?.addEventListener('submit', () => {
-      editor.save();
-    });
+    document.getElementById('raw-page-form')?.addEventListener('submit', () => editor.save());
 
     document.getElementById('btn-format-html')?.addEventListener('click', () => {
       if (window.html_beautify) {
@@ -137,7 +106,6 @@
       }
     });
 
-    // Auto-slugify from title on create mode
     @if($mode === 'create')
       const titleInput = document.getElementById('title');
       const slugInput = document.getElementById('slug');
