@@ -13,7 +13,7 @@
   <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-4">
     <div>
       <h1 class="h3 fw-bold mb-1">{{ $mode === 'create' ? 'Create Raw HTML Page' : 'Edit: '.$page['file_name'] }}</h1>
-      <p class="text-secondary small mb-0">Direct filesystem editor for <code>public/raw-pages/</code> (HTML, CSS &amp; JS syntax support).</p>
+      <p class="text-secondary small mb-0">Direct filesystem editor for <code>resources/views/raw-pages/</code> (HTML, CSS &amp; JS syntax support).</p>
     </div>
     <div class="d-flex flex-wrap gap-2">
       @if($mode === 'edit')

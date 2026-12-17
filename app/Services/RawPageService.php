@@ -23,7 +23,7 @@ class RawPageService
 
     public function directory(): string
     {
-        $dir = public_path('raw-pages');
+        $dir = resource_path('views/raw-pages');
         if (! File::exists($dir)) {
             File::makeDirectory($dir, 0755, true);
         }
@@ -99,7 +99,7 @@ class RawPageService
         $fileName = basename($slug).'.html';
         $fullPath = $dir.DIRECTORY_SEPARATOR.$fileName;
 
-        // Ensure path stays strictly inside public/raw-pages
+        // Ensure path stays strictly inside resources/views/raw-pages
         if (dirname($fullPath) !== $dir) {
             throw new RuntimeException('Invalid file path.');
         }

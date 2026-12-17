@@ -7,7 +7,7 @@
   <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-4">
     <div>
       <h1 class="h3 fw-bold mb-1">Raw HTML Pages</h1>
-      <p class="text-secondary small mb-0">Physical HTML files stored in <code>public/raw-pages/</code> — no database storage for HTML content.</p>
+      <p class="text-secondary small mb-0">Physical HTML files stored in <code>resources/views/raw-pages/</code> — no database storage for HTML content.</p>
     </div>
     <a href="{{ route('admin.raw-pages.create') }}" class="btn btn-cms-primary">+ Create New Page</a>
   </div>
@@ -27,7 +27,7 @@
     @if($pages->count() === 0)
       <div class="card-body text-center py-5">
         <h3 class="h5 fw-bold mb-1">No Raw HTML Pages Found</h3>
-        <p class="text-secondary small mb-3">Create your first physical HTML page inside <code>public/raw-pages/</code>.</p>
+        <p class="text-secondary small mb-3">Create your first physical HTML page inside <code>resources/views/raw-pages/</code>.</p>
         <a href="{{ route('admin.raw-pages.create') }}" class="btn btn-cms-primary btn-sm">+ Create New Page</a>
       </div>
     @else
