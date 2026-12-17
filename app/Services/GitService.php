@@ -13,6 +13,15 @@ class GitService
             : null;
         $home = $home ?: (getenv('HOME') ?: '/Users/' . get_current_user());
 
+        $argsPrefix = ['/usr/bin/git'];
+        $token = (string) env('GIT_TOKEN', '');
+        if ($token !== '') {
+            $username = (string) env('GIT_USERNAME', 'x-access-token');
+            $basic = base64_encode($username . ':' . $token);
+            $argsPrefix[] = '-c';
+            $argsPrefix[] = 'http.extraHeader=Authorization: Basic ' . $basic;
+        }
+
         return Process::path(base_path())
             ->timeout($timeout)
             ->env([
@@ -20,7 +29,7 @@ class GitService
                 'PATH' => '/usr/bin:/bin:/usr/local/bin:/opt/homebrew/bin',
                 'GIT_TERMINAL_PROMPT' => '0',
             ])
-            ->run(array_merge(['/usr/bin/git'], $args));
+            ->run(array_merge($argsPrefix, $args));
     }
 
     /**
