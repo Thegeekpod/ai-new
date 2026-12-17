@@ -35,4 +35,9 @@ return [
         ],
     ],
 
+    'git' => [
+        'token' => env('GIT_TOKEN'),
+        'username' => env('GIT_USERNAME', 'x-access-token'),
+    ],
+
 ];

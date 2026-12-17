@@ -13,10 +13,17 @@ class GitService
             : null;
         $home = $home ?: (getenv('HOME') ?: '/Users/' . get_current_user());
 
-        $argsPrefix = ['/usr/bin/git'];
-        $token = (string) env('GIT_TOKEN', '');
+        $authorName = auth()->user()?->name ?: config('app.name', 'AI Consultant CMS');
+        $authorEmail = auth()->user()?->email ?: 'admin@ai-consultant.agency';
+
+        $argsPrefix = [
+            '/usr/bin/git',
+            '-c', 'user.name=' . $authorName,
+            '-c', 'user.email=' . $authorEmail,
+        ];
+        $token = (string) config('services.git.token', '');
         if ($token !== '') {
-            $username = (string) env('GIT_USERNAME', 'x-access-token');
+            $username = (string) config('services.git.username', 'x-access-token');
             $basic = base64_encode($username . ':' . $token);
             $argsPrefix[] = '-c';
             $argsPrefix[] = 'http.extraHeader=Authorization: Basic ' . $basic;
