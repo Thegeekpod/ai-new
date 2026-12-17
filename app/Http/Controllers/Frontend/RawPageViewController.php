@@ -62,7 +62,7 @@ class RawPageViewController extends Controller
         $rawBodyHtml = $rawHtml;
 
         if (preg_match('/<head\b[^>]*>(.*?)<\/head>/is', $rawHtml, $headMatch)) {
-            if (preg_match_all('/<(?:style|link)\b[^>]*>.*?(?:<\/style>)?/is', $headMatch[1], $assetMatches)) {
+            if (preg_match_all('/<style\b[^>]*>.*?<\/style>|<link\b[^>]*>/is', $headMatch[1], $assetMatches)) {
                 $rawHeadAssets = implode("\n", $assetMatches[0]);
             }
         }
