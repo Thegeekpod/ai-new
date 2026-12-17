@@ -1,1161 +1,1013 @@
-<!DOCTYPE html>
-<html lang="en">
+<style>
+/* ABOUT PAGE */
+.abt-hero {
+    position: relative;
+    overflow: hidden;
+    padding: clamp(5rem, 9vw, 8rem) 0;
+    background:
+        radial-gradient(circle at 85% 25%, rgba(139,92,246,.12), transparent 30%),
+        radial-gradient(circle at 10% 90%, rgba(6,182,212,.08), transparent 28%),
+        #fff;
+}
 
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description"
-    content="Discover AI Consultant — an AI consulting and development agency helping businesses transform through intelligent automation, AI agents and custom AI solutions." />
-  <title>About Us | AI Consultant</title>
+.abt-hero-grid {
+    display: grid;
+    grid-template-columns: 1.05fr .95fr;
+    align-items: center;
+    gap: 4rem;
+}
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
-    rel="stylesheet">
+.abt-hero-content { max-width: 680px; }
 
-  <style>
-    :root {
-      --primary: #6558E8;
-      --violet: #8B5CF6;
-      --cyan: #06B6D4;
-      --dark: #17172B;
-      --text: #55566B;
-      --muted: #77788B;
-      --bg: #FFFFFF;
-      --soft: #F8F8FF;
-      --border: #EAEAF3;
-      --gradient: linear-gradient(110deg, #6558E8, #8B5CF6, #06B6D4);
-      --shadow: 0 20px 60px rgba(83, 73, 180, .09);
-    }
-    
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    
-    html { scroll-behavior: smooth; }
-    
-    body {
-      font-family: 'DM Sans', sans-serif;
-      color: var(--dark);
-      background: var(--bg);
-      overflow-x: hidden;
-    }
-    
-    a { text-decoration: none; color: inherit; }
-    
-    .container {
-      width: min(1180px, calc(100% - 48px));
-      margin: auto;
-    }
-    
-    .section { padding: 110px 0; }
-    
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 9px;
-      color: var(--primary);
-      background: #F0EEFF;
-      padding: 8px 14px;
-      border-radius: 50px;
-      font-size: 11px;
-      font-weight: 800;
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
-    }
-    
-    .eyebrow::before {
-      content: "";
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: var(--primary);
-    }
-    
-    .section-heading {
-      max-width: 720px;
-      margin-bottom: 55px;
-    }
-    
-    .section-heading h2 {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: clamp(32px, 4vw, 49px);
-      line-height: 1.17;
-      letter-spacing: -2px;
-      margin: 20px 0;
-      font-weight: 800;
-    }
-    
-    .section-heading p {
-      color: var(--text);
-      font-size: 16px;
-      line-height: 1.9;
-      max-width: 620px;
-    }
-    
-    .gradient-text {
-      background: var(--gradient);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-    }
-    
-    /* HERO */
-    
-    .about-hero {
-      position: relative;
-      padding: 105px 0 115px;
-      background:
-        radial-gradient(circle at 80% 30%, rgba(139,92,246,.10), transparent 32%),
-        radial-gradient(circle at 5% 90%, rgba(6,182,212,.08), transparent 28%),
-        #FBFAFF;
-      overflow: hidden;
-    }
-    
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.05fr .95fr;
-      align-items: center;
-      gap: 65px;
-    }
-    
-    .hero-content h1 {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: clamp(42px, 5.2vw, 67px);
-      line-height: 1.1;
-      letter-spacing: -3px;
-      margin: 25px 0;
-      font-weight: 800;
-    }
-    
-    .hero-content > p {
-      color: var(--text);
-      font-size: 17px;
-      line-height: 1.9;
-      max-width: 560px;
-    }
-    
-    .hero-actions {
-      display: flex;
-      gap: 15px;
-      flex-wrap: wrap;
-      margin-top: 35px;
-    }
-    
-    .btn {
-      display: inline-flex;
-      justify-content: center;
-      align-items: center;
-      padding: 15px 25px;
-      border-radius: 10px;
-      font-size: 14px;
-      font-weight: 700;
-      transition: .3s ease;
-    }
-    
-    .btn-primary {
-      color: white;
-      background: var(--gradient);
-      box-shadow: 0 10px 25px rgba(101,88,232,.22);
-    }
-    
-    .btn-primary:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 15px 30px rgba(101,88,232,.3);
-    }
-    
-    .btn-outline {
-      border: 1px solid var(--border);
-      background: white;
-    }
-    
-    .btn-outline:hover {
-      border-color: var(--primary);
-      color: var(--primary);
-      transform: translateY(-3px);
-    }
-    
-    /* HERO VISUAL */
-    
-    .hero-visual {
-      position: relative;
-      min-height: 450px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-    
-    .visual-glow {
-      position: absolute;
-      width: 340px;
-      height: 340px;
-      background: radial-gradient(circle, rgba(139,92,246,.20), transparent 70%);
-      filter: blur(15px);
-    }
-    
-    .orbit {
-      position: absolute;
-      border: 1px solid rgba(101,88,232,.18);
-      border-radius: 50%;
-      animation: rotate 24s linear infinite;
-    }
-    
-    .orbit.one { width: 370px; height: 370px; }
-    .orbit.two {
-      width: 280px;
-      height: 280px;
-      animation-direction: reverse;
-      border-style: dashed;
-    }
-    
-    .orbit.three {
-      width: 450px;
-      height: 450px;
-      border-color: rgba(6,182,212,.15);
-    }
-    
-    @keyframes rotate {
-      to { transform: rotate(360deg); }
-    }
-    
-    .ai-core {
-      width: 145px;
-      height: 145px;
-      border-radius: 38px;
-      background: var(--gradient);
-      box-shadow: 0 25px 70px rgba(101,88,232,.3);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: white;
-      font-size: 39px;
-      font-weight: 800;
-      transform: rotate(-8deg);
-      z-index: 2;
-      animation: float 5s ease-in-out infinite;
-    }
-    
-    @keyframes float {
-      50% { transform: translateY(-15px) rotate(3deg); }
-    }
-    
-    .float-card {
-      position: absolute;
-      z-index: 3;
-      background: rgba(255,255,255,.95);
-      border: 1px solid var(--border);
-      padding: 15px 18px;
-      border-radius: 14px;
-      box-shadow: var(--shadow);
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      animation: float 5s ease-in-out infinite;
-    }
-    
-    .float-card strong { display: block; font-size: 13px; }
-    .float-card small { color: var(--muted); font-size: 11px; }
-    .float-icon {
-      width: 37px;
-      height: 37px;
-      display: grid;
-      place-items: center;
-      border-radius: 10px;
-      background: #F0EEFF;
-      color: var(--primary);
-      font-size: 18px;
-    }
-    
-    .fc-one { top: 55px; left: 0; }
-    .fc-two { right: -5px; top: 140px; animation-delay: 1s; }
-    .fc-three { bottom: 45px; left: 25px; animation-delay: 2s; }
-    
-    /* WHO WE ARE */
-    
-    .who-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 80px;
-      align-items: center;
-    }
-    
-    .who-content h2 {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: clamp(34px, 4vw, 48px);
-      line-height: 1.2;
-      letter-spacing: -2px;
-      margin: 22px 0;
-    }
-    
-    .who-content p {
-      color: var(--text);
-      line-height: 1.95;
-      margin-bottom: 17px;
-      font-size: 15px;
-    }
-    
-    .intelligence-card {
-      padding: 35px;
-      border: 1px solid var(--border);
-      border-radius: 24px;
-      background: linear-gradient(145deg, #FAF9FF, #F4FBFF);
-      box-shadow: var(--shadow);
-    }
-    
-    .flow-item {
-      background: white;
-      padding: 19px;
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      display: flex;
-      align-items: center;
-      gap: 15px;
-      margin-bottom: 13px;
-    }
-    
-    .flow-item:last-child { margin-bottom: 0; }
-    
-    .flow-number {
-      width: 43px;
-      height: 43px;
-      display: grid;
-      place-items: center;
-      background: #F0EEFF;
-      color: var(--primary);
-      border-radius: 12px;
-      font-weight: 800;
-    }
-    
-    .flow-item strong { font-size: 14px; display: block; }
-    .flow-item small { color: var(--muted); font-size: 12px; }
-    
-    .flow-arrow {
-      text-align: center;
-      color: var(--primary);
-      padding: 3px;
-      font-size: 20px;
-    }
-    
-    /* MISSION */
-    
-    .mission-section { background: var(--soft); }
-    
-    .mission-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 25px;
-    }
-    
-    .mission-card {
-      background: white;
-      border: 1px solid var(--border);
-      padding: 40px;
-      border-radius: 22px;
-      transition: .35s ease;
-      position: relative;
-      overflow: hidden;
-    }
-    
-    .mission-card:hover {
-      transform: translateY(-8px);
-      box-shadow: var(--shadow);
-      border-color: #DCD7FF;
-    }
-    
-    .mission-icon {
-      width: 65px;
-      height: 65px;
-      display: grid;
-      place-items: center;
-      font-size: 27px;
-      border-radius: 18px;
-      color: white;
-      background: var(--gradient);
-      margin-bottom: 27px;
-    }
-    
-    .mission-card h3 {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: 25px;
-      margin-bottom: 15px;
-    }
-    
-    .mission-card p {
-      color: var(--text);
-      line-height: 1.9;
-      font-size: 14px;
-    }
-    
-    /* DIFFERENTIATORS */
-    
-    .features-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 22px;
-    }
-    
-    .feature-card {
-      padding: 30px;
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      transition: .3s ease;
-      background: white;
-    }
-    
-    .feature-card:hover {
-      transform: translateY(-7px);
-      box-shadow: var(--shadow);
-      border-color: #DAD5FF;
-    }
-    
-    .feature-icon {
-      width: 52px;
-      height: 52px;
-      display: grid;
-      place-items: center;
-      border-radius: 14px;
-      background: #F0EEFF;
-      color: var(--primary);
-      font-size: 23px;
-      margin-bottom: 22px;
-    }
-    
-    .feature-card h3 { font-size: 17px; margin-bottom: 12px; }
-    
-    .feature-card p {
-      font-size: 13px;
-      line-height: 1.8;
-      color: var(--text);
-    }
-    
-    /* EXPERTISE */
-    
-    .expertise-section { background: #FBFAFF; }
-    
-    .expertise-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
-    }
-    
-    .expertise-card {
-      min-height: 230px;
-      padding: 30px;
-      background: white;
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      transition: .3s ease;
-      position: relative;
-      overflow: hidden;
-    }
-    
-    .expertise-card::after {
-      content: "";
-      position: absolute;
-      height: 3px;
-      width: 0;
-      bottom: 0;
-      left: 0;
-      background: var(--gradient);
-      transition: .4s ease;
-    }
-    
-    .expertise-card:hover::after { width: 100%; }
-    
-    .expertise-card:hover {
-      transform: translateY(-5px);
-      box-shadow: var(--shadow);
-    }
-    
-    .expertise-card span {
-      font-size: 12px;
-      font-weight: 800;
-      color: var(--primary);
-    }
-    
-    .expertise-card h3 {
-      font-size: 19px;
-      margin: 22px 0 12px;
-    }
-    
-    .expertise-card p {
-      color: var(--text);
-      font-size: 13px;
-      line-height: 1.8;
-    }
-    
-    /* TECHNOLOGY */
-    
-    .technology-section {
-      background: linear-gradient(120deg, #F8F7FF, #F4FBFF);
-    }
-    
-    .tech-wrap {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 13px;
-      justify-content: center;
-      max-width: 950px;
-      margin: auto;
-    }
-    
-    .tech-pill {
-      background: white;
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 15px 22px;
-      font-size: 14px;
-      font-weight: 700;
-      color: #45445E;
-      box-shadow: 0 5px 15px rgba(0,0,0,.025);
-      transition: .3s ease;
-    }
-    
-    .tech-pill:hover {
-      transform: translateY(-5px);
-      color: var(--primary);
-      border-color: var(--primary);
-      box-shadow: var(--shadow);
-    }
-    
-    /* PHILOSOPHY */
-    
-    .philosophy-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 30px;
-    }
-    
-    .philosophy-card { padding: 20px 0; }
-    
-    .philosophy-number {
-      font-size: 50px;
-      font-weight: 800;
-      color: #E5E1FF;
-      font-family: 'Plus Jakarta Sans', sans-serif;
-    }
-    
-    .philosophy-card h3 {
-      font-size: 21px;
-      margin: 12px 0;
-    }
-    
-    .philosophy-card p {
-      color: var(--text);
-      line-height: 1.85;
-      font-size: 14px;
-    }
-    
-    /* PROCESS */
-    
-    .process-section { background: var(--soft); }
-    
-    .process-grid {
-      display: grid;
-      grid-template-columns: repeat(5, 1fr);
-      gap: 16px;
-      position: relative;
-    }
-    
-    .process-card {
-      background: white;
-      border: 1px solid var(--border);
-      border-radius: 17px;
-      padding: 25px 19px;
-      position: relative;
-      z-index: 1;
-      transition: .3s ease;
-    }
-    
-    .process-card:hover {
-      transform: translateY(-8px);
-      box-shadow: var(--shadow);
-    }
-    
-    .process-card span {
-      font-size: 28px;
-      font-weight: 800;
-      color: #D8D3FF;
-    }
-    
-    .process-card h3 { font-size: 17px; margin: 18px 0 10px; }
-    
-    .process-card p {
-      color: var(--text);
-      font-size: 12px;
-      line-height: 1.8;
-    }
-    
-    /* INDUSTRIES */
-    
-    .industry-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 17px;
-    }
-    
-    .industry-card {
-      display: flex;
-      align-items: center;
-      gap: 17px;
-      border: 1px solid var(--border);
-      border-radius: 15px;
-      padding: 23px;
-      transition: .3s ease;
-    }
-    
-    .industry-card:hover {
-      border-color: var(--primary);
-      transform: translateX(5px);
-      box-shadow: var(--shadow);
-    }
-    
-    .industry-icon {
-      width: 48px;
-      height: 48px;
-      display: grid;
-      place-items: center;
-      background: #F0EEFF;
-      border-radius: 13px;
-      font-size: 22px;
-    }
-    
-    .industry-card strong { font-size: 15px; }
-    
-    /* COMMITMENT */
-    
-    .commitment {
-      position: relative;
-      padding: 80px 0;
-      overflow: hidden;
-      background: linear-gradient(115deg, #6558E8, #8B5CF6 55%, #06B6D4);
-      color: white;
-    }
-    
-    .commitment::before,
-    .commitment::after {
-      content: "";
-      position: absolute;
-      border: 1px solid rgba(255,255,255,.18);
-      border-radius: 50%;
-      width: 400px;
-      height: 400px;
-    }
-    
-    .commitment::before { top: -250px; right: 5%; }
-    .commitment::after { bottom: -300px; left: 5%; }
-    
-    .commitment-content {
-      position: relative;
-      z-index: 1;
-      text-align: center;
-      max-width: 780px;
-      margin: auto;
-    }
-    
-    .commitment h2 {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: clamp(34px, 4vw, 48px);
-      letter-spacing: -1.5px;
-      margin-bottom: 20px;
-    }
-    
-    .commitment p {
-      color: rgba(255,255,255,.88);
-      line-height: 1.9;
-      font-size: 15px;
-    }
-    
-    .commitment-points {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 25px;
-      margin-top: 35px;
-      font-size: 13px;
-      font-weight: 700;
-    }
-    
-    /* CTA */
-    
-    .final-cta { padding: 100px 0; }
-    
-    .cta-box {
-      background: #F8F7FF;
-      border: 1px solid #EAE7FF;
-      border-radius: 25px;
-      padding: 75px 30px;
-      text-align: center;
-      position: relative;
-      overflow: hidden;
-    }
-    
-    .cta-box h2 {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: clamp(34px, 4vw, 48px);
-      letter-spacing: -2px;
-      margin-bottom: 18px;
-    }
-    
-    .cta-box p {
-      max-width: 600px;
-      margin: auto;
-      color: var(--text);
-      line-height: 1.9;
-      font-size: 15px;
-    }
-    
-    .cta-box .hero-actions { justify-content: center; }
-    
-    /* SCROLL REVEAL */
-    
-    .reveal {
-      opacity: 0;
-      transform: translateY(35px);
-      transition: opacity .8s ease, transform .8s ease;
-    }
-    
-    .reveal.active {
-      opacity: 1;
-      transform: translateY(0);
-    }
-    
-    @media (max-width: 900px) {
-      .hero-grid, .who-grid { grid-template-columns: 1fr; }
-      .hero-visual { min-height: 420px; }
-      .features-grid, .expertise-grid, .industry-grid { grid-template-columns: repeat(2, 1fr); }
-      .process-grid { grid-template-columns: repeat(3, 1fr); }
-      .philosophy-grid { grid-template-columns: 1fr 1fr; }
-      .section { padding: 80px 0; }
-    }
-    
-    @media (max-width: 600px) {
-      .container { width: calc(100% - 34px); }
-      .about-hero { padding: 75px 0 60px; }
-      .hero-content h1 { letter-spacing: -2px; }
-      .hero-visual { min-height: 350px; transform: scale(.85); }
-      .orbit.one { width: 300px; height: 300px; }
-      .orbit.two { width: 230px; height: 230px; }
-      .orbit.three { width: 350px; height: 350px; }
-      .fc-one { left: -12px; top: 25px; }
-      .fc-two { right: -20px; top: 110px; }
-      .fc-three { left: -8px; bottom: 10px; }
-      .mission-grid, .features-grid, .expertise-grid,
-      .industry-grid, .philosophy-grid { grid-template-columns: 1fr; }
-      .process-grid { grid-template-columns: 1fr; }
-      .mission-card { padding: 28px; }
-      .section-heading h2 { letter-spacing: -1.5px; }
-      .section { padding: 70px 0; }
-      .commitment { padding: 65px 0; }
-      .cta-box { padding: 55px 20px; }
-      .hero-actions { gap: 10px; }
-      .btn { padding: 14px 17px; }
-    }
-    
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after {
-        animation-duration: .01ms !important;
-        transition-duration: .01ms !important;
-        scroll-behavior: auto !important;
-      }
-      .reveal { opacity: 1; transform: none; }
-    }
-  </style>
-</head>
+.abt-hero h1 {
+    font-family: var(--font-heading);
+    font-size: clamp(2.8rem, 5.5vw, 5rem);
+    line-height: 1.08;
+    letter-spacing: -.065em;
+    font-weight: 700;
+    margin: 1.5rem 0;
+    color: #101828;
+}
 
-<body>
+.abt-hero-description {
+    max-width: 590px;
+    color: #667085;
+    font-size: 1.08rem;
+    line-height: 1.9;
+}
 
-  <!-- Keep your existing global header here -->
+.abt-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 2rem;
+}
 
-  <main>
+.abt-visual {
+    position: relative;
+    min-height: 470px;
+    display: grid;
+    place-items: center;
+}
 
-    <!-- HERO -->
-    <section class="about-hero">
-      <div class="container hero-grid">
-        <div class="hero-content reveal">
-          <span class="eyebrow">About AI Consultant</span>
-          <h1>Building a Smarter Future with <span class="gradient-text">Artificial Intelligence.</span></h1>
-          <p>
-            We help businesses turn complex AI possibilities into practical solutions.
-            From intelligent automation to custom AI-powered applications, we make
-            advanced technology work for real business needs.
-          </p>
-          <div class="hero-actions">
-            <a href="#expertise" class="btn btn-primary">Explore Our Expertise →</a>
-            <a href="/contact" class="btn btn-outline">Let's Talk</a>
-          </div>
+.abt-visual-glow {
+    position: absolute;
+    width: 340px;
+    height: 340px;
+    background: radial-gradient(circle, rgba(139,92,246,.23), transparent 70%);
+    filter: blur(20px);
+}
+
+.abt-orbit {
+    position: absolute;
+    border: 1px solid rgba(101,88,232,.2);
+    border-radius: 50%;
+    animation: abtRotate 25s linear infinite;
+}
+
+.abt-orbit-1 { width: 300px; height: 300px; }
+.abt-orbit-2 {
+    width: 400px;
+    height: 400px;
+    border-style: dashed;
+    animation-direction: reverse;
+}
+.abt-orbit-3 {
+    width: 460px;
+    height: 460px;
+    border-color: rgba(6,182,212,.16);
+}
+
+.abt-core {
+    width: 145px;
+    height: 145px;
+    border-radius: 38px;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(135deg,#6558E8,#8B5CF6,#06B6D4);
+    box-shadow: 0 25px 65px rgba(101,88,232,.28);
+    color: white;
+    font-size: 2.5rem;
+    font-weight: 800;
+    transform: rotate(-8deg);
+    animation: abtFloat 5s ease-in-out infinite;
+    z-index: 2;
+}
+
+.abt-floating-card {
+    position: absolute;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    gap: .8rem;
+    padding: 1rem 1.2rem;
+    border: 1px solid #E5E7EB;
+    border-radius: 15px;
+    background: rgba(255,255,255,.95);
+    box-shadow: var(--shadow-card);
+    animation: abtFloat 5s ease-in-out infinite;
+}
+
+.abt-floating-card strong {
+    display: block;
+    font-size: .82rem;
+    color: #101828;
+}
+
+.abt-floating-card small {
+    color: #667085;
+    font-size: .7rem;
+}
+
+.abt-floating-icon {
+    width: 38px;
+    height: 38px;
+    display: grid;
+    place-items: center;
+    border-radius: 11px;
+    color: #6558E8;
+    background: #F0EEFF;
+    font-size: 1.1rem;
+}
+
+.abt-floating-1 { top: 55px; left: 0; }
+.abt-floating-2 { right: 0; top: 160px; animation-delay: 1s; }
+.abt-floating-3 { left: 15px; bottom: 45px; animation-delay: 2s; }
+
+@keyframes abtRotate { to { transform: rotate(360deg); } }
+@keyframes abtFloat {
+    50% { transform: translateY(-12px) rotate(0deg); }
+}
+
+/* COMMON ABOUT STYLES */
+.abt-section-heading {
+    max-width: 760px;
+    margin-bottom: 3.5rem;
+}
+
+.abt-section-heading h2 {
+    font-family: var(--font-heading);
+    font-size: clamp(2.1rem, 4.2vw, 3.5rem);
+    line-height: 1.15;
+    letter-spacing: -.045em;
+    margin: 1.2rem 0;
+    color: #101828;
+}
+
+.abt-section-heading p {
+    max-width: 650px;
+    color: #667085;
+    font-size: 1.05rem;
+    line-height: 1.85;
+}
+
+.abt-gradient {
+    background: linear-gradient(110deg,#6558E8,#8B5CF6,#06B6D4);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+/* WHO WE ARE */
+.abt-who-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: center;
+}
+
+.abt-who-content h2 {
+    font-family: var(--font-heading);
+    font-size: clamp(2rem,4vw,3.2rem);
+    line-height: 1.2;
+    letter-spacing: -.045em;
+    margin: 1.3rem 0;
+}
+
+.abt-who-content p {
+    color: #667085;
+    font-size: .98rem;
+    line-height: 1.95;
+    margin-bottom: 1rem;
+}
+
+.abt-flow-panel {
+    padding: 2rem;
+    border: 1px solid #E5E7EB;
+    border-radius: var(--radius-lg);
+    background: linear-gradient(145deg,#FAF9FF,#F4FBFF);
+}
+
+.abt-flow-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.2rem;
+    background: white;
+    border: 1px solid #E5E7EB;
+    border-radius: var(--radius-md);
+}
+
+.abt-flow-number {
+    flex-shrink: 0;
+    width: 45px;
+    height: 45px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    background: #F0EEFF;
+    color: #6558E8;
+    font-weight: 800;
+}
+
+.abt-flow-item strong {
+    display: block;
+    color: #101828;
+    font-size: .95rem;
+}
+
+.abt-flow-item small {
+    color: #667085;
+    font-size: .8rem;
+}
+
+.abt-flow-arrow {
+    text-align: center;
+    padding: .5rem;
+    color: #6558E8;
+}
+
+/* MISSION VISION */
+.abt-purpose-grid {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 1.5rem;
+}
+
+.abt-purpose-card {
+    padding: 2.5rem;
+    background: white;
+    border: 1px solid #E5E7EB;
+    border-radius: var(--radius-lg);
+    transition: .35s ease;
+}
+
+.abt-purpose-card:hover {
+    transform: translateY(-7px);
+    box-shadow: var(--shadow-card);
+    border-color: #D8D1FF;
+}
+
+.abt-purpose-icon {
+    width: 62px;
+    height: 62px;
+    display: grid;
+    place-items: center;
+    border-radius: 17px;
+    background: linear-gradient(135deg,#6558E8,#8B5CF6,#06B6D4);
+    color: white;
+    font-size: 1.6rem;
+    margin-bottom: 1.8rem;
+}
+
+.abt-purpose-card h3 {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.abt-purpose-card p {
+    color: #667085;
+    font-size: .95rem;
+    line-height: 1.9;
+}
+
+/* DIFFERENT */
+.abt-feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    gap: 1.25rem;
+}
+
+.abt-feature-card {
+    padding: 2rem;
+    background: white;
+    border: 1px solid #E5E7EB;
+    border-radius: var(--radius-lg);
+    transition: .3s ease;
+}
+
+.abt-feature-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-card);
+    border-color: #D8D1FF;
+}
+
+.abt-feature-icon {
+    width: 52px;
+    height: 52px;
+    display: grid;
+    place-items: center;
+    border-radius: 14px;
+    color: #6558E8;
+    background: #F0EEFF;
+    font-size: 1.4rem;
+    margin-bottom: 1.5rem;
+}
+
+.abt-feature-card h3 {
+    font-family: var(--font-heading);
+    font-size: 1.1rem;
+    margin-bottom: .75rem;
+}
+
+.abt-feature-card p {
+    color: #667085;
+    font-size: .9rem;
+    line-height: 1.8;
+}
+
+/* EXPERTISE */
+.abt-expertise-grid {
+    display: grid;
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    gap: 1.2rem;
+}
+
+.abt-expertise-card {
+    position: relative;
+    min-height: 235px;
+    padding: 2rem;
+    overflow: hidden;
+    border: 1px solid #E5E7EB;
+    border-radius: var(--radius-lg);
+    background: white;
+    transition: .3s ease;
+}
+
+.abt-expertise-card::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 3px;
+    background: linear-gradient(90deg,#6558E8,#8B5CF6,#06B6D4);
+    transition: .4s ease;
+}
+
+.abt-expertise-card:hover::after { width: 100%; }
+
+.abt-expertise-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-card);
+}
+
+.abt-expertise-number {
+    color: #6558E8;
+    font-size: .75rem;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+}
+
+.abt-expertise-card h3 {
+    font-family: var(--font-heading);
+    font-size: 1.2rem;
+    margin: 1.5rem 0 .8rem;
+}
+
+.abt-expertise-card p {
+    color: #667085;
+    font-size: .9rem;
+    line-height: 1.8;
+}
+
+/* TECHNOLOGY */
+.abt-tech-section {
+    background: linear-gradient(120deg,#F8F7FF,#F4FBFF);
+}
+
+.abt-tech-wrap {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: .9rem;
+    max-width: 950px;
+    margin-inline: auto;
+}
+
+.abt-tech-pill {
+    padding: .95rem 1.4rem;
+    border: 1px solid #E5E7EB;
+    border-radius: 12px;
+    background: white;
+    color: #344054;
+    font-size: .9rem;
+    font-weight: 700;
+    transition: .3s ease;
+}
+
+.abt-tech-pill:hover {
+    color: #6558E8;
+    border-color: #6558E8;
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-card);
+}
+
+/* PHILOSOPHY */
+.abt-philosophy-grid {
+    display: grid;
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    gap: 2rem;
+}
+
+.abt-philosophy-number {
+    font-family: var(--font-heading);
+    font-size: 3.5rem;
+    font-weight: 800;
+    color: #E4E0FF;
+}
+
+.abt-philosophy-card h3 {
+    font-family: var(--font-heading);
+    font-size: 1.25rem;
+    margin: 1rem 0;
+}
+
+.abt-philosophy-card p {
+    color: #667085;
+    font-size: .93rem;
+    line-height: 1.85;
+}
+
+/* PROCESS */
+.abt-process-grid {
+    display: grid;
+    grid-template-columns: repeat(5,minmax(0,1fr));
+    gap: 1rem;
+}
+
+.abt-process-card {
+    padding: 1.6rem 1.2rem;
+    background: white;
+    border: 1px solid #E5E7EB;
+    border-radius: var(--radius-md);
+    transition: .3s ease;
+}
+
+.abt-process-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-card);
+}
+
+.abt-process-number {
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    font-weight: 800;
+    color: #D8D3FF;
+}
+
+.abt-process-card h3 {
+    font-size: 1.05rem;
+    margin: 1rem 0 .7rem;
+}
+
+.abt-process-card p {
+    color: #667085;
+    font-size: .82rem;
+    line-height: 1.8;
+}
+
+/* INDUSTRIES */
+.abt-industry-grid {
+    display: grid;
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    gap: 1rem;
+}
+
+.abt-industry-card {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.4rem;
+    border: 1px solid #E5E7EB;
+    border-radius: var(--radius-md);
+    transition: .3s ease;
+}
+
+.abt-industry-card:hover {
+    border-color: #6558E8;
+    transform: translateX(5px);
+    box-shadow: var(--shadow-card);
+}
+
+.abt-industry-icon {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 13px;
+    background: #F0EEFF;
+    color: #6558E8;
+    font-size: 1.3rem;
+}
+
+.abt-industry-card strong {
+    font-size: .95rem;
+}
+
+/* COMMITMENT */
+.abt-commitment {
+    position: relative;
+    overflow: hidden;
+    padding: clamp(4rem,8vw,7rem) 0;
+    color: white;
+    background: linear-gradient(115deg,#6558E8,#8B5CF6 55%,#06B6D4);
+}
+
+.abt-commitment-content {
+    max-width: 800px;
+    margin-inline: auto;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+.abt-commitment-content h2 {
+    font-family: var(--font-heading);
+    font-size: clamp(2.2rem,4.5vw,3.6rem);
+    line-height: 1.15;
+    letter-spacing: -.04em;
+    margin-bottom: 1.3rem;
+}
+
+.abt-commitment-content p {
+    color: rgba(255,255,255,.88);
+    line-height: 1.9;
+}
+
+.abt-commitment-points {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin-top: 2rem;
+    font-size: .85rem;
+    font-weight: 700;
+}
+
+/* FINAL CTA */
+.abt-cta-box {
+    text-align: center;
+    padding: clamp(3rem,7vw,5.5rem) 1.5rem;
+    background: linear-gradient(130deg,#F8F7FF,#F3FBFF);
+    border: 1px solid #E9E6FF;
+    border-radius: var(--radius-lg);
+}
+
+.abt-cta-box h2 {
+    font-family: var(--font-heading);
+    font-size: clamp(2.1rem,4.2vw,3.4rem);
+    line-height: 1.2;
+    letter-spacing: -.045em;
+    margin: 1.2rem 0;
+}
+
+.abt-cta-box p {
+    max-width: 620px;
+    margin-inline: auto;
+    color: #667085;
+    line-height: 1.85;
+}
+
+.abt-cta-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+/* SCROLL REVEAL */
+.abt-reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity .75s ease, transform .75s ease;
+}
+
+.abt-reveal.abt-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (max-width: 1024px) {
+    .abt-hero-grid, .abt-who-grid { gap: 2.5rem; }
+    .abt-feature-grid, .abt-expertise-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+    .abt-process-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
+}
+
+@media (max-width: 768px) {
+    .abt-hero-grid, .abt-who-grid { grid-template-columns: 1fr; }
+    .abt-visual { min-height: 390px; }
+    .abt-purpose-grid { grid-template-columns: 1fr; }
+    .abt-philosophy-grid { grid-template-columns: 1fr; gap: 1.5rem; }
+    .abt-industry-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+    .abt-process-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+
+@media (max-width: 480px) {
+    .abt-feature-grid, .abt-expertise-grid,
+    .abt-industry-grid, .abt-process-grid { grid-template-columns: 1fr; }
+
+    .abt-visual { min-height: 330px; transform: scale(.85); }
+    .abt-orbit-1 { width: 260px; height: 260px; }
+    .abt-orbit-2 { width: 330px; height: 330px; }
+    .abt-orbit-3 { width: 370px; height: 370px; }
+    .abt-floating-1 { left: -10px; top: 20px; }
+    .abt-floating-2 { right: -12px; top: 110px; }
+    .abt-floating-3 { left: -8px; bottom: 5px; }
+    .abt-purpose-card { padding: 1.7rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .abt-reveal { opacity: 1; transform: none; }
+    .abt-orbit, .abt-core, .abt-floating-card { animation: none; }
+}
+</style>
+
+<!-- ABOUT HERO -->
+<section class="section abt-hero">
+    <div class="container abt-hero-grid">
+        <div class="abt-hero-content abt-reveal">
+            <span class="eyebrow">ABOUT AI CONSULTANT</span>
+            <h1>Building a Smarter Future with <span class="abt-gradient">Artificial Intelligence.</span></h1>
+            <p class="abt-hero-description">
+                We help businesses turn complex AI possibilities into practical solutions.
+                From intelligent automation to custom AI-powered applications, we make
+                advanced technology work for real business needs.
+            </p>
+            <div class="abt-hero-actions">
+                <a href="/services" class="btn btn-primary">Explore Our Expertise <span aria-hidden="true">→</span></a>
+                <a href="/contact" class="btn btn-secondary">Let's Talk</a>
+            </div>
         </div>
 
-        <div class="hero-visual reveal">
-          <div class="visual-glow"></div>
-          <div class="orbit one"></div>
-          <div class="orbit two"></div>
-          <div class="orbit three"></div>
-          <div class="ai-core">AI</div>
+        <div class="abt-visual abt-reveal" aria-label="AI intelligence visualization">
+            <div class="abt-visual-glow"></div>
+            <div class="abt-orbit abt-orbit-1"></div>
+            <div class="abt-orbit abt-orbit-2"></div>
+            <div class="abt-orbit abt-orbit-3"></div>
+            <div class="abt-core">AI</div>
 
-          <div class="float-card fc-one">
-            <div class="float-icon">✦</div>
-            <div><strong>AI Intelligence</strong><small>Smarter decisions</small></div>
-          </div>
-          <div class="float-card fc-two">
-            <div class="float-icon">⌘</div>
-            <div><strong>Automation</strong><small>Work smarter</small></div>
-          </div>
-          <div class="float-card fc-three">
-            <div class="float-icon">↗</div>
-            <div><strong>Innovation</strong><small>Business growth</small></div>
-          </div>
+            <div class="abt-floating-card abt-floating-1">
+                <div class="abt-floating-icon">✦</div>
+                <div><strong>AI Intelligence</strong><small>Smarter decisions</small></div>
+            </div>
+            <div class="abt-floating-card abt-floating-2">
+                <div class="abt-floating-icon">⌘</div>
+                <div><strong>Automation</strong><small>Work smarter</small></div>
+            </div>
+            <div class="abt-floating-card abt-floating-3">
+                <div class="abt-floating-icon">↗</div>
+                <div><strong>Innovation</strong><small>Business growth</small></div>
+            </div>
         </div>
-      </div>
-    </section>
+    </div>
+</section>
 
-    <!-- WHO WE ARE -->
-    <section class="section">
-      <div class="container who-grid">
-        <div class="who-content reveal">
-          <span class="eyebrow">Who We Are</span>
-          <h2>More Than Technology. We Build <span class="gradient-text">Intelligent Business Solutions.</span></h2>
-          <p>
-            AI Consultant is an AI consulting and development agency focused on
-            helping businesses understand, adopt, and implement artificial
-            intelligence effectively.
-          </p>
-          <p>
-            We combine strategic thinking, modern AI technologies, and practical
-            development expertise to create solutions that simplify operations,
-            improve productivity, and unlock new business opportunities.
-          </p>
-          <p>
-            Our approach is simple: understand the business first, identify where
-            AI creates real value, and then build solutions that deliver meaningful results.
-          </p>
-        </div>
-
-        <div class="intelligence-card reveal">
-          <div class="flow-item">
-            <div class="flow-number">01</div>
-            <div><strong>Business Challenges</strong><small>Understand real problems</small></div>
-          </div>
-          <div class="flow-arrow">↓</div>
-          <div class="flow-item">
-            <div class="flow-number">02</div>
-            <div><strong>AI Intelligence</strong><small>Design practical solutions</small></div>
-          </div>
-          <div class="flow-arrow">↓</div>
-          <div class="flow-item">
-            <div class="flow-number">03</div>
-            <div><strong>Business Outcomes</strong><small>Create meaningful value</small></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- MISSION & VISION -->
-    <section class="section mission-section">
-      <div class="container">
-        <div class="section-heading reveal">
-          <span class="eyebrow">Our Purpose</span>
-          <h2>Driven by a Clear Mission. Inspired by a <span class="gradient-text">Bigger Vision.</span></h2>
-          <p>We believe artificial intelligence should make business simpler, smarter, and more efficient.</p>
-        </div>
-
-        <div class="mission-grid">
-          <div class="mission-card reveal">
-            <div class="mission-icon">◎</div>
-            <h3>Our Mission</h3>
+<!-- WHO WE ARE -->
+<section class="section section--white">
+    <div class="container abt-who-grid">
+        <div class="abt-who-content abt-reveal">
+            <span class="eyebrow">WHO WE ARE</span>
+            <h2>More Than Technology. We Build <span class="abt-gradient">Intelligent Business Solutions.</span></h2>
             <p>
-              Make AI practical and accessible. Our mission is to help businesses
-              turn complex technologies into useful solutions that simplify
-              operations, improve productivity, and support better decisions.
+                AI Consultant is an AI consulting and development agency focused on helping
+                businesses understand, adopt, and implement artificial intelligence effectively.
             </p>
-          </div>
-          <div class="mission-card reveal">
-            <div class="mission-icon">✧</div>
-            <h3>Our Vision</h3>
             <p>
-              A future where every business works smarter. We envision a business
-              ecosystem where intelligent technology supports innovation,
-              automates repetitive work, and creates opportunities for growth.
+                We combine strategic thinking, modern AI technologies, and practical development
+                expertise to create solutions that simplify operations, improve productivity,
+                and unlock new business opportunities.
             </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- WHY US -->
-    <section class="section">
-      <div class="container">
-        <div class="section-heading reveal">
-          <span class="eyebrow">Why AI Consultant</span>
-          <h2>AI That Solves Real Problems. <span class="gradient-text">Not Just Creates Hype.</span></h2>
-          <p>Our focus is not simply on using AI. It is on making AI genuinely useful for your business.</p>
-        </div>
-
-        <div class="features-grid">
-          <div class="feature-card reveal">
-            <div class="feature-icon">⌖</div>
-            <h3>Business-First Thinking</h3>
-            <p>We understand your goals and operational challenges before recommending any technology.</p>
-          </div>
-          <div class="feature-card reveal">
-            <div class="feature-icon">✧</div>
-            <h3>Tailored AI Solutions</h3>
-            <p>We design solutions around your specific workflows, requirements, and business objectives.</p>
-          </div>
-          <div class="feature-card reveal">
-            <div class="feature-icon">⚙</div>
-            <h3>End-to-End Execution</h3>
-            <p>From initial strategy and development to deployment and ongoing optimization.</p>
-          </div>
-          <div class="feature-card reveal">
-            <div class="feature-icon">⌘</div>
-            <h3>Modern Technology</h3>
-            <p>We work with modern AI models, automation platforms, APIs, and scalable technologies.</p>
-          </div>
-          <div class="feature-card reveal">
-            <div class="feature-icon">↗</div>
-            <h3>Practical Innovation</h3>
-            <p>We focus on solutions that can be implemented, maintained, and used in everyday operations.</p>
-          </div>
-          <div class="feature-card reveal">
-            <div class="feature-icon">∞</div>
-            <h3>Long-Term Partnership</h3>
-            <p>We believe successful AI adoption requires collaboration and continuous improvement.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- EXPERTISE -->
-    <section class="section expertise-section" id="expertise">
-      <div class="container">
-        <div class="section-heading reveal">
-          <span class="eyebrow">Our Expertise</span>
-          <h2>Where Business Strategy Meets <span class="gradient-text">Artificial Intelligence.</span></h2>
-          <p>From intelligent automation to custom AI development, we help turn ideas into practical solutions.</p>
-        </div>
-
-        <div class="expertise-grid">
-          <div class="expertise-card reveal"><span>01 / STRATEGY</span>
-            <h3>AI Strategy & Consulting</h3>
-            <p>Identify opportunities, evaluate feasibility, and develop an actionable AI adoption roadmap.</p>
-          </div>
-          <div class="expertise-card reveal"><span>02 / AUTOMATION</span>
-            <h3>Intelligent Automation</h3>
-            <p>Automate repetitive business processes and connect tools, systems, and workflows.</p>
-          </div>
-          <div class="expertise-card reveal"><span>03 / AI AGENTS</span>
-            <h3>AI Agents & Chatbots</h3>
-            <p>Build intelligent assistants that understand requests, retrieve information, and support operations.</p>
-          </div>
-          <div class="expertise-card reveal"><span>04 / VOICE</span>
-            <h3>Voice AI Solutions</h3>
-            <p>Develop voice-based AI experiences for customer support, lead qualification, and communication.</p>
-          </div>
-          <div class="expertise-card reveal"><span>05 / DEVELOPMENT</span>
-            <h3>Custom AI Development</h3>
-            <p>Create AI-powered applications, integrations, and tailored business software.</p>
-          </div>
-          <div class="expertise-card reveal"><span>06 / INTELLIGENCE</span>
-            <h3>Data Intelligence & RAG</h3>
-            <p>Turn business knowledge and documents into intelligent, searchable, context-aware systems.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- TECHNOLOGY -->
-    <section class="section technology-section">
-      <div class="container">
-        <div class="section-heading reveal" style="margin-left:auto;margin-right:auto;text-align:center">
-          <span class="eyebrow">Our Technology Ecosystem</span>
-          <h2>Powered by the Technologies <span class="gradient-text">Shaping Tomorrow.</span></h2>
-          <p style="margin:auto">We select the right tools and platforms to create reliable, scalable, and intelligent
-            business solutions.</p>
-        </div>
-
-        <div class="tech-wrap reveal">
-          <span class="tech-pill">OpenAI</span>
-          <span class="tech-pill">Anthropic</span>
-          <span class="tech-pill">Google Gemini</span>
-          <span class="tech-pill">LangChain</span>
-          <span class="tech-pill">n8n</span>
-          <span class="tech-pill">Python</span>
-          <span class="tech-pill">Next.js</span>
-          <span class="tech-pill">Laravel</span>
-          <span class="tech-pill">FastAPI</span>
-          <span class="tech-pill">PostgreSQL</span>
-          <span class="tech-pill">Supabase</span>
-          <span class="tech-pill">Redis</span>
-          <span class="tech-pill">pgvector</span>
-          <span class="tech-pill">AWS</span>
-          <span class="tech-pill">Docker</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- PHILOSOPHY -->
-    <section class="section">
-      <div class="container">
-        <div class="section-heading reveal">
-          <span class="eyebrow">Our Philosophy</span>
-          <h2>Technology Should Make <span class="gradient-text">Business Simpler.</span></h2>
-        </div>
-
-        <div class="philosophy-grid">
-          <div class="philosophy-card reveal">
-            <div class="philosophy-number">01</div>
-            <h3>Understand Before Building</h3>
-            <p>We take time to understand your business, challenges, users, and objectives before choosing a solution.
+            <p>
+                Our approach is simple: understand the business first, identify where AI creates
+                real value, and then build solutions that deliver meaningful results.
             </p>
-          </div>
-          <div class="philosophy-card reveal">
-            <div class="philosophy-number">02</div>
-            <h3>Build With Purpose</h3>
-            <p>We select tools and technologies based on actual requirements, not trends or unnecessary complexity.</p>
-          </div>
-          <div class="philosophy-card reveal">
-            <div class="philosophy-number">03</div>
-            <h3>Improve Continuously</h3>
-            <p>We believe AI solutions should evolve with your business through monitoring, feedback, and optimization.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- PROCESS -->
-    <section class="section process-section">
-      <div class="container">
-        <div class="section-heading reveal">
-          <span class="eyebrow">How We Work</span>
-          <h2>From Business Challenge to <span class="gradient-text">Intelligent Solution.</span></h2>
-          <p>A structured approach that takes your AI journey from the first conversation to continuous improvement.</p>
         </div>
 
-        <div class="process-grid">
-          <div class="process-card reveal"><span>01</span>
-            <h3>Discover</h3>
-            <p>Understand your business, workflows, challenges, and goals.</p>
-          </div>
-          <div class="process-card reveal"><span>02</span>
-            <h3>Strategize</h3>
-            <p>Identify AI opportunities and define the right solution architecture.</p>
-          </div>
-          <div class="process-card reveal"><span>03</span>
-            <h3>Develop</h3>
-            <p>Build, integrate, and test your custom AI solution.</p>
-          </div>
-          <div class="process-card reveal"><span>04</span>
-            <h3>Deploy</h3>
-            <p>Launch the solution and integrate it into your business operations.</p>
-          </div>
-          <div class="process-card reveal"><span>05</span>
-            <h3>Optimize</h3>
-            <p>Monitor performance, improve workflows, and scale when needed.</p>
-          </div>
+        <div class="abt-flow-panel abt-reveal">
+            <div class="abt-flow-item">
+                <div class="abt-flow-number">01</div>
+                <div><strong>Business Challenges</strong><small>Understand real problems</small></div>
+            </div>
+            <div class="abt-flow-arrow">↓</div>
+            <div class="abt-flow-item">
+                <div class="abt-flow-number">02</div>
+                <div><strong>AI Intelligence</strong><small>Design practical solutions</small></div>
+            </div>
+            <div class="abt-flow-arrow">↓</div>
+            <div class="abt-flow-item">
+                <div class="abt-flow-number">03</div>
+                <div><strong>Business Outcomes</strong><small>Create meaningful value</small></div>
+            </div>
         </div>
-      </div>
-    </section>
+    </div>
+</section>
 
-    <!-- INDUSTRIES -->
-    <section class="section">
-      <div class="container">
-        <div class="section-heading reveal">
-          <span class="eyebrow">Who We Work With</span>
-          <h2>Built for Businesses <span class="gradient-text">Ready to Think Ahead.</span></h2>
-          <p>Whether you're a startup exploring AI or an established business modernizing operations, we help identify
-            the right opportunities.</p>
+<!-- MISSION & VISION -->
+<section class="section section--secondary">
+    <div class="container">
+        <div class="abt-section-heading abt-reveal">
+            <span class="eyebrow">OUR PURPOSE</span>
+            <h2>Driven by a Clear Mission. Inspired by a <span class="abt-gradient">Bigger Vision.</span></h2>
+            <p>We believe artificial intelligence should make business simpler, smarter, and more efficient.</p>
         </div>
 
-        <div class="industry-grid">
-          <div class="industry-card reveal">
-            <div class="industry-icon">✚</div><strong>Healthcare</strong>
-          </div>
-          <div class="industry-card reveal">
-            <div class="industry-icon">⌂</div><strong>Real Estate</strong>
-          </div>
-          <div class="industry-card reveal">
-            <div class="industry-icon">◈</div><strong>E-commerce</strong>
-          </div>
-          <div class="industry-card reveal">
-            <div class="industry-icon">▤</div><strong>Education</strong>
-          </div>
-          <div class="industry-card reveal">
-            <div class="industry-icon">⚙</div><strong>Manufacturing</strong>
-          </div>
-          <div class="industry-card reveal">
-            <div class="industry-icon">▧</div><strong>Professional Services</strong>
-          </div>
-        </div>
-      </div>
-    </section>
+        <div class="abt-purpose-grid">
+            <article class="abt-purpose-card abt-reveal">
+                <div class="abt-purpose-icon">◎</div>
+                <h3>Our Mission</h3>
+                <p>
+                    Make AI practical and accessible. Our mission is to help businesses
+                    turn complex technologies into useful solutions that simplify operations,
+                    improve productivity, and support better decisions.
+                </p>
+            </article>
 
-    <!-- COMMITMENT -->
-    <section class="commitment">
-      <div class="container commitment-content reveal">
+            <article class="abt-purpose-card abt-reveal">
+                <div class="abt-purpose-icon">✧</div>
+                <h3>Our Vision</h3>
+                <p>
+                    A future where every business works smarter. We envision a business ecosystem
+                    where intelligent technology supports innovation, automates repetitive work,
+                    and creates opportunities for growth.
+                </p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- WHY AI CONSULTANT -->
+<section class="section section--white">
+    <div class="container">
+        <div class="abt-section-heading abt-reveal">
+            <span class="eyebrow">WHY AI CONSULTANT</span>
+            <h2>AI That Solves Real Problems. <span class="abt-gradient">Not Just Creates Hype.</span></h2>
+            <p>Our focus is not simply on using AI. It is on making AI genuinely useful for your business.</p>
+        </div>
+
+        <div class="abt-feature-grid">
+            <article class="abt-feature-card abt-reveal">
+                <div class="abt-feature-icon">⌖</div>
+                <h3>Business-First Thinking</h3>
+                <p>We understand your goals and operational challenges before recommending any technology.</p>
+            </article>
+            <article class="abt-feature-card abt-reveal">
+                <div class="abt-feature-icon">✧</div>
+                <h3>Tailored AI Solutions</h3>
+                <p>We design solutions around your specific workflows, requirements, and business objectives.</p>
+            </article>
+            <article class="abt-feature-card abt-reveal">
+                <div class="abt-feature-icon">⚙</div>
+                <h3>End-to-End Execution</h3>
+                <p>From initial strategy and development to deployment and ongoing optimization.</p>
+            </article>
+            <article class="abt-feature-card abt-reveal">
+                <div class="abt-feature-icon">⌘</div>
+                <h3>Modern Technology</h3>
+                <p>We work with modern AI models, automation platforms, APIs, and scalable technologies.</p>
+            </article>
+            <article class="abt-feature-card abt-reveal">
+                <div class="abt-feature-icon">↗</div>
+                <h3>Practical Innovation</h3>
+                <p>We focus on solutions that can be implemented, maintained, and used in everyday operations.</p>
+            </article>
+            <article class="abt-feature-card abt-reveal">
+                <div class="abt-feature-icon">∞</div>
+                <h3>Long-Term Partnership</h3>
+                <p>We believe successful AI adoption requires collaboration and continuous improvement.</p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- OUR EXPERTISE -->
+<section class="section section--alternate">
+    <div class="container">
+        <div class="abt-section-heading abt-reveal">
+            <span class="eyebrow">OUR EXPERTISE</span>
+            <h2>Where Business Strategy Meets <span class="abt-gradient">Artificial Intelligence.</span></h2>
+            <p>From intelligent automation to custom AI development, we help turn ideas into practical solutions.</p>
+        </div>
+
+        <div class="abt-expertise-grid">
+            <article class="abt-expertise-card abt-reveal">
+                <span class="abt-expertise-number">01 / STRATEGY</span>
+                <h3>AI Strategy & Consulting</h3>
+                <p>Identify opportunities, evaluate feasibility, and develop an actionable AI adoption roadmap.</p>
+            </article>
+            <article class="abt-expertise-card abt-reveal">
+                <span class="abt-expertise-number">02 / AUTOMATION</span>
+                <h3>Intelligent Automation</h3>
+                <p>Automate repetitive business processes and connect tools, systems, and workflows.</p>
+            </article>
+            <article class="abt-expertise-card abt-reveal">
+                <span class="abt-expertise-number">03 / AI AGENTS</span>
+                <h3>AI Agents & Chatbots</h3>
+                <p>Build intelligent assistants that understand requests, retrieve information, and support operations.</p>
+            </article>
+            <article class="abt-expertise-card abt-reveal">
+                <span class="abt-expertise-number">04 / VOICE AI</span>
+                <h3>Voice AI Solutions</h3>
+                <p>Develop voice-based AI experiences for customer support, lead qualification, and communication.</p>
+            </article>
+            <article class="abt-expertise-card abt-reveal">
+                <span class="abt-expertise-number">05 / DEVELOPMENT</span>
+                <h3>Custom AI Development</h3>
+                <p>Create AI-powered applications, integrations, and tailored business software.</p>
+            </article>
+            <article class="abt-expertise-card abt-reveal">
+                <span class="abt-expertise-number">06 / INTELLIGENCE</span>
+                <h3>Data Intelligence & RAG</h3>
+                <p>Turn business knowledge and documents into intelligent, searchable, context-aware systems.</p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- TECHNOLOGY ECOSYSTEM -->
+<section class="section section--secondary abt-tech-section">
+    <div class="container">
+        <div class="abt-section-heading abt-reveal">
+            <span class="eyebrow">TECHNOLOGY ECOSYSTEM</span>
+            <h2>Powered by the Technologies <span class="abt-gradient">Shaping Tomorrow.</span></h2>
+            <p>We select the right tools and platforms to create reliable, scalable, and intelligent business solutions.</p>
+        </div>
+
+        <div class="abt-tech-wrap abt-reveal">
+            <span class="abt-tech-pill">OpenAI</span>
+            <span class="abt-tech-pill">Anthropic</span>
+            <span class="abt-tech-pill">Google Gemini</span>
+            <span class="abt-tech-pill">LangChain</span>
+            <span class="abt-tech-pill">n8n</span>
+            <span class="abt-tech-pill">Python</span>
+            <span class="abt-tech-pill">Next.js</span>
+            <span class="abt-tech-pill">Laravel</span>
+            <span class="abt-tech-pill">FastAPI</span>
+            <span class="abt-tech-pill">PostgreSQL</span>
+            <span class="abt-tech-pill">Supabase</span>
+            <span class="abt-tech-pill">Redis</span>
+            <span class="abt-tech-pill">pgvector</span>
+            <span class="abt-tech-pill">AWS</span>
+            <span class="abt-tech-pill">Docker</span>
+        </div>
+    </div>
+</section>
+
+<!-- OUR PHILOSOPHY -->
+<section class="section section--white">
+    <div class="container">
+        <div class="abt-section-heading abt-reveal">
+            <span class="eyebrow">OUR PHILOSOPHY</span>
+            <h2>Technology Should Make <span class="abt-gradient">Business Simpler.</span></h2>
+            <p>Our approach is built around understanding, purposeful development, and continuous improvement.</p>
+        </div>
+
+        <div class="abt-philosophy-grid">
+            <article class="abt-philosophy-card abt-reveal">
+                <div class="abt-philosophy-number">01</div>
+                <h3>Understand Before Building</h3>
+                <p>We take time to understand your business, challenges, users, and objectives before choosing a solution.</p>
+            </article>
+            <article class="abt-philosophy-card abt-reveal">
+                <div class="abt-philosophy-number">02</div>
+                <h3>Build With Purpose</h3>
+                <p>We select tools and technologies based on actual requirements, not trends or unnecessary complexity.</p>
+            </article>
+            <article class="abt-philosophy-card abt-reveal">
+                <div class="abt-philosophy-number">03</div>
+                <h3>Improve Continuously</h3>
+                <p>We believe AI solutions should evolve with your business through monitoring, feedback, and optimization.</p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- OUR PROCESS -->
+<section class="section section--alternate">
+    <div class="container">
+        <div class="abt-section-heading abt-reveal">
+            <span class="eyebrow">HOW WE WORK</span>
+            <h2>From Business Challenge to <span class="abt-gradient">Intelligent Solution.</span></h2>
+            <p>A structured approach that takes your AI journey from the first conversation to continuous improvement.</p>
+        </div>
+
+        <div class="abt-process-grid">
+            <article class="abt-process-card abt-reveal">
+                <div class="abt-process-number">01</div>
+                <h3>Discover</h3>
+                <p>Understand your business, workflows, challenges, and goals.</p>
+            </article>
+            <article class="abt-process-card abt-reveal">
+                <div class="abt-process-number">02</div>
+                <h3>Strategize</h3>
+                <p>Identify AI opportunities and define the right solution architecture.</p>
+            </article>
+            <article class="abt-process-card abt-reveal">
+                <div class="abt-process-number">03</div>
+                <h3>Develop</h3>
+                <p>Build, integrate, and test your custom AI solution.</p>
+            </article>
+            <article class="abt-process-card abt-reveal">
+                <div class="abt-process-number">04</div>
+                <h3>Deploy</h3>
+                <p>Launch the solution and integrate it into your business operations.</p>
+            </article>
+            <article class="abt-process-card abt-reveal">
+                <div class="abt-process-number">05</div>
+                <h3>Optimize</h3>
+                <p>Monitor performance, improve workflows, and scale when needed.</p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- INDUSTRIES -->
+<section class="section section--white">
+    <div class="container">
+        <div class="abt-section-heading abt-reveal">
+            <span class="eyebrow">WHO WE WORK WITH</span>
+            <h2>Built for Businesses <span class="abt-gradient">Ready to Think Ahead.</span></h2>
+            <p>Whether you're a startup exploring AI or an established business modernizing operations, we help identify the right opportunities.</p>
+        </div>
+
+        <div class="abt-industry-grid">
+            <div class="abt-industry-card abt-reveal"><div class="abt-industry-icon">✚</div><strong>Healthcare</strong></div>
+            <div class="abt-industry-card abt-reveal"><div class="abt-industry-icon">⌂</div><strong>Real Estate</strong></div>
+            <div class="abt-industry-card abt-reveal"><div class="abt-industry-icon">◈</div><strong>E-commerce</strong></div>
+            <div class="abt-industry-card abt-reveal"><div class="abt-industry-icon">▤</div><strong>Education</strong></div>
+            <div class="abt-industry-card abt-reveal"><div class="abt-industry-icon">⚙</div><strong>Manufacturing</strong></div>
+            <div class="abt-industry-card abt-reveal"><div class="abt-industry-icon">▧</div><strong>Professional Services</strong></div>
+        </div>
+    </div>
+</section>
+
+<!-- OUR COMMITMENT -->
+<section class="abt-commitment">
+    <div class="container abt-commitment-content abt-reveal">
+        <span class="eyebrow">OUR COMMITMENT</span>
         <h2>Your Business Goals. Our Intelligent Approach.</h2>
         <p>
-          We don't believe in adding AI just for the sake of innovation.
-          We believe in solving meaningful problems, simplifying complex
-          operations, and creating technology that delivers practical business value.
+            We don't believe in adding AI just for the sake of innovation.
+            We believe in solving meaningful problems, simplifying complex operations,
+            and creating technology that delivers practical business value.
         </p>
-        <div class="commitment-points">
-          <span>✓ Transparent Communication</span>
-          <span>✓ Purpose-Driven Development</span>
-          <span>✓ Continuous Improvement</span>
+        <div class="abt-commitment-points">
+            <span>✓ Transparent Communication</span>
+            <span>✓ Purpose-Driven Development</span>
+            <span>✓ Continuous Improvement</span>
         </div>
-      </div>
-    </section>
+    </div>
+</section>
 
-    <!-- CTA -->
-    <section class="final-cta">
-      <div class="container">
-        <div class="cta-box reveal">
-          <span class="eyebrow">Let's Work Together</span>
-          <h2>Let's Build Something <span class="gradient-text">Intelligent Together.</span></h2>
-          <p>
-            Have an idea, a business challenge, or an AI opportunity in mind?
-            Let's explore how the right technology can move your business forward.
-          </p>
-          <div class="hero-actions">
-            <a href="/contact" class="btn btn-primary">Discuss Your Project →</a>
-            <a href="/services" class="btn btn-outline">Explore Our Services</a>
-          </div>
+<!-- FINAL CTA -->
+<section class="section section--white">
+    <div class="container">
+        <div class="abt-cta-box abt-reveal">
+            <span class="eyebrow">LET'S WORK TOGETHER</span>
+            <h2>Let's Build Something <span class="abt-gradient">Intelligent Together.</span></h2>
+            <p>
+                Have an idea, a business challenge, or an AI opportunity in mind?
+                Let's explore how the right technology can move your business forward.
+            </p>
+            <div class="abt-cta-actions">
+                <a href="/contact" class="btn btn-primary">Discuss Your Project →</a>
+                <a href="/services" class="btn btn-secondary">Explore Our Services</a>
+            </div>
         </div>
-      </div>
-    </section>
+    </div>
+</section>
 
-  </main>
+<script>
+(function () {
+    const elements = document.querySelectorAll('.abt-reveal');
 
-  <!-- Keep your existing global footer here -->
+    if (!('IntersectionObserver' in window)) {
+        elements.forEach(el => el.classList.add('abt-visible'));
+        return;
+    }
 
-  <script>
-    // Scroll reveal animation
-    const revealObserver = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('active');
-          revealObserver.unobserve(entry.target);
-        }
-      });
-    }, {
-      threshold: 0.12
-    });
-    
-    document.querySelectorAll('.reveal').forEach(element => {
-      revealObserver.observe(element);
-    });
-    
-    // Stagger cards within their grids
-    document.querySelectorAll(
-      '.features-grid, .expertise-grid, .mission-grid, .process-grid, .industry-grid'
-    ).forEach(grid => {
-      [...grid.children].forEach((card, index) => {
-        card.style.transitionDelay = `${index * 80}ms`;
-      });
-    });
-  </script>
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('abt-visible');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.12 });
 
-</body>
-
-</html>
+    elements.forEach(el => observer.observe(el));
+})();
+</script>

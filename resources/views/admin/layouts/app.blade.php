@@ -67,6 +67,10 @@
               <i data-lucide="settings"></i>
               <span>Settings</span>
             </a>
+            <a href="{{ route('admin.git.index') }}" class="cms-nav-link {{ request()->routeIs('admin.git.*') ? 'active' : '' }}">
+              <i data-lucide="git-branch"></i>
+              <span>Git Sync</span>
+            </a>
           </nav>
         </div>
 

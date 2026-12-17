@@ -2,6 +2,7 @@
 
 use App\Http\Controllers\Admin\AuthController;
 use App\Http\Controllers\Admin\DashboardController;
+use App\Http\Controllers\Admin\GitController;
 use App\Http\Controllers\Admin\MenuController;
 use App\Http\Controllers\Admin\RawPageController;
 use App\Http\Controllers\Admin\SeoController;
@@ -74,6 +75,11 @@ Route::prefix('admin')->name('admin.')->group(function (): void {
         // 5. Site Settings (Database + Physical robots.txt + Uploads)
         Route::get('/settings', [SettingController::class, 'index'])->name('settings.index');
         Route::post('/settings', [SettingController::class, 'update'])->name('settings.update');
+
+        // 6. Git Sync & Push
+        Route::get('/git', [GitController::class, 'index'])->name('git.index');
+        Route::post('/git/push', [GitController::class, 'push'])->name('git.push');
+        Route::post('/git/pull', [GitController::class, 'pull'])->name('git.pull');
     });
 });
 
