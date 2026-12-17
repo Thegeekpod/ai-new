@@ -2,6 +2,7 @@
 
 namespace App\Services;
 
+use App\Models\SiteSetting;
 use Illuminate\Support\Facades\File;
 use RuntimeException;
 
@@ -83,8 +84,13 @@ class SitemapService
             ],
         ];
 
+        $defaultHomeSlug = SiteSetting::current()->default_home_slug ?: 'home';
+
         foreach ($this->rawPages->all() as $page) {
             if ($page['status'] !== 'published') {
+                continue;
+            }
+            if ($page['slug'] === $defaultHomeSlug) {
                 continue;
             }
             $url = $page['url'];

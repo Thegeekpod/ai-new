@@ -3,6 +3,7 @@
 namespace App\Http\Controllers\Frontend;
 
 use App\Http\Controllers\Controller;
+use App\Models\SiteSetting;
 use App\Services\MenuService;
 use App\Services\RawPageService;
 use App\Services\SeoService;
@@ -11,53 +12,74 @@ use Illuminate\View\View;
 class RawPageViewController extends Controller
 {
     public function __construct(
-        private readonly RawPageService $rawPages,
-        private readonly SeoService $seoService,
-        private readonly MenuService $menuService,
-    ) {}
+        private RawPageService $rawPages,
+        private SeoService $seoService,
+        private MenuService $menuService
+    ) {
+    }
+
+    public function showHome(): View
+    {
+        $siteSettings = SiteSetting::current();
+        $slug = $siteSettings->default_home_slug ?: 'home';
+        $page = $this->rawPages->find($slug);
+
+        if (! $page || $page['status'] !== 'published') {
+            $page = $this->rawPages->find('home');
+        }
+
+        if (! $page || $page['status'] !== 'published') {
+            abort(404);
+        }
+
+        return $this->renderWithLayout($page, '/', $siteSettings);
+    }
 
     public function show(string $slug): View
     {
         $page = $this->rawPages->find($slug);
 
-        if ($page === null || $page['status'] !== 'published') {
+        if (! $page || $page['status'] !== 'published') {
             abort(404);
         }
 
-        return $this->renderWithLayout($page);
+        return $this->renderWithLayout($page, '/' . ltrim($slug, '/'), SiteSetting::current());
     }
 
     /**
-     * @param  array{slug: string, title: string, url: string, file_name: string, status: string, html: string, last_modified: int}  $page
+     * Render any Raw Page inside the shared frontend layout (Header + Footer + SEO + Global Settings).
      */
-    public function renderWithLayout(array $page): View
+    private function renderWithLayout(array $page, string $seoUrl, SiteSetting $siteSettings): View
     {
-        $rawHtml = $page['html'];
+        $seo = $this->seoService->findForUrl($seoUrl);
+        $headerMenu = $this->menuService->getHeaderMenu();
+        $footerMenu = $this->menuService->getFooterMenu();
 
-        // Extract <style> and <link rel="stylesheet"> from raw page <head> if present
+        $rawHtml = $page['html'];
         $rawHeadAssets = '';
+        $rawBodyHtml = $rawHtml;
+
         if (preg_match('/<head\b[^>]*>(.*?)<\/head>/is', $rawHtml, $headMatch)) {
-            preg_match_all('/<(?:style\b[^>]*>.*?<\/style>|link\b[^>]*rel=["\']stylesheet["\'][^>]*>)/is', $headMatch[1], $assetMatches);
-            $rawHeadAssets = implode("\n  ", $assetMatches[0] ?? []);
+            if (preg_match_all('/<(?:style|link)\b[^>]*>.*?(?:<\/style>)?/is', $headMatch[1], $assetMatches)) {
+                $rawHeadAssets = implode("\n", $assetMatches[0]);
+            }
         }
 
-        // Extract <body> inner content if present, otherwise use entire raw HTML
-        $rawBodyHtml = $rawHtml;
         if (preg_match('/<body\b[^>]*>(.*?)<\/body>/is', $rawHtml, $bodyMatch)) {
             $rawBodyHtml = $bodyMatch[1];
         }
 
-        $seo = $this->seoService->findForUrl('/'.$page['slug']);
-        $headerMenu = $this->menuService->getHeaderMenu();
-        $footerMenu = $this->menuService->getFooterMenu();
+        $isHome = $seoUrl === '/';
 
-        return view('frontend.raw-page', compact(
-            'page',
-            'rawHeadAssets',
-            'rawBodyHtml',
-            'seo',
-            'headerMenu',
-            'footerMenu',
-        ));
+        return view('frontend.raw-page', [
+            'page' => $page,
+            'seo' => $seo,
+            'headerMenu' => $headerMenu,
+            'footerMenu' => $footerMenu,
+            'rawHeadAssets' => $rawHeadAssets,
+            'rawBodyHtml' => $rawBodyHtml,
+            'siteSettings' => $siteSettings,
+            'isHome' => $isHome,
+        ]);
     }
 }

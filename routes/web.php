@@ -5,22 +5,15 @@ use App\Http\Controllers\Admin\DashboardController;
 use App\Http\Controllers\Admin\MenuController;
 use App\Http\Controllers\Admin\RawPageController;
 use App\Http\Controllers\Admin\SeoController;
+use App\Http\Controllers\Admin\SettingController;
 use App\Http\Controllers\Admin\SitemapController;
 use App\Http\Controllers\Frontend\RawPageViewController;
-use App\Services\MenuService;
-use App\Services\SeoService;
 use App\Services\SitemapService;
 use Illuminate\Support\Facades\File;
 use Illuminate\Support\Facades\Route;
 
-// Frontend Homepage (Database-driven Menus + SEO)
-Route::get('/', function (SeoService $seoService, MenuService $menuService) {
-    $seo = $seoService->findForUrl('/');
-    $headerMenu = $menuService->getHeaderMenu();
-    $footerMenu = $menuService->getFooterMenu();
-
-    return view('frontend.home', compact('seo', 'headerMenu', 'footerMenu'));
-})->name('home');
+// Frontend Homepage (Served from configured Default Home Raw Page + Shared Layout + Settings)
+Route::get('/', [RawPageViewController::class, 'showHome'])->name('home');
 
 // Public Physical XML Sitemap
 Route::get('/sitemap.xml', function (SitemapService $sitemap) {
@@ -77,6 +70,10 @@ Route::prefix('admin')->name('admin.')->group(function (): void {
         Route::get('/sitemap', [SitemapController::class, 'index'])->name('sitemap.index');
         Route::post('/sitemap/config', [SitemapController::class, 'saveConfig'])->name('sitemap.config');
         Route::post('/sitemap/generate', [SitemapController::class, 'generate'])->name('sitemap.generate');
+
+        // 5. Site Settings (Database + Physical robots.txt + Uploads)
+        Route::get('/settings', [SettingController::class, 'index'])->name('settings.index');
+        Route::post('/settings', [SettingController::class, 'update'])->name('settings.update');
     });
 });
 

@@ -63,6 +63,10 @@
               <i data-lucide="network"></i>
               <span>XML Sitemap</span>
             </a>
+            <a href="{{ route('admin.settings.index') }}" class="cms-nav-link {{ request()->routeIs('admin.settings.*') ? 'active' : '' }}">
+              <i data-lucide="settings"></i>
+              <span>Settings</span>
+            </a>
           </nav>
         </div>
 

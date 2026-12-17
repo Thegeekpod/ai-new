@@ -1,74 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>{{ $seo?->meta_title ?: 'AI Consultant | AI Consulting Services & Custom AI Solutions' }}</title>
-  <meta name="description" content="{{ $seo?->meta_description ?: 'AI Consultant is a full-service AI consulting agency helping startups and growing enterprises build AI automation, custom AI agents, chatbots, voice AI, and RAG systems.' }}" />
-  <meta name="keywords" content="AI Consulting Services, AI Automation Agency, AI Consulting Company, AI Agents Development, Custom AI Development, AI Business Automation, AI Solutions for Businesses" />
-  <link rel="canonical" href="https://ai-consultant.agency/" />
-
-  <!-- Open Graph -->
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://ai-consultant.agency/" />
-  <meta property="og:title" content="AI Consultant — We Make AI Work for Your Business" />
-  <meta property="og:description" content="Transform your business with intelligent AI solutions, workflow automation, custom AI agents, and production AI software." />
-  <meta property="og:site_name" content="AI Consultant" />
-
-  <!-- Twitter -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="AI Consultant — We Make AI Work for Your Business" />
-  <meta name="twitter:description" content="Full-service AI consulting, automation, and custom AI development for ambitious businesses." />
-
-  <!-- Fonts: Space Grotesk + Inter -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
-
-  <!-- Stylesheets -->
-  <link rel="stylesheet" href="{{ asset('css/variables.css') }}" />
-  <link rel="stylesheet" href="{{ asset('css/animations.css') }}" />
-  <link rel="stylesheet" href="{{ asset('css/main.css') }}" />
-
-  <!-- Structured Data -->
-  <script type="application/ld+json">
-  {
-    "@@context": "https://schema.org",
-    "@@type": "ProfessionalService",
-    "name": "AI Consultant",
-    "url": "https://ai-consultant.agency",
-    "description": "Full-service AI consulting and development agency specializing in AI consulting services, AI business automation, AI agents, voice AI, and custom AI software.",
-    "areaServed": ["IN", "US", "GB", "AE", "Worldwide"],
-    "serviceType": [
-      "AI Consulting & Strategy",
-      "AI Business Automation",
-      "AI Agents Development",
-      "AI Chatbots & WhatsApp Automation",
-      "AI Voice Agents",
-      "Custom AI Software Development"
-    ]
-  }
-  </script>
-
-  <!-- ES Module Import Map for Three.js -->
-  <script type="importmap">
-  {
-    "imports": {
-      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js"
-    }
-  }
-  </script>
-  @if(!empty($seo?->other_scripts))
-    {!! $seo->other_scripts !!}
-  @endif
+  <meta charset="UTF-8">
+  <title>AI Consultant — We Make AI Work for Your Business</title>
 </head>
 <body>
-  <a href="#main-content" class="sr-only">Skip to main content</a>
-
-  @include('frontend.partials.header')
-
-  <main id="main-content">
-    <!-- =====================================================================
+<!-- =====================================================================
          SECTION 01: HERO — AI NEURAL UNIVERSE
          ===================================================================== -->
     <section class="hero" id="hero">
@@ -1574,15 +1511,5 @@
         </div>
       </div>
     </section>
-  </main>
-
-  @include('frontend.partials.footer')
-
-  <!-- Scripts: GSAP + ScrollTrigger + Lenis + Lucide -->
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" defer></script>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js" defer></script>
-  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
-  <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js" defer></script>
-  <script type="module" src="{{ asset('js/main.js') }}"></script>
 </body>
 </html>

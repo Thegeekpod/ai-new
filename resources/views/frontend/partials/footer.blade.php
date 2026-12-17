@@ -18,10 +18,14 @@
     <div class="footer-grid">
       <div>
         <a href="{{ $isHome ? '#hero' : url('/') }}" class="brand-logo">
-          <span class="brand-mark" aria-hidden="true">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2L15.5 8.5L22 12L15.5 15.5L12 22L8.5 15.5L2 12L8.5 8.5L12 2Z" /></svg>
-          </span>
-          <span>AI Consultant</span>
+          @if(!empty($siteSettings?->logo_path))
+            <img src="{{ asset($siteSettings->logo_path) }}" alt="AI Consultant" class="brand-logo-img">
+          @else
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2L15.5 8.5L22 12L15.5 15.5L12 22L8.5 15.5L2 12L8.5 8.5L12 2Z" /></svg>
+            </span>
+            <span>AI Consultant</span>
+          @endif
         </a>
         <p class="footer-tagline">We Make AI Work for Your Business.</p>
         <p class="footer-desc">Helping ambitious businesses transform operations with intelligent automation, AI agents and custom AI solutions.</p>
