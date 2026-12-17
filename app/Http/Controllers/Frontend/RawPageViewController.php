@@ -49,8 +49,10 @@ class RawPageViewController extends Controller
     /**
      * Render any Raw Page inside the shared frontend layout (Header + Footer + SEO + Global Settings).
      */
-    private function renderWithLayout(array $page, string $seoUrl, SiteSetting $siteSettings): View
+    public function renderWithLayout(array $page, ?string $seoUrl = null, ?SiteSetting $siteSettings = null): View
     {
+        $siteSettings ??= SiteSetting::current();
+        $seoUrl ??= '/' . ltrim($page['slug'], '/');
         $seo = $this->seoService->findForUrl($seoUrl);
         $headerMenu = $this->menuService->getHeaderMenu();
         $footerMenu = $this->menuService->getFooterMenu();
